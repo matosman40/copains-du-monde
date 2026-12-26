@@ -1,0 +1,116 @@
+{
+ "elephant": {
+  "f": "Elephant voice - trumpeting.ogg",
+  "a": "தகவலுழவன்",
+  "l": "CC0",
+  "u": "https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg"
+ },
+ "tigre": {
+  "f": "439280 schots angry-tiger.wav",
+  "a": "schots",
+  "l": "CC0",
+  "u": "https://commons.wikimedia.org/wiki/File:439280_schots_angry-tiger.wav"
+ },
+ "loup": {
+  "f": "Wolf howls.ogg",
+  "a": "",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg"
+ },
+ "cheval": {
+  "f": "Wiehern.ogg",
+  "a": "Hü.",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/File:Wiehern.ogg"
+ },
+ "singe": {
+  "f": "Howler monkey.ogg",
+  "a": "David O'Hara",
+  "l": "CC BY 3.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Howler_monkey.ogg"
+ },
+ "ane": {
+  "f": "157763 felix-blume a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav",
+  "a": "felix-blume",
+  "l": "CC0",
+  "u": "https://commons.wikimedia.org/wiki/File:157763_felix-blume_a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav"
+ },
+ "dauphin": {
+  "f": "161691 felixblume dolphin-screaming-underwater-in-caribbean-sea-mexico.wav",
+  "a": "The user Felix.Blume  https://freesound.org/people/felix.blu",
+  "l": "CC0",
+  "u": "https://commons.wikimedia.org/wiki/File:161691_felixblume_dolphin-screaming-underwater-in-caribbean-sea-mexico.wav"
+ },
+ "baleine": {
+  "f": "Humpbackwhale2.ogg",
+  "a": "Spyrogumas",
+  "l": "CC0",
+  "u": "https://commons.wikimedia.org/wiki/File:Humpbackwhale2.ogg"
+ },
+ "serpent": {
+  "f": "Rattlesnake.ogg",
+  "a": "",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/File:Rattlesnake.ogg"
+ },
+ "manchot": {
+  "f": "King Penguin Rookery Audio.oga",
+  "a": "Hullwarren",
+  "l": "CC BY-SA 3.0",
+  "u": "https://commons.wikimedia.org/wiki/File:King_Penguin_Rookery_Audio.oga"
+ },
+ "cigogne": {
+  "f": "Ciconia ciconia bill-clattering.ogg",
+  "a": "felix.blume",
+  "l": "CC BY-SA 3.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_bill-clattering.ogg"
+ },
+ "hirondelle": {
+  "f": "Hirundo rustica - Barn Swallow - XC83449.ogg",
+  "a": "Jonathon Jongsma",
+  "l": "CC BY-SA 3.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Hirundo_rustica_-_Barn_Swallow_-_XC83449.ogg"
+ },
+ "crocodile": {
+  "f": "Alligatorbellowedit.ogg",
+  "a": "Borisblue",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/File:Alligatorbellowedit.ogg"
+ },
+ "hibou": {
+  "f": "Tawny Owl (Strix aluco).ogg",
+  "a": "Chris Taklis",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Tawny_Owl_(Strix_aluco).ogg"
+ },
+ "abeille": {
+  "f": "Bee buzzing sound (animal noises).opus",
+  "a": "Free Sounds Library User Spanac",
+  "l": "CC BY 3.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Bee_buzzing_sound_(animal_noises).opus"
+ },
+ "flamant": {
+  "f": "Phoenicopterus roseus - Greater Flamingo XC432217.mp3",
+  "a": "Joost van Bruggen",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_roseus_-_Greater_Flamingo_XC432217.mp3"
+ },
+ "orque": {
+  "f": "Killer whale simple.ogg",
+  "a": "",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/File:Killer_whale_simple.ogg"
+ },
+ "aigle": {
+  "f": "White-bellied Sea Eagle (Haliaeetus leucogaster) flight call from Ezhimala, Kerala.wav",
+  "a": "Manoj Karingamadathil",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:White-bellied_Sea_Eagle_(Haliaeetus_leucogaster)_flight_call_from_Ezhimala,_Kerala.wav"
+ },
+ "perroquet": {
+  "f": "Amazona oratrix - Yellow-headed Amazon XC463757.mp3",
+  "a": "Oliver Komar",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Amazona_oratrix_-_Yellow-headed_Amazon_XC463757.mp3"
+ }
+}
