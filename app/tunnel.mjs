@@ -5,9 +5,11 @@ const BIN = process.env.CLOUDFLARED || 'cloudflared', EVERY = +(process.env.TUNN
 let child = null, back = 5000, stop = false, bad = 0;
 const ok = async (u, ms = 12000) => { try { return (await fetch(u, { signal: AbortSignal.timeout(ms), cache: 'no-store' })).ok; } catch { return false; } };
 function run(port) {
-  if (stop) return; T.host = ''; bad = 0; let t = Date.now();
-  child = spawn(BIN, ['tunnel', '--no-autoupdate', '--url', `http://127.0.0.1:${port}`], { stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, TUNNEL_URL: '', TUNNEL_METRICS: '127.0.0.1:0', LD_LIBRARY_PATH: '' } });
-  let buf = '', found = ''; const read = d => { buf = (buf + d).slice(-6000); const m = /https:\/\/([a-z0-9]+(?:-[a-z0-9]+)+\.trycloudflare\.com)/.exec(buf); if (m) found = m[1]; // le lien ne sert qu'une fois la liaison établie
+  if (stop) return; T.host = ''; bad = 0; let t = Date.now(), buf = '', found = '';
+  // avec un nom de domaine à soi : TUNNEL_TOKEN et PUBLIC_HOST, l'adresse ne change alors plus jamais
+  const own = process.env.TUNNEL_TOKEN && process.env.PUBLIC_HOST; found = own || '';
+  child = spawn(BIN, own ? ['tunnel', '--no-autoupdate', 'run'] : ['tunnel', '--no-autoupdate', '--url', `http://127.0.0.1:${port}`], { stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, TUNNEL_URL: undefined, TUNNEL_METRICS: '127.0.0.1:0', LD_LIBRARY_PATH: '' } });
+  const read = d => { buf = (buf + d).slice(-6000); const m = /https:\/\/([a-z0-9]+(?:-[a-z0-9]+)+\.trycloudflare\.com)/.exec(buf); if (m) found = m[1]; // le lien ne sert qu'une fois la liaison établie
     if (found && !T.host && /Registered tunnel connection/i.test(buf)) { T.host = found; T.error = ''; T.since = Date.now(); console.log('Lien sécurisé prêt : https://' + found + ' (le lien complet, avec sa clé, est dans ⚙ → Tablette et micro)'); } if (/429|Too Many Requests/i.test(String(d))) T.error = 'Cloudflare limite les nouveaux liens pour le moment. Le jeu réessaie tout seul.'; };
   child.stdout.on('data', read); child.stderr.on('data', read);
   let done = false; const again = why => { if (done) return; done = true; child = null; T.host = ''; if (stop) return; T.error ||= why; back = Date.now() - t > 6e5 ? 5000 : Math.min(back * 2, 3e5); T.restarts++; console.error('Tunnel arrêté, nouvel essai dans', back / 1000, 's'); setTimeout(() => run(port), back); };

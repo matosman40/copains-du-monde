@@ -213,6 +213,8 @@ ENC=[];t=None;L=[x for x in EN.strip().split('\n')];i=0
 while i<len(L):
     if L[i][0]=='#': t=L[i][1:]; i+=1; continue
     a=L[i].split('|'); f=[x.split('|') for x in L[i+1:i+4]]; assert len(a)==7 and all(len(x)==3 for x in f),(a,f); ENC.append({'i':a[0],'t':t,'e':a[1],'w':a[2],'fr':a[3],'en':a[4],'id':a[5],'es':a[6],'f':dict(zip(('fr','en','id'),f))}); i+=4
+ES={l.split('|')[0]:l.strip().split('|')[1:] for l in open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'ency_es.txt')) if l.strip()}
+for x in ENC: x['f']['es']=ES[x['i']]; assert len(x['f']['es'])==3
 if __name__=='__main__':
     # voix : Mathieu (fr), voix anglaise du jeu, Shabila (id), nom seul en espagnol
     import os; from voix2 import put; from tts import *; from kk import K; O=OUT
@@ -226,5 +228,7 @@ if __name__=='__main__':
         for n in range(3):
             put(x['f']['fr'][n],'fr','mathieu',f"{O}fr/k_{x['i']}_{n}.mp3"); put(x['f']['id'][n],'id','shabila',f"{O}id/k_{x['i']}_{n}.mp3"); p=f"{O}en/k_{x['i']}_{n}.mp3"
             if not os.path.exists(p): a,sr=K.create(x['f']['en'][n],voice='af_heart',speed=.92,lang='en-us'); save(a,sr,p)
+            p=f"{O}es/k_{x['i']}_{n}.mp3"
+            if not os.path.exists(p): es=es or eng('es'); a,sr=say(es,x['f']['es'][n],.86); save(a,sr,p)
         print(x['i'],flush=True)
     print('FINI')

@@ -233,6 +233,14 @@ voixfolle|Parle, puis écoute ta voix changer !|Speak, then hear your voice chan
 sans_camera|La caméra ne marche pas ici. Demande à un adulte.|The camera does not work here. Ask a grown-up.|Kamera tidak bisa di sini. Tanya orang dewasa.|La cámara no funciona aquí. Pregunta a un adulto.
 ecoute_deux|Écoute le copain, puis écoute-toi.|Listen to your friend, then listen to yourself.|Dengar temanmu, lalu dengar dirimu.|Escucha a tu amigo y luego escúchate.
 ensemble|Chacun apporte des étoiles, et on découvre l'image ensemble !|Everyone brings stars, and we uncover the picture together!|Semua membawa bintang, dan kita buka gambarnya bersama!|¡Cada uno trae estrellas y descubrimos juntos la imagen!
+jeux|Choisis un jeu, puis un copain !|Choose a game, then a friend!|Pilih permainan, lalu pilih teman!|¡Elige un juego y luego un amigo!
+ton_tour|C'est à toi de jouer !|It's your turn!|Giliranmu!|¡Te toca a ti!
+savoir|Que veux-tu découvrir ? Touche une image !|What do you want to discover? Tap a picture!|Mau tahu tentang apa? Sentuh gambar!|¿Qué quieres descubrir? ¡Toca una imagen!
+devine|Écoute bien, et trouve qui c'est !|Listen carefully and find who it is!|Dengarkan baik-baik, lalu cari siapa itu!|¡Escucha bien y encuentra quién es!
+demande|Touche le micro et dis ce que tu veux savoir.|Tap the microphone and say what you want to know.|Sentuh mikrofon dan katakan apa yang ingin kamu tahu.|Toca el micrófono y di lo que quieres saber.
+pas_trouve|Je n'ai pas trouvé. On le cherche avec un adulte ?|I did not find it. Shall we look for it with a grown-up?|Aku tidak menemukannya. Kita cari bersama orang dewasa, yuk?|No lo he encontrado. ¿Lo buscamos con un adulto?
+carnet|Regarde ton carnet d'explorateur ! Bravo pour tes découvertes.|Look at your explorer's notebook! Well done for your discoveries.|Lihat buku penjelajahmu! Hebat, banyak penemuanmu.|¡Mira tu cuaderno de explorador! Enhorabuena por tus descubrimientos.
+jour|Voici la surprise du jour !|Here is today's surprise!|Ini kejutan hari ini!|¡Aquí está la sorpresa del día!
 famille|Voici ta famille ! Touche un joueur.|Here is your family! Tap a player.|Ini keluargamu! Sentuh seorang pemain.|¡Aquí está tu familia! Toca un jugador.
 chat|Envoie une image, ta voix ou une photo !|Send a picture, your voice or a photo!|Kirim gambar, suaramu, atau foto!|¡Envía un dibujo, tu voz o una foto!
 message|Tu as un message !|You have a message!|Ada pesan untukmu!|¡Tienes un mensaje!

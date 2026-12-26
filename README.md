@@ -1,6 +1,6 @@
 # Les Copains du Monde
 
-Un jeu pour apprendre les mots, les lettres et les nombres en **français, anglais, indonésien et espagnol**, dès 4 ans. Il se joue dans un navigateur, au doigt ou à l'Apple Pencil, et tourne dans un petit conteneur Docker à la maison.
+Un jeu pour apprendre les mots, les lettres et les nombres en **français, anglais, indonésien et espagnol**, dès 4 ans et jusqu'aux adultes. Il se joue dans un navigateur, au doigt ou à l'Apple Pencil, et tourne dans un petit conteneur Docker à la maison.
 
 ![La carte des îles](docs/carte.png)
 ![Le village et ses copains](docs/village.png)
@@ -28,6 +28,11 @@ Le conteneur ouvre lui-même un tunnel Cloudflare gratuit, sans compte ni nom de
 
 Le lien contient une clé familiale ; sans elle, le serveur refuse l'accès. Il change quand le conteneur redémarre. S'il ne répond plus, le jeu en ouvre un autre tout seul. Pour s'en passer : `TUNNEL: "off"`.
 
+Ces liens gratuits sont prévus par Cloudflare pour des essais, sans garantie de service. Deux façons d'avoir une adresse qui ne change pas :
+
+- **Gratuite** : dans GitHub, Settings → Pages → branche `main`, dossier `/docs`. Puis dans le jeu, ⚙ → Classe → « Adresse fixe ». Le serveur dépose l'adresse du moment, signée, sur ntfy.sh, et la page y conduit.
+- **Nom de domaine** géré par Cloudflare : créer un tunnel vers `http://localhost:8105` et renseigner `TUNNEL_TOKEN` et `PUBLIC_HOST`.
+
 Depuis la version 2.1, l'ancien conteneur `copains-tunnel` ne sert plus : il peut être supprimé.
 
 ## Les îles
@@ -47,8 +52,21 @@ Depuis la version 2.1, l'ancien conteneur `copains-tunnel` ne sert plus : il peu
 - **La fête** : quatre jeux et une boutique de chapeaux, payés avec les pièces gagnées.
 - **Les photos** : déguisements qui suivent le visage, miroir magique, smileys à imiter, voix rigolotes. Une photo devient un puzzle, un coloriage ou un message.
 - **La famille** : une image à découvrir ensemble chaque semaine, l'avancement de chacun, une messagerie (images, mots parlés, voix, photos, texte), une fresque commune et un livre de mots que tout le monde complète.
+- **Je découvre** : une encyclopédie parlée pour ceux qui ne lisent pas encore. 50 fiches (animaux, oiseaux, dinosaures, plantes, mer, petites bêtes, ciel et Terre), une photo et trois faits par fiche, dans les quatre langues. L'enfant peut poser sa question au micro ; si la fiche n'existe pas, le jeu cherche dans Vikidia.
+- **Les jeux** : morpion, quatre à la suite, memory, dames et échecs. Contre un copain du jeu, à deux sur la tablette, ou à distance, en direct ou un coup par jour.
+- **Jeux de tête** : calcul mental, mots en 60 secondes, dictée, phrase à remettre en ordre, mot caché. À partir de 7 ans.
 - **Les langues**, pour un profil adulte : traducteur à dicter, dialogues à répéter, dictionnaire, correcteur et cartes à revoir.
 - **L'aventure** : neuf étapes courtes choisies selon ce que l'enfant sait déjà.
+
+## Les âges
+
+À la création du profil, on choisit 3–4, 5–6, 7–10 ans ou adulte. Un adulte a son propre accueil : langues, jeux de tête, échecs, encyclopédie, messagerie.
+
+## Inviter la classe
+
+⚙ → Classe donne un lien à envoyer aux parents (40 familles au plus). Chaque famille reçoit un espace séparé : elle ne voit ni les prénoms, ni les photos, ni les messages des autres. Elle partage seulement une image à découvrir ensemble et, si les deux familles l'ont accepté, des parties à deux sans texte ni voix. Chaque famille peut effacer son espace.
+
+La page `/ecole` présente le jeu à une enseignante ou un enseignant et s'imprime. Un usage en classe avec des données d'élèves doit être validé par l'école.
 
 ## Étoiles et niveau
 
@@ -68,7 +86,7 @@ Pas de compte, pas de publicité, pas de mesure d'audience. Les prénoms, progr�
 
 Avec le lien Cloudflare, tout traverse le réseau de Cloudflare, qui déchiffre le trafic au passage. Pour rester entièrement à la maison, utiliser `https://IP:8106`.
 
-« Les langues » et « Le livre » envoient le texte à traduire, chercher ou corriger à MyMemory, Wiktionary, Tatoeba et LanguageTool. Cela s'éteint dans ⚙ → Réglages.
+« Les langues » et « Le livre » envoient le texte à traduire, chercher ou corriger à MyMemory, Wiktionary, Tatoeba et LanguageTool. La question posée à l'encyclopédie part vers Vikidia quand le jeu n'a pas la réponse (Wikipédia en indonésien, pour les adultes seulement). Cela s'éteint dans ⚙ → Réglages.
 
 ## Développement
 

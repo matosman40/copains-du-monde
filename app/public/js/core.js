@@ -88,9 +88,9 @@ export const btn = (cls, content, fn, label) => tap(h('button.btn' + (cls ? '.' 
 /* ---------- Sauvegarde : sur l'appareil, puis sur le serveur ---------- */
 const LS = 'copains1';
 export const db = { profiles: {}, set: {}, cur: null };
-const DEF = { ui: 'fr', langs: ['fr', 'en', 'id', 'es'], limit: 0, music: .5, voice: 1, cursive: false, pen: true, left: false, ecoute: true, maxnum: 'auto', niv: 'auto', track: 'auto', trad: true, pause: true, camera: true, chat: true, lien: false, web: true };
+const DEF = { ui: 'fr', langs: ['fr', 'en', 'id', 'es'], limit: 0, music: .5, voice: 1, cursive: false, pen: true, left: false, ecoute: true, maxnum: 'auto', niv: 'auto', track: 'auto', trad: true, pause: true, camera: true, chat: true, lien: false, web: true, jeux: false, prenom: false };
 // réglages propres à chaque enfant : langue des consignes, langues apprises, niveau…
-export const OWN = ['ui', 'langs', 'niv', 'maxnum', 'cursive', 'trad', 'adulte'];
+export const OWN = ['ui', 'langs', 'niv', 'maxnum', 'cursive', 'trad', 'adulte', 'base'];
 export const setg = k => (OWN.includes(k) ? P()?.cfg?.[k] : undefined) ?? db.set[k] ?? DEF[k];
 export const P = () => db.profiles[db.cur];
 /** copain choisi par l'enfant, s'il parle une langue encore active */
@@ -113,7 +113,7 @@ export function save(touch = true) {
 }
 async function push() {
   try {
-    const r = await fetch('api/state', { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ profiles: db.profiles, set: db.set }) });
+    const r = await fetch('api/state', { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ sp: db.sp, profiles: db.profiles, set: db.set }) });
     online = r.ok;
   } catch { online = false; }
 }
@@ -121,6 +121,8 @@ export async function pull() {
   try {
     const r = await fetch('api/state', { cache: 'no-store' }); if (!r.ok) return;
     const s = await r.json(); online = true;
+    if (s.sp && s.sp !== (db.sp || 'maison')) { // autre famille sur le même appareil : on ne mélange jamais les profils
+      try { localStorage.setItem(LS + ':' + (db.sp || 'maison'), JSON.stringify(db)); const o = JSON.parse(localStorage.getItem(LS + ':' + s.sp) || '{}'); db.profiles = o.profiles || {}; db.set = o.set || {}; } catch { db.profiles = {}; db.set = {}; } db.cur = null; } db.sp = s.sp;
     for (const id of s.deleted || []) { delete db.profiles[id]; if (db.cur === id) db.cur = null; }
     for (const [id, p] of Object.entries(s.profiles || {})) if (!db.profiles[id] || p.t > db.profiles[id].t) db.profiles[id] = p;
     if ((s.set?.t || 0) > (db.set.t || 0)) db.set = s.set;
@@ -139,8 +141,9 @@ export function score(k, ok, max = 4) {
   save();
 }
 /** niveau scolaire estimé : 0 maternelle, 1 grande section, 2 CP, 3 CE1. Il monte tout seul avec les réussites, ou se fixe dans le coin des parents */
-export function niv() {
-  const s = setg('niv'); if (s !== 'auto') return +s; const p = P(); if (!p) return 0; const maj = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].filter(c => (p.glyphs['maj' + c]?.ok || 0) >= 2).length, lv = k => p.skills[k]?.lv || 0;
+export function niv() { const s = setg('niv'); return s !== 'auto' ? Math.min(3, +s) : Math.max(+(setg('base') || 0), grow()); }
+function grow() {
+  const p = P(); if (!p) return 0; const maj = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].filter(c => (p.glyphs['maj' + c]?.ok || 0) >= 2).length, lv = k => p.skills[k]?.lv || 0;
   return maj >= 20 && lv('plus') >= 3 && lv('lire') >= 3 ? 3 : maj >= 13 && (lv('plus') >= 2 || lv('compter') >= 3) ? 2 : maj >= 6 && lv('compter') >= 1 ? 1 : 0;
 }
 export const capN = () => { const m = setg('maxnum'); return m === 'auto' ? [10, 10, 20, 100][niv()] : +m; };

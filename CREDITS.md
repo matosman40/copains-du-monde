@@ -11,7 +11,7 @@ Fluent Emoji 3D et Flat, © Microsoft Corporation, licence MIT. Les décors sont
 Mathieu, Shabila, Fira, Nena et Doudou sont des personnages de la famille de l'auteur du projet. Merci de ne pas les réutiliser ailleurs.
 
 ## Photos
-Wikimedia Commons. Auteur et licence de chaque photo : [`app/public/v/credits.json`](app/public/v/credits.json), et dans le jeu ⚙ → Crédits. Photos réduites et réencodées.
+Wikimedia Commons. Auteur et licence de chaque photo : [`app/public/v/credits.json`](app/public/v/credits.json), [`app/public/k/credits.json`](app/public/k/credits.json) pour l'encyclopédie, et dans le jeu ⚙ → Crédits. Photos réduites et réencodées.
 
 ## Voix de synthèse
 - Français : Piper, voix SIWIS (CC BY 4.0).
@@ -21,6 +21,9 @@ Wikimedia Commons. Auteur et licence de chaque photo : [`app/public/v/credits.js
 
 ## Suivi du visage
 MediaPipe Tasks Vision et Face Landmarker (Google, Apache 2.0), exécutés sur la tablette.
+
+## Encyclopédie
+Textes des 50 fiches écrits pour ce jeu. Recherches : [Vikidia](https://www.vikidia.org) et Wikipédia en indonésien (CC BY-SA).
 
 ## Services de langue
 MyMemory (Translated), Wiktionary (CC BY-SA 4.0), Tatoeba (CC BY 2.0 FR), [LanguageTool](https://languagetool.org).
