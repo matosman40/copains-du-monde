@@ -1,12 +1,12 @@
 // La fête foraine : des jeux juste pour s'amuser, payés avec les pièces gagnées en travaillant bien
-import { h, $, $$, P, save, em, eurl, sprite, palPic, pal, PALS, tap, btn, buddy, routes, go, tell, txt, snd, fx, burst, burstOn, confetti, praise, pick, shuffle, rnd, clamp, purse, music, track, itemById, dpr, showHand, lite } from './core.js';
+import { obj, h, $, $$, P, save, em, eurl, sprite, palPic, pal, PALS, tap, btn, buddy, routes, go, tell, txt, snd, fx, burst, burstOn, confetti, praise, pick, shuffle, rnd, clamp, purse, music, track, itemById, dpr, showHand, lite } from './core.js';
 import { scene } from './scene.js';
 const COST = 5, GAMES = [['attrape', '🍓', 'prairie'], ['coucou', '🎪', 'village'], ['vole', '🎈', 'ciel'], ['saute', '🏃', 'plage']];
 const HATS = [['', '🚫', 0], ['👒', '👒', 8], ['🎩', '🎩', 10], ['🧢', '🧢', 10], ['👑', '👑', 25], ['🎀', '🎀', 12], ['🌸', '🌸', 12], ['🕶', '🕶', 15], ['🦋', '🦋', 18], ['⛑', '⛑', 15], ['🎓', '🎓', 30]];
 const bar = (ctx, back) => { ctx.el.append(h('header.bar', null, btn('round.home', em(back === 'carte' ? '🏝' : '⬅'), () => go(back), 'Retour'), h('span.sp'), purse())); };
 routes.fete = ctx => {
   music('parade'); ctx.clean.push(() => music(track())); ctx.el.append(scene('concert')); bar(ctx, 'carte'); const b = buddy(ctx); const c = P().coins || 0;
-  ctx.el.append(h('div.menu', null, ...GAMES.map(([g, e, bg], i) => tap(h('button.mt.fg' + (c < COST ? '.poor' : ''), { type: 'button', style: `--c:${['#ff6b5e', '#ffc83d', '#3f8cff', '#2fae4e'][i]};animation-delay:${i * 60}ms` }, h('span.ic', null, em(e)), h('span.price.sel', null, em('🪙'), COST)), () => { if ((P().coins || 0) < COST) { snd.no(); return b.say('pieces'); } P().coins -= COST; save(); go('foire', { g, bg }); })), tap(h('button.mt.fg', { type: 'button', style: '--c:#b06bff' }, h('span.ic', null, em('🎁')), h('span.price', null, em('👒'), em('👑'))), () => go('boutique'))), b.el); b.say('fete');
+  ctx.el.append(h('div.menu', null, ...GAMES.map(([g, e, bg], i) => tap(h('button.mt.fg' + (c < COST ? '.poor' : ''), { type: 'button', style: `--c:${['#ff6b5e', '#ffc83d', '#3f8cff', '#2fae4e'][i]};animation-delay:${i * 60}ms` }, h('span.ic', null, obj(e)), h('span.price.sel', null, em('🪙'), COST)), () => { if ((P().coins || 0) < COST) { snd.no(); return b.say('pieces'); } P().coins -= COST; save(); go('foire', { g, bg }); })), tap(h('button.mt.fg', { type: 'button', style: '--c:#b06bff' }, h('span.ic', null, obj('🎁')), h('span.price', null, obj('👒'), obj('👑'))), () => go('boutique'))), b.el); b.say('fete');
 };
 routes.boutique = ctx => {
   ctx.el.append(scene('marche')); bar(ctx, 'fete'); const b = buddy(ctx), p = P(); p.hats ||= {}; p.own ||= []; let w = PALS[pal()].s ? pal() : 'doudou'; const stage = h('div.dress'), row = h('div.whos'), shop = h('div.hats'); ctx.el.append(h('div.shop', null, h('div.dl', null, row, stage), shop), b.el);

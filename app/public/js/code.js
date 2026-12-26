@@ -1,7 +1,7 @@
 // Programmer sans savoir lire : flèches, boucle, « si… sinon », à glisser ou à toucher
 import { h, $, $$, P, save, em, pal, PALS, sprite, palPic, tap, btn, buddy, routes, go, tell, txt, snd, fx, burst, burstOn, confetti, praise, cheerUp, pick, rnd, clamp, txt as T, seq } from './core.js';
 import { scene } from './scene.js';
-import { giveQuest } from './story.js';
+import { logDone } from './admin.js'; import { giveQuest } from './story.js';
 // S départ, G arrivée, # arbre, * étoile, ? case surprise (pierre ou herbe)
 const LV = [[['S..G'], 'R', 4], [['S..', '##.', '##G'], 'RD', 5], [['G..', '##.', '##S'], 'LU', 5], [['S.*', '##.', 'G..'], 'RLD', 7], [['S.*##', '##.##', '##*.G'], 'RDL', 7], [['*.G', '#.#', 'S.*'], 'RLU', 9],
   [['S....G'], 'RO', 2], [['S....', '####.', '####.', '####G'], 'RDO', 4], [['S.##', '#..#', '##..', '###G'], 'RDO', 3], [['###G', '##..', '#..#', 'S.##'], 'RUO', 3], [['S..*#', '###.#', '###.#', 'G*..#'], 'RLDO', 6],
@@ -46,7 +46,7 @@ routes.codeur = async (ctx, { n }) => {
   async function start() {
     if (running || !size(prog)) { if (!running) { snd.no(); pals.classList.add('beat'); setTimeout(() => pals.classList.remove('beat'), 900); } return; } running = true; run.classList.remove('beat'); const nq = cells.filter(c => c._c === '?').length, sets = nq ? [Array.from({ length: nq }, (_, i) => i % 2 === 0), Array.from({ length: nq }, (_, i) => i % 2 === 1)] : [[]];
     try { for (const s of sets) await play(s); } catch (e) { if (e) throw e; tries++; running = false; $$('.lit,.err', ctx.el).forEach(x => x.classList.remove('lit')); hero.firstChild.pose('repos'); hero.classList.remove('bump'); put(sx, sy); await ctx.live(tell('c_rate')); $$('.err', ctx.el).forEach(x => x.classList.remove('err')); draw(); return; }
-    hero.firstChild.pose('victoire'); snd.win(); confetti(); burstOn(hero, 40); const nice = size(prog) <= best; P().code = Math.max(P().code || 0, n + 1); P().stars += nice ? 2 : 1; save(); giveQuest('pattern'); b.jump(); praise(); await ctx.wait(900); const next = btn('go.run.beat', em('▶'), () => go(n + 1 < LV.length ? 'codeur' : 'code', { n: n + 1 }), 'Suivant'); ctx.el.append(h('div.cwin', null, h('div.bigstar', null, em('⭐'), nice ? em('⭐') : null), next));
+    hero.firstChild.pose('victoire'); snd.win(); confetti(); burstOn(hero, 40); const nice = size(prog) <= best; P().code = Math.max(P().code || 0, n + 1); P().stars += nice ? 2 : 1; save(); logDone('robot', nice ? 3 : 2, `niveau ${n + 1}`); giveQuest('pattern'); b.jump(); praise(); await ctx.wait(900); const next = btn('go.run.beat', em('▶'), () => go(n + 1 < LV.length ? 'codeur' : 'code', { n: n + 1 }), 'Suivant'); ctx.el.append(h('div.cwin', null, h('div.bigstar', null, em('⭐'), nice ? em('⭐') : null), next));
   }
   b.say(key);
 };

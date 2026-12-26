@@ -1,4 +1,5 @@
 // Le village : quatre personnages, leurs histoires pour apprendre des mots, et les missions du jour
+import { logDone } from './admin.js';
 import { target, h, $, $$, D, PALS, CREW, itemById, em, picOf, palPic, sprite, tap, btn, buddy, pick, shuffle, rnd, clamp, routes, go, P, save, today, setg, voice, sayAs, say, tell, txt, snd, fx, burst, burstOn, confetti, setSetting, music, musicQuiet, markWord, pal, setPal, track, preload, unlock, au, current } from './core.js';
 import { scene } from './scene.js';
 import { micOK } from './games.js';
@@ -101,5 +102,5 @@ routes.histoire = async (ctx, { id }) => {
   if (learned.size > 1) { // on revoit les mots appris
     team.classList.add('side'); const ws = [...learned].slice(0, 6).map(([k, w]) => { const it = itemById[k], c = tap(h('button.card.sm', { type: 'button' }, picOf(it), h('span.lbl.sel', null, it[tg])), async () => { c.classList.add('yes'); burstOn(c, 10); cast[w]?.pose('coucou', 900); await sayAs(w, tg, 'w_' + k); if (!c.dataset.k) { c.dataset.k = 1; left--; } if (left <= 0) next.classList.add('beat'); }); return c; }); let left = ws.length; const next = btn('go', em('▶'), () => fin(), 'Continuer'); let fin; const over = new Promise(r => fin = r); stage.replaceChildren(h('div.opts.recap', null, ...ws), next); await ctx.live(tell('mots_appris')); await over;
   }
-  { const H = HOME[st.w]; go('bravo', { stars: 2, back: 'copain', args: { w: st.w }, story: H[(H.indexOf(id) + 1) % H.length] }); }
+  { logDone('histoire', 3, title(st)); const H = HOME[st.w]; go('bravo', { stars: 2, back: 'copain', args: { w: st.w }, story: H[(H.indexOf(id) + 1) % H.length] }); }
 };

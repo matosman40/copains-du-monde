@@ -3,7 +3,7 @@ import http from 'node:http'; import https from 'node:https'; import fs from 'no
 const HERE = path.dirname(fileURLToPath(import.meta.url)), PUB = path.join(HERE, 'public'), DATA = process.env.DATA_DIR || '/data', PORT = +(process.env.PORT || 8105), TLS = +(process.env.HTTPS_PORT || 8106);
 const OUT_HTTP = process.env.PUBLIC_HTTP || String(PORT), OUT_HTTPS = process.env.PUBLIC_HTTPS || '', VERSION = process.env.BUILD_SHA?.slice(0, 12) || 'dev' + Date.now();
 openCache(DATA); const EXT = path.join(DATA, 'familles'); fs.mkdirSync(EXT, { recursive: true });
-const MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', mp3: 'audio/mpeg', wav: 'audio/wav', woff2: 'font/woff2', webmanifest: 'application/manifest+json', wasm: 'application/wasm', task: 'application/octet-stream' };
+const MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', mp3: 'audio/mpeg', wav: 'audio/wav', woff2: 'font/woff2', webmanifest: 'application/manifest+json', svg: 'image/svg+xml', glb: 'model/gltf-binary', wasm: 'application/wasm', task: 'application/octet-stream' };
 const isObj = o => o && typeof o === 'object' && !Array.isArray(o), ID = /^p[a-z0-9]{6,40}$/;
 /** deux tablettes peuvent jouer sur le même profil : on garde le meilleur de chaque côté */
 export function merge(a, b) {
@@ -160,7 +160,7 @@ async function handle(q, r) {
   if (q.method !== 'GET' && q.method !== 'HEAD') return json(r, 405, { error: 'méthode' });
   const f = path.normalize(path.join(PUB, p === '/' ? 'index.html' : p)); if (!f.startsWith(PUB + path.sep)) return json(r, 404, { error: 'inconnu' });
   if (p === '/sw.js') { r.writeHead(200, { 'content-type': MIME.js, 'cache-control': 'no-store' }); return r.end((await fsp.readFile(f, 'utf8')).replace('__VERSION__', VERSION)); }
-  return file(q, r, f, /^\/(a|e|f|m|s|p|v|x|k)\//.test(p) ? 'public, max-age=604800' : 'no-cache');
+  return file(q, r, f, /^\/(a|e|f|m|s|p|v|x|k|g|d|i)\//.test(p) ? 'public, max-age=604800' : 'no-cache');
 }
 async function file(q, r, f, cc) {
   let st; try { st = await fsp.stat(f); } catch { } if (!st?.isFile()) return json(r, 404, { error: 'introuvable' });

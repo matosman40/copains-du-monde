@@ -27,7 +27,7 @@ const PICS = [
   { bg: 'ciel', k: 'fusee', o: [['🚀', 46, 52, 40], ['🌙', 80, 24, 1], ['⭐', 18, 36, 14], ['🐼', 80, 78, 22]] }, { bg: 'marche', k: 'ananas', o: [['shabila:joie', 28, 72, 32], ['🍍', 58, 64, 18], ['🥭', 74, 66, 14], ['🍉', 88, 68, 17]] },
 ];
 export async function paint(p, W, H) {
-  const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'); if (p.photo) { const i = await img(p.photo[0] === '/' ? p.photo : `v/${p.photo}.webp`), r = W / H, w = Math.min(i.width, i.height * r), k = w / r; g.drawImage(i, (i.width - w) / 2, (i.height - k) * .35, w, k, 0, 0, W, H); return c; } const bg = await img('data:image/svg+xml,' + encodeURIComponent(sceneSvg(p.bg, W, H))); g.drawImage(bg, 0, 0, W, H);
+  const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'); if (p.photo) { const i = await img(p.photo[0] === '/' ? p.photo : `v/${p.photo}.webp`), r = W / H, w = Math.min(i.width, i.height * r), k = w / r; g.drawImage(i, (i.width - w) / 2, (i.height - k) * .35, w, k, 0, 0, W, H); return c; } const bg = await img(`d/s_${p.bg}.webp`), k2 = Math.max(W / bg.width, H / bg.height); g.drawImage(bg, (W - bg.width * k2) / 2, (H - bg.height * k2) / 2, bg.width * k2, bg.height * k2);
   for (const [o, x, y, s] of p.o) { const w = s / 100 * W, m = /^(\w+):(\w+)$/.exec(o); if (m) { const i = await img(`p/${m[1]}-poses.webp`), k = ['repos', 'coucou', 'joie', 'colere', 'triste', 'victoire', 'defaite', 'fachee'].indexOf(m[2]); g.drawImage(i, k % 4 * 300, k > 3 ? 360 : 0, 300, 360, x / 100 * W - w / 2, y / 100 * H - w * .6, w, w * 1.2); } else g.drawImage(await img(eurl(o)), x / 100 * W - w / 2, y / 100 * H - w / 2, w, w); }
   return c;
 }

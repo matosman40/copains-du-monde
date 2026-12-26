@@ -26,7 +26,7 @@ const S = {
 };
 export const sceneSvg = (kind, w = 1600, hh = 1000) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${hh}" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice">${S[kind]()}</svg>`;
 export const parts = { hill, tree, pine, palm, tuft, cloud, sun, sky, rep, flowers, hut };
-export function scene(kind) { return h('div.scene' + (calm ? '.calm' : ''), { 'aria-hidden': 'true', html: `<svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice">${S[kind]()}</svg>` }); }
+export function scene(kind) { return h('div.scene.ph' + (calm ? '.calm' : ''), { 'aria-hidden': 'true' }, h('i', { style: `background-image:url(d/s_${kind}.webp)` })); }
 /** île de la carte : sable, herbe et objets */
 export function islandSvg(seed, grass = '#7ccf5a', grass2 = '#5fb545') {
   const blob = (rx, ry, w, s) => { let d = ''; const n = 40; for (let i = 0; i <= n; i++) { const a = i / n * 6.2832, r = 1 + Math.sin(a * 3 + s) * w + Math.sin(a * 5 + s * 2) * w * .5; d += (i ? 'L' : 'M') + (150 + Math.cos(a) * rx * r).toFixed(1) + ' ' + (128 + Math.sin(a) * ry * r).toFixed(1); } return d + 'z'; };

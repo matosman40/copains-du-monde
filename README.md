@@ -48,7 +48,7 @@ Depuis la version 2.1, l'ancien conteneur `copains-tunnel` ne sert plus : il peu
 - **La musique** : sept instruments et dix airs guidés.
 - **En voyage** : 22 lieux de France, d'Indonésie, d'Espagne, d'Angleterre et des États-Unis, avec des informations sur chaque lieu et chaque pays, et des liens vers l'encyclopédie.
 - **Je dessine** : atelier complet, 42 coloriages, coloriage magique, autocollants, galerie.
-- **Mon jardin** : un grand monde à parcourir. On nourrit, on arrose, on récolte, on saute sur le trampoline.
+- **Mon jardin** : cinq mondes en 3D (ferme, forêt, lagon, dinosaures, neige) qui s'ouvrent avec les étoiles, 31 animaux animés à appeler, nourrir et photographier, un potager qui pousse, de jour comme de nuit.
 - **La fête** : quatre jeux et une boutique de chapeaux, payés avec les pièces gagnées.
 - **Les photos** : déguisements qui suivent le visage, miroir magique, smileys à imiter, voix rigolotes. Une photo devient un puzzle, un coloriage ou un message.
 - **La famille** : une image à découvrir ensemble chaque semaine, l'avancement de chacun, une messagerie (images, mots parlés, voix, photos, texte), une fresque commune et un livre de mots que tout le monde complète.
@@ -79,6 +79,10 @@ La reconnaissance de la parole (Whisper) tourne dans le conteneur, sur le serveu
 ## Voix de la famille
 
 Dans ⚙ → Voix, un parent peut enregistrer n'importe quel mot. Sa voix remplace celle de l'ordinateur.
+
+## Espace admin
+
+⚙ ouvre l'espace admin, derrière un petit calcul. L'onglet Profils montre qui a joué, combien de temps et ce qui a été fait ; on y ajoute, modifie, remet à zéro, sauvegarde ou supprime un ou plusieurs profils.
 
 ## Vie privée
 

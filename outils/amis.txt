@@ -1,0 +1,26 @@
+chien|le chien|the dog|anjing|el perro
+ane|l'âne|the donkey|keledai|el burro
+alpaga|l'alpaga|the alpaca|alpaka|la alpaca
+taureau|le taureau|the bull|banteng|el toro
+biche|la biche|the doe|rusa betina|la cierva
+cerf|le cerf|the stag|rusa jantan|el ciervo
+husky|le husky|the husky|anjing husky|el husky
+chirurgien|le poisson-chirurgien|the blue tang|ikan dokter biru|el pez cirujano
+globe|le poisson-globe|the puffer fish|ikan buntal|el pez globo
+poissonperroquet|le poisson-perroquet|the parrotfish|ikan kakatua|el pez loro
+poissonpapillon|le poisson-papillon|the butterfly fish|ikan kepe-kepe|el pez mariposa
+carpe|la carpe koï|the koi carp|ikan koi|la carpa koi
+poissonlion|le poisson-lion|the lionfish|ikan lepu|el pez león
+parasaure|le parasaurolophus|the parasaurolophus|parasaurolophus|el parasaurolofo
+apatosaure|l'apatosaure|the apatosaurus|apatosaurus|el apatosaurio
+m_ferme|La ferme|The farm|Peternakan|La granja
+m_foret|La forêt|The forest|Hutan|El bosque
+m_lagon|Le lagon|The lagoon|Laguna|La laguna
+m_dinos|La vallée des dinosaures|Dinosaur valley|Lembah dinosaurus|El valle de los dinosaurios
+m_neige|Le pays de neige|The snow land|Negeri salju|El país de la nieve
+i_appelle|Touche un animal pour l'appeler !|Touch an animal to call it!|Sentuh hewan untuk memanggilnya!|¡Toca un animal para llamarlo!
+i_etoiles|Gagne encore des étoiles pour ouvrir ce monde !|Win more stars to open this world!|Kumpulkan bintang lagi untuk membuka dunia ini!|¡Gana más estrellas para abrir este mundo!
+i_ami|Super ! Vous êtes devenus de grands amis !|Great! You are now best friends!|Hebat! Kalian sekarang bersahabat!|¡Genial! ¡Ya sois grandes amigos!
+i_seme|Choisis une graine, puis arrose-la !|Choose a seed, then water it!|Pilih benih, lalu siramlah!|¡Elige una semilla y riégala!
+i_monde|Un nouveau monde est ouvert !|A new world is open!|Dunia baru sudah terbuka!|¡Se ha abierto un mundo nuevo!
+i_faim|Il a faim ! Donne-lui à manger !|It is hungry! Feed it!|Ia lapar! Berilah makan!|¡Tiene hambre! ¡Dale de comer!

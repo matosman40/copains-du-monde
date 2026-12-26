@@ -1,4 +1,5 @@
 // Les Copains du Monde — socle : DOM, sons, sauvegarde, écrans, effets
+import { ICO } from './icones.js';
 import { D } from './data.js';
 export { D };
 export const LANGS = ['fr', 'en', 'id', 'es'];
@@ -53,11 +54,16 @@ export function h(tag, attrs, ...kids) {
   for (const c of kids.flat(9)) if (c != null && c !== false) el.append(c);
   return el;
 }
-export const eurl = e => 'e/' + [...e].map(c => c.codePointAt(0).toString(16).padStart(4, '0')).filter(c => c !== 'fe0f').join('-') + '.webp';
-export const em = (e, cls = '') => h('img' + (cls ? '.' + cls : ''), { src: eurl(e), alt: '', draggable: 'false' });
+const code = e => [...e].map(c => c.codePointAt(0).toString(16).padStart(4, '0')).filter(c => c !== 'fe0f').join('-');
+/** image d'un objet ; ui : icône de l'interface quand elle existe ; « a:fox » : portrait 3D d'un ami du jardin */
+export const eurl = e => 'e/' + code(e) + '.webp'; const plain0 = e => e.replace(/\ufe0f/g, '');
+export const iurl = e => e.startsWith('a:') ? `d/a_${e.slice(2)}.webp` : ICO[plain0(e)] ? `i/${ICO[plain0(e)]}.svg` : eurl(e);
+export const em = (e, cls = '') => h('img' + (cls ? '.' + cls : ''), { src: iurl(e), alt: '', draggable: 'false' });
+export const obj = (e, cls = '') => h('img' + (cls ? '.' + cls : ''), { src: eurl(e), alt: '', draggable: 'false' });
+export const ico = (n, cls = '') => h('img' + (cls ? '.' + cls : ''), { src: `i/${n}.svg`, alt: '', draggable: 'false' });
 const SPLAT = 'M50 6c14-6 22 6 30 12s16 10 12 26 6 18-2 30-22 8-32 16-24 6-32-4S6 76 6 60s-4-20 6-32S36 12 50 6z';
 export function picOf(it, cls = 'pic') {
-  if (!it.e.startsWith('#')) return em(it.e, cls);
+  if (!it.e.startsWith('#')) return obj(it.e, cls);
   const s = h('span.' + cls + '.splat', { html: `<svg viewBox="0 0 100 100"><path d="${SPLAT}" fill="${it.e}" stroke="rgba(35,52,77,.18)" stroke-width="2"/><path d="M28 34c4-10 12-14 20-15" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="6" stroke-linecap="round"/></svg>` });
   return s;
 }
