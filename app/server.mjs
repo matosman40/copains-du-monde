@@ -1,5 +1,5 @@
 // Les Copains du Monde — petit serveur sans dépendance : fichiers du jeu, progrès des enfants, dessins, accès
-import http from 'node:http'; import { gzip } from 'node:zlib'; import https from 'node:https'; import fs from 'node:fs'; import fsp from 'node:fs/promises'; import path from 'node:path'; import { createHash, randomBytes, timingSafeEqual } from 'node:crypto'; import { execFileSync, fork } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { T, openTunnel, closeTunnel } from './tunnel.mjs'; import { langue, openCache } from './langue.mjs'; import { fixe, stable, startFixe } from './fixe.mjs';
+import http from 'node:http'; import { gzip } from 'node:zlib'; import https from 'node:https'; import fs from 'node:fs'; import fsp from 'node:fs/promises'; import path from 'node:path'; import { createHash, randomBytes, timingSafeEqual, scryptSync } from 'node:crypto'; import { execFileSync, fork } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { T, openTunnel, closeTunnel } from './tunnel.mjs'; import { langue, openCache } from './langue.mjs'; import { fixe, stable, startFixe } from './fixe.mjs';
 const HERE = path.dirname(fileURLToPath(import.meta.url)), PUB = path.join(HERE, 'public'), DATA = process.env.DATA_DIR || '/data', PORT = +(process.env.PORT || 8105), TLS = +(process.env.HTTPS_PORT || 8106);
 const OUT_HTTP = process.env.PUBLIC_HTTP || String(PORT), OUT_HTTPS = process.env.PUBLIC_HTTPS || '', VERSION = process.env.BUILD_SHA?.slice(0, 12) || 'dev' + Date.now();
 openCache(DATA); const EXT = path.join(DATA, 'familles'); fs.mkdirSync(EXT, { recursive: true });
@@ -45,11 +45,35 @@ function project() {
   const act = Object.values(S.profiles).filter(p => Date.now() - (p.t || 0) < 14 * 864e5), n = Math.max(1, act.length); if (!j.goal || !j.done && n > (j.team || 0)) { j.team = n; j.goal = 24 * n; ch = true; }
   const cap = n > 1 ? Math.ceil(j.goal * .6) : j.goal, by = {}; for (const p of Object.values(S.profiles)) by[p.id] = Math.min(cap, Math.max(0, (p.stars || 0) - j.base[p.id]) + (j.don[p.id] || 0)); if (!j.done && Object.values(by).reduce((a, b) => a + b, 0) >= j.goal) { j.done = true; ch = true; } if (!j.done || !Object.keys(j.by).length) j.by = by; else for (const k in by) j.by[k] = Math.max(j.by[k] || 0, by[k]); if (ch) persist(); return { w, n: j.n, goal: j.goal, cap, by: j.by, done: j.done, past: j.past };
 }
+/* Code admin : choisi par la famille, vérifié ici. Rien ne s'efface et rien ne se restaure sans lui. */
+const TOK = new Map(); let rate = 0, verrou = 0; const empreinte = (c, sel) => scryptSync(c, sel, 32).toString('hex'), jeton = () => { const t = randomBytes(24).toString('hex'); TOK.set(t, Date.now() + 72e5); if (TOK.size > 40) TOK.delete(TOK.keys().next().value); return t; };
+const adm = q => { const t = q.headers['x-admin'], e = TOK.get(t); if (!e) return false; if (e < Date.now()) { TOK.delete(t); return false; } TOK.set(t, Date.now() + 72e5); return true; }, refus = r => json(r, 403, { error: 'code', pose: !S.pin });
+const COPIES = path.join(DATA, 'sauvegardes'), MIENNE = id ? id + '.json' : 'copains.json', lireCopie = j => { try { const o = JSON.parse(fs.readFileSync(path.join(COPIES, j, MIENNE), 'utf8')); return isObj(o.profiles) ? o : null; } catch { return null; } };
 const give = (id, n) => { project(); if (S.profiles[id]) { S.proj.don[id] = Math.min(30, (S.proj.don[id] || 0) + n); persist(); } };
+// code oublié : créer le fichier « oubli-code » dans le dossier /data efface le code de la maison
+const oubli = () => { const f = path.join(DATA, 'oubli-code'); if (!id && fs.existsSync(f)) { try { fs.rmSync(f, { force: true }); } catch { } delete S.pin; TOK.clear(); rate = verrou = 0; persist(); } }, sansCode = () => { delete S.pin; TOK.clear(); rate = verrou = 0; persist(); };
 async function api(q, r, p, u) {
+    if (p === '/api/admin' && q.method === 'GET') { oubli(); return json(r, 200, { code: !!S.pin, ok: adm(q) }); }
+    if (p === '/api/admin' && q.method === 'POST') {
+      const b = await body(q, 2000), c = String(b.code || ''), n = b.nouveau === undefined ? null : String(b.nouveau); oubli(); const bon = x => /^\S{4,20}$/.test(x);
+      if (Date.now() < verrou) return json(r, 429, { error: 'attente', s: Math.ceil((verrou - Date.now()) / 1000) });
+      if (!S.pin) { if (!bon(c)) return json(r, 400, { error: 'court' }); }
+      else if (!same(empreinte(c, S.pin.s), S.pin.h)) { if (++rate >= 5) verrou = Date.now() + Math.min(9e5, 3e4 * 2 ** (rate - 5)); return json(r, 401, { error: 'faux', reste: Math.max(0, 5 - rate) }); }
+      rate = 0; if (!S.pin || n !== null) { const x = n ?? c; if (!bon(x)) return json(r, 400, { error: 'court' }); const sel = randomBytes(12).toString('hex'); S.pin = { s: sel, h: empreinte(x, sel) }; TOK.clear(); persist(); }
+      return json(r, 200, { ok: true, t: jeton() });
+    }
+    if (p === '/api/sauvegardes') { // les copies du jour : les voir, en reprendre une
+      if (!adm(q)) return refus(r); const jours = fs.existsSync(COPIES) ? fs.readdirSync(COPIES).filter(j => /^\d{4}-\d\d-\d\d$/.test(j)).sort().reverse() : [];
+      if (q.method === 'GET') return json(r, 200, jours.map(j => [j, lireCopie(j)]).filter(x => x[1]).map(([j, o]) => ({ jour: j, l: Object.values(o.profiles).map(x => ({ id: x.id, name: x.name, avatar: x.avatar, stars: x.stars || 0, t: x.t || 0, la: !!S.profiles[x.id] })) })));
+      if (q.method === 'POST') {
+        const b = await body(q, 2e4), o = jours.includes(b.jour) && lireCopie(b.jour); if (!o) return json(r, 404, { error: 'copie' }); const ids = (Array.isArray(b.ids) ? b.ids : Object.keys(o.profiles)).filter(i => ID.test(i) && isObj(o.profiles[i])); if (!ids.length) return json(r, 400, { error: 'profil' });
+        const av = path.join(COPIES, 'avant'); fs.mkdirSync(av, { recursive: true }); fs.writeFileSync(path.join(av, `${Date.now()}-${MIENNE}`), JSON.stringify(S)); for (const f of fs.readdirSync(av).filter(f => f.endsWith('-' + MIENNE)).sort().slice(0, -5)) fs.rmSync(path.join(av, f), { force: true }); // l'état d'avant reste récupérable
+        for (const i of ids) S.profiles[i] = { ...o.profiles[i], id: i, t: Date.now() }; S.deleted = S.deleted.filter(i => !ids.includes(i)); persist(); return json(r, 200, { ok: true, n: ids.length });
+      }
+    }
     if (p === '/api/state' && q.method === 'GET') return json(r, 200, { sp: id || 'maison', profiles: S.profiles, set: S.set, deleted: S.deleted });
-    if (p === '/api/state' && q.method === 'PUT') { const b = await body(q, 4e6); if (b.sp && b.sp !== (id || 'maison')) return json(r, 409, { error: 'autre espace' }); if (isObj(b.profiles)) for (const [id, v] of Object.entries(b.profiles).slice(0, 200)) if (ID.test(id) && isObj(v) && !S.deleted.includes(id)) S.profiles[id] = merge(S.profiles[id], { ...v, id, name: String(v.name || '').slice(0, 14) }); if (isObj(b.set) && (b.set.t || 0) > (S.set.t || 0)) S.set = b.set; persist(); return json(r, 200, { ok: true }); }
-    let m; if ((m = /^\/api\/profile\/(p[a-z0-9]+)$/.exec(p)) && q.method === 'DELETE') { delete S.profiles[m[1]]; for (const f of await fsp.readdir(PHO)) if (f.endsWith(`-${m[1]}.jpg`)) await fsp.rm(path.join(PHO, f), { force: true }); for (const x of M.filter(y => y.from === m[1] || y.to === m[1])) await unmsg(x); M = M.filter(y => y.from !== m[1] && y.to !== m[1]); keepChat(); S.deleted = [...new Set([...S.deleted, m[1]])].slice(-200); persist(); return json(r, 200, { ok: true }); }
+    if (p === '/api/state' && q.method === 'PUT') { const b = await body(q, 4e6); if (b.sp && b.sp !== (id || 'maison')) return json(r, 409, { error: 'autre espace' }); if (isObj(b.profiles)) for (const [id, v] of Object.entries(b.profiles).slice(0, 200)) if (ID.test(id) && isObj(v) && !S.deleted.includes(id)) S.profiles[id] = merge(S.profiles[id], { ...v, id, name: String(v.name || '').slice(0, 14) }); if (isObj(b.set) && (b.set.t || 0) > (S.set.t || 0) && (!S.pin || adm(q))) S.set = b.set; persist(); return json(r, 200, { ok: true }); }
+    let m; if ((m = /^\/api\/profile\/(p[a-z0-9]+)$/.exec(p)) && q.method === 'DELETE') { if (!adm(q)) return refus(r); delete S.profiles[m[1]]; for (const f of await fsp.readdir(PHO)) if (f.endsWith(`-${m[1]}.jpg`)) await fsp.rm(path.join(PHO, f), { force: true }); for (const x of M.filter(y => y.from === m[1] || y.to === m[1])) await unmsg(x); M = M.filter(y => y.from !== m[1] && y.to !== m[1]); keepChat(); S.deleted = [...new Set([...S.deleted, m[1]])].slice(-200); persist(); return json(r, 200, { ok: true }); }
     if (p === '/api/ecoute' && q.method === 'GET') return json(r, 200, { ok: hasEar });
     if (p === '/api/ecoute' && q.method === 'POST') { if (!hasEar) return json(r, 501, { error: 'oreille absente' }); const b = await body(q, 9e5); if (!/^(fr|en|id|es)$/.test(b.l) || typeof b.wav !== 'string' || b.wav.length < 300 || wait.size > 4) return json(r, 400, { error: 'son' }); const a = await hearIt({ l: b.l, wav: b.wav, word: String(b.word || '').slice(0, 60), others: (Array.isArray(b.others) ? b.others : []).slice(0, 60).map(x => String(x).slice(0, 60)) }); return json(r, a.error ? 500 : 200, a); }
     if (p === '/api/access') return json(r, 200, { kind: id ? 'invité' : 'maison', nom: S.nom || '', classe: !!S.classe, ...(id ? {} : { http: OUT_HTTP, https: tlsOn ? OUT_HTTPS : '' }), ...tunnel(S.key), fixe: r.fixe || '' });
@@ -59,15 +83,15 @@ async function api(q, r, p, u) {
     // photos prises dans le jeu : gardées à la maison, jamais ailleurs
     if (p === '/api/photos' && q.method === 'GET') { const l = (await fsp.readdir(PHO)).filter(f => /^\d+-p[a-z0-9]+\.jpg$/.test(f)).sort().reverse(); return json(r, 200, l.map(f => ({ name: f, url: 'api/photos/' + f, t: parseInt(f), who: f.slice(f.indexOf('-') + 1, -4) }))); }
     if (p === '/api/photos' && q.method === 'POST') { const b = await body(q, 3e6), d = jpg(b.img); if (!d || !S.profiles[b.who]) return json(r, 400, { error: 'image' }); const n = `${Date.now()}-${b.who}.jpg`; await fsp.writeFile(path.join(PHO, n), d); const all = (await fsp.readdir(PHO)).sort(); for (const f of all.slice(0, Math.max(0, all.length - 300))) await fsp.unlink(path.join(PHO, f)); return json(r, 200, { ok: true, url: 'api/photos/' + n }); }
-    if ((m = /^\/api\/photos\/(\d+-p[a-z0-9]+\.jpg)$/.exec(p))) { if (q.method === 'DELETE') { await fsp.rm(path.join(PHO, m[1]), { force: true }); return json(r, 200, { ok: true }); } return file(q, r, path.join(PHO, m[1]), 'private, max-age=86400'); }
+    if ((m = /^\/api\/photos\/(\d+-p[a-z0-9]+\.jpg)$/.exec(p))) { if (q.method === 'DELETE') { if (!adm(q)) return refus(r); await fsp.rm(path.join(PHO, m[1]), { force: true }); return json(r, 200, { ok: true }); } return file(q, r, path.join(PHO, m[1]), 'private, max-age=86400'); }
     if (p === '/api/chat' && q.method === 'GET') { const t = +u.searchParams.get('t') || 0; return json(r, 200, { l: M.filter(x => x.t > t), n: M.length, ids: M.map(x => x.t) }); }
     if (p === '/api/chat' && q.method === 'POST') {
       const b = await body(q, 3e6), k = b.k; if (S.set.chat === false) return json(r, 403, { error: 'coupé' }); if (!S.profiles[b.from] || !(b.to === 'tous' || S.profiles[b.to]) || !/^[ewtvi]$/.test(k || '')) return json(r, 400, { error: 'message' });
       const x = { t: lastT = Math.max(Date.now(), lastT + 1), from: b.from, to: b.to, k }; if (k === 'v' || k === 'i') { const d = k === 'v' ? wavOf(b.d) : jpg(b.d); if (!d) return json(r, 400, { error: 'contenu' }); x.f = `${x.t}.${k === 'v' ? 'wav' : 'jpg'}`; await fsp.writeFile(path.join(MSG, x.f), d); } else { x.d = String(b.d || '').trim().slice(0, k === 't' ? 300 : 24); if (!x.d || (k !== 't' && /[<>&"'\/\\]/.test(x.d))) return json(r, 400, { error: 'contenu' }); }
       M.push(x); while (M.length > 600) await unmsg(M.shift()); keepChat(); return json(r, 200, x);
     }
-    if (p === '/api/chat' && q.method === 'DELETE') { for (const x of M) await unmsg(x); M = []; keepChat(); return json(r, 200, { ok: true }); }
-    if ((m = /^\/api\/chat\/(\d+)$/.exec(p)) && q.method === 'DELETE') { const x = M.find(y => y.t === +m[1]); if (x) { await unmsg(x); M = M.filter(y => y !== x); keepChat(); } return json(r, 200, { ok: true }); }
+    if (p === '/api/chat' && q.method === 'DELETE') { if (!adm(q)) return refus(r); for (const x of M) await unmsg(x); M = []; keepChat(); return json(r, 200, { ok: true }); }
+    if ((m = /^\/api\/chat\/(\d+)$/.exec(p)) && q.method === 'DELETE') { if (!adm(q)) return refus(r); const x = M.find(y => y.t === +m[1]); if (x) { await unmsg(x); M = M.filter(y => y !== x); keepChat(); } return json(r, 200, { ok: true }); }
     if ((m = /^\/api\/chat\/(\d+\.(?:wav|jpg))$/.exec(p)) && q.method === 'GET') return file(q, r, path.join(MSG, m[1]), 'private, max-age=604800');
     if (p === '/api/projet' && q.method === 'GET') return json(r, 200, project());
     if (p === '/api/langue' && q.method === 'POST') { if (S.set.web === false) return json(r, 403, { error: 'coupé' }); return json(r, 200, await langue(await body(q, 2e4))); }
@@ -81,24 +105,24 @@ async function api(q, r, p, u) {
     if ((m = /^\/api\/livre\/(l[a-z0-9]+)(?:\/(fr|en|id|es))?$/.exec(p))) {
       const x = B.find(y => y.id === m[1]); if (!x) return json(r, 404, { error: 'inconnu' });
       if (q.method === 'POST' && m[2]) { const b = await body(q, 1.5e6), d = wavOf(b.wav); if (!d || !S.profiles[b.by] || !x.tx[m[2]]) return json(r, 400, { error: 'son' }); await fsp.writeFile(path.join(LIV, `${x.id}.${m[2]}.wav`), d); if (!x.v[m[2]]) give(b.by, 2); x.v[m[2]] = { by: b.by, t: Date.now() }; keepBook(); return json(r, 200, x); }
-      if (q.method === 'DELETE' && !m[2]) { for (const f of await fsp.readdir(LIV)) if (f.startsWith(x.id + '.')) await fsp.rm(path.join(LIV, f), { force: true }); B = B.filter(y => y !== x); keepBook(); return json(r, 200, { ok: true }); }
+      if (q.method === 'DELETE' && !m[2]) { if (!adm(q)) return refus(r); for (const f of await fsp.readdir(LIV)) if (f.startsWith(x.id + '.')) await fsp.rm(path.join(LIV, f), { force: true }); B = B.filter(y => y !== x); keepBook(); return json(r, 200, { ok: true }); }
     }
     if ((m = /^\/api\/livre\/(l[a-z0-9]+\.(?:jpg|(?:fr|en|id|es)\.wav))$/.exec(p)) && q.method === 'GET') return file(q, r, path.join(LIV, m[1]), 'private, max-age=604800');
     // la fresque : chacun peint sur sa propre feuille transparente, toutes se superposent
     if (p === '/api/fresque' && q.method === 'GET') { const w = week(); return json(r, 200, (await fsp.readdir(FRE)).filter(f => f.startsWith(w + '_') && f.endsWith('.png')).sort().map(f => ({ url: 'api/fresque/' + f, who: f.split('_')[2].slice(0, -4), t: +f.split('_')[1] }))); }
     if (p === '/api/fresque' && q.method === 'POST') { const b = await body(q, 6e6), d = png(b.img); if (!d || !S.profiles[b.who]) return json(r, 400, { error: 'image' }); await fsp.writeFile(path.join(FRE, `${week()}_${Date.now()}_${b.who}.png`), d); give(b.who, 3); const all = (await fsp.readdir(FRE)).sort(); for (const f of all.slice(0, Math.max(0, all.length - 250))) await fsp.unlink(path.join(FRE, f)); return json(r, 200, { ok: true }); }
-    if ((m = /^\/api\/fresque\/(\d{4}-\d\d_\d+_p[a-z0-9]+\.png)$/.exec(p))) { if (q.method === 'DELETE') { await fsp.rm(path.join(FRE, m[1]), { force: true }); return json(r, 200, { ok: true }); } return file(q, r, path.join(FRE, m[1]), 'private, max-age=604800'); }
+    if ((m = /^\/api\/fresque\/(\d{4}-\d\d_\d+_p[a-z0-9]+\.png)$/.exec(p))) { if (q.method === 'DELETE') { if (!adm(q)) return refus(r); await fsp.rm(path.join(FRE, m[1]), { force: true }); return json(r, 200, { ok: true }); } return file(q, r, path.join(FRE, m[1]), 'private, max-age=604800'); }
     // voix enregistrées par la famille, à la place de la voix de synthèse
     if (p === '/api/voix' && q.method === 'GET') { const o = {}; for (const f of await fsp.readdir(VOX)) { const v = /^(fr|en|id|es)\.(\w+)\.wav$/.exec(f); if (v) o[v[1] + '/' + v[2]] = Math.round((await fsp.stat(path.join(VOX, f))).mtimeMs); } return json(r, 200, o); }
     if ((m = /^\/api\/voix\/(fr|en|id|es)\/([a-z]_[A-Za-z0-9_]{1,24})(\.wav)?$/.exec(p))) {
       const f = path.join(VOX, `${m[1]}.${m[2]}.wav`); if (q.method === 'GET') return file(q, r, f, 'private, max-age=604800');
-      if (q.method === 'DELETE') { await fsp.rm(f, { force: true }); return json(r, 200, { ok: true }); }
+      if (q.method === 'DELETE') { if (!adm(q)) return refus(r); await fsp.rm(f, { force: true }); return json(r, 200, { ok: true }); }
       if (q.method === 'POST') { const b = await body(q, 9e5), w = Buffer.from(String(b.wav || ''), 'base64'); if (w.length < 200 || w.toString('latin1', 0, 4) !== 'RIFF' || w.toString('latin1', 8, 12) !== 'WAVE') return json(r, 400, { error: 'son' }); await fsp.writeFile(f, w); return json(r, 200, { ok: true, t: Date.now() }); }
     }
     return json(r, 404, { error: 'inconnu' });
 }
   const total = () => { project(); const on = Object.values(S.profiles); return { avatars: on.filter(p => Date.now() - (p.t || 0) < 21 * 864e5).map(p => ({ a: String(p.avatar || '⭐').slice(0, 8), c: /^#[0-9a-f]{6}$/i.test(p.color || '') ? p.color : '#ffc83d', n: S.proj.by?.[p.id] || 0 })) }; };
-  return { id, dir, api, total, persist, flush: () => Promise.all([wr, mw, bw]), get S() { return S; } };
+  return { id, dir, api, total, adm, refus, sansCode, persist, flush: () => Promise.all([wr, mw, bw]), get S() { return S; } };
 }
 const HOME = space(DATA), GUEST = new Map(); for (const d of fs.readdirSync(EXT)) if (/^f[a-z0-9]+$/.test(d)) GUEST.set(d, space(path.join(EXT, d), d));
 const all = () => [HOME, ...GUEST.values()], byKey = k => /^[a-f0-9]{24}$/.test(k || '') ? all().find(s => same(k, s.S.key)) : null;
@@ -150,10 +174,11 @@ async function handle(q, r) {
   if (p.startsWith('/api/')) {
     if (q.method !== 'GET' && q.headers.origin && new URL(q.headers.origin).host !== q.headers.host) return json(r, 403, { error: 'origine' });
     if (p === '/api/classe' && q.method === 'GET') { const c = CL(); if (!s.id && !c.on && !GUEST.size) return json(r, 200, { off: true }); return json(r, 200, classProject()); }
-    if (p === '/api/espace' && q.method === 'DELETE' && s.id) { GUEST.delete(s.id); await s.flush(); await fsp.rm(s.dir, { recursive: true, force: true }); r.setHeader('set-cookie', 'ck=; Path=/; Max-Age=0'); return json(r, 200, { ok: true }); }
+    if (p === '/api/espace' && q.method === 'DELETE' && s.id) { if (!s.adm(q)) return s.refus(r); GUEST.delete(s.id); await s.flush(); await fsp.rm(s.dir, { recursive: true, force: true }); r.setHeader('set-cookie', 'ck=; Path=/; Max-Age=0'); return json(r, 200, { ok: true }); }
     if (/^\/api\/(salle|partie(\/|$))/.test(p)) return salle(q, r, p, u, s);
-    if (p.startsWith('/api/familles') && !s.id) { // réglé depuis la maison seulement
-      const c = CL(); if (p === '/api/familles' && q.method === 'POST') { const b = await body(q, 2000); if (typeof b.on === 'boolean') c.on = b.on; if (typeof b.moi === 'boolean') c.moi = b.moi; if (typeof b.fixe === 'boolean') c.fixe = b.fixe; if (typeof b.nom === 'string') c.nom = b.nom.trim().slice(0, 40); if (b.code) c.code = randomBytes(8).toString('hex'); HOME.persist(); fixe(true); }
+    if (p.startsWith('/api/familles') && !s.id) { // réglé depuis la maison seulement, avec le code
+      if (!s.adm(q)) return s.refus(r);
+      const c = CL(); if (p === '/api/familles' && q.method === 'POST') { const b = await body(q, 2000); if (typeof b.on === 'boolean') c.on = b.on; if (typeof b.moi === 'boolean') c.moi = b.moi; if (typeof b.fixe === 'boolean') c.fixe = b.fixe; if (typeof b.nom === 'string') c.nom = b.nom.trim().slice(0, 40); if (b.code) c.code = randomBytes(8).toString('hex'); if (b.sansCode) GUEST.get(b.sansCode)?.sansCode(); HOME.persist(); fixe(true); }
       const m = /^\/api\/familles\/(f[a-z0-9]+)$/.exec(p); if (m && q.method === 'DELETE') { const f = GUEST.get(m[1]); if (f) { GUEST.delete(m[1]); await f.flush(); await fsp.rm(f.dir, { recursive: true, force: true }); } }
       return json(r, 200, { on: c.on, moi: !!c.moi, fixe: !!c.fixe, nom: c.nom, code: c.code, host: T.host, max: MAXF, stable: stable(), l: [...GUEST.values()].map(f => ({ id: f.id, nom: f.S.nom, n: Object.keys(f.S.profiles).length, t: Math.max(f.S.cree || 0, ...Object.values(f.S.profiles).map(x => x.t || 0)) })) });
     }

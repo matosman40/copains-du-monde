@@ -111,6 +111,8 @@ export function newProfile(name, avatar, color, cfg = {}) {
   save(); return id;
 }
 try { Object.assign(db, JSON.parse(localStorage.getItem(LS) || '{}')); } catch { }
+/* le laissez-passer de l'espace admin : gardé en mémoire seulement, ajouté aux demandes faites au serveur */
+export const ADM = { t: '', fin: 0 }; { const f0 = window.fetch.bind(window); window.fetch = (u, o = {}) => ADM.t && typeof u === 'string' && /^\/?api\//.test(u) ? f0(u, { ...o, headers: { ...(o.headers || {}), 'x-admin': ADM.t } }) : f0(u, o); }
 export let online = false; let saveT;
 export function save(touch = true) {
   if (touch && P()) P().t = Date.now();

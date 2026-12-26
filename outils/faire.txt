@@ -4,6 +4,7 @@ ordre|Remets les images dans l'ordre !|Put the pictures in order!|Urutkan gambar
 savoir|Bravo ! Maintenant, tu sais comment ça marche.|Well done! Now you know how it works.|Hebat! Sekarang kamu tahu caranya.|¡Bravo! Ahora sabes cómo funciona.
 apprendre|J'apprends à faire|How it works|Belajar caranya|Aprendo a hacer
 corps|Mon corps|My body|Tubuhku|Mi cuerpo
+nature|La nature|Nature|Alam|La naturaleza
 grandir|Je grandis|Growing up|Tumbuh besar|Me hago mayor
 o1a|Bonjour !|Hello!|Halo!|¡Hola!
 o1b|Pousse-toi !|Get out of the way!|Minggir!|¡Quítate!
@@ -247,3 +248,56 @@ Tout le monde lit. Comment parles-tu ?|Everyone is reading. How do you speak?|Se
 On parle doucement pour ne pas déranger les autres.|We speak softly so we do not bother others.|Kita berbicara pelan supaya tidak mengganggu orang lain.|Hablamos bajito para no molestar a los demás.
 Tu as soif. Que dis-tu ?|You are thirsty. What do you say?|Kamu haus. Kamu bilang apa?|Tienes sed. ¿Qué dices?
 Avec une phrase entière, tout le monde comprend ce que tu veux.|With a full sentence, everyone understands what you want.|Dengan kalimat lengkap, semua mengerti maumu.|Con una frase entera, todos entienden lo que quieres.
+#bebe|Je m'occupe du bébé|Looking after the baby|Merawat bayi|Cuido al bebé
+Donne le biberon. Garde le doigt appuyé.|Give the bottle. Keep your finger pressed.|Beri susu botol. Tahan jarimu.|Dale el biberón. Mantén el dedo pulsado.
+Un bébé boit plusieurs fois par jour, et même la nuit. C'est un adulte qui prépare le lait.|A baby drinks many times a day, and even at night. An adult prepares the milk.|Bayi minum berkali-kali, bahkan di malam hari. Orang dewasa yang menyiapkan susunya.|Un bebé bebe muchas veces al día, y también de noche. Un adulto prepara la leche.
+Tapote doucement son dos.|Gently pat the baby's back.|Tepuk punggungnya dengan lembut.|Dale palmaditas suaves en la espalda.
+En buvant, le bébé avale de l'air. Le rot le soulage.|While drinking, the baby swallows air. A burp makes the tummy feel better.|Saat minum, bayi menelan udara. Sendawa membuatnya lega.|Al beber, el bebé traga aire. El eructo lo alivia.
+Mets une couche propre.|Put on a clean nappy.|Pakaikan popok bersih.|Ponle un pañal limpio.
+On change la couche souvent, pour que sa peau reste douce et sèche.|We change the nappy often, so the skin stays soft and dry.|Popok sering diganti supaya kulitnya tetap lembut dan kering.|Se cambia el pañal a menudo, para que su piel esté suave y seca.
+Berce le bébé tout doucement.|Rock the baby very gently.|Ayun bayi dengan lembut.|Mece al bebé muy despacio.
+Le bébé ne sait pas parler. Il pleure pour dire qu'il a faim, sommeil, ou envie d'un câlin.|A baby cannot talk. It cries to say it is hungry, sleepy, or wants a cuddle.|Bayi belum bisa bicara. Ia menangis kalau lapar, mengantuk, atau ingin dipeluk.|El bebé no sabe hablar. Llora para decir que tiene hambre, sueño o ganas de un abrazo.
+Enlève les jouets du lit.|Take the toys out of the bed.|Keluarkan mainan dari tempat tidur.|Quita los juguetes de la cuna.
+Un bébé dort toujours sur le dos, dans un lit vide. Comme ça, il respire bien.|A baby always sleeps on its back, in an empty bed. That way, it can breathe well.|Bayi selalu tidur telentang di tempat tidur yang kosong, supaya bisa bernapas dengan baik.|Un bebé siempre duerme boca arriba, en una cuna vacía. Así respira bien.
+#rue|Je traverse la rue|Crossing the road|Menyeberang jalan|Cruzo la calle
+Donne la main à l'adulte.|Hold the adult's hand.|Gandeng tangan orang dewasa.|Dale la mano al adulto.
+Près de la route, on donne toujours la main à un adulte.|Near the road, we always hold an adult's hand.|Di dekat jalan, kita selalu bergandengan dengan orang dewasa.|Cerca de la calle, siempre damos la mano a un adulto.
+Attends le bonhomme vert, sans toucher.|Wait for the green man, without touching.|Tunggu lampu hijau, jangan disentuh.|Espera al muñeco verde, sin tocar.
+Rouge, on attend. Vert, on peut traverser, mais on regarde quand même.|Red means wait. Green means we can cross, but we still look.|Merah berarti tunggu. Hijau berarti boleh menyeberang, tapi tetap lihat jalan.|En rojo, esperamos. En verde, podemos cruzar, pero miramos igual.
+Regarde des deux côtés.|Look both ways.|Lihat ke dua arah.|Mira a los dos lados.
+Une voiture ne peut pas s'arrêter d'un coup. On regarde et on écoute.|A car cannot stop all at once. We look and we listen.|Mobil tidak bisa langsung berhenti. Kita melihat dan mendengarkan.|Un coche no puede parar de golpe. Miramos y escuchamos.
+Traverse sur les bandes blanches, sans courir.|Cross on the white stripes, without running.|Menyeberang di garis putih, jangan berlari.|Cruza por las rayas blancas, sin correr.
+Les bandes blanches montrent aux voitures où l'on traverse. On ne joue jamais sur la route.|The white stripes show cars where we cross. We never play on the road.|Garis putih menunjukkan tempat menyeberang. Jangan pernah bermain di jalan.|Las rayas blancas indican a los coches por dónde cruzamos. Nunca jugamos en la calle.
+#riziere|La rizière|The rice field|Sawah|El arrozal
+Mélange la boue avec le buffle.|Mix the mud with the buffalo.|Bajak lumpurnya dengan kerbau.|Mezcla el barro con el búfalo.
+Le buffle, ou une machine, mélange la terre et l'eau pour préparer le champ.|The buffalo, or a machine, mixes soil and water to prepare the field.|Kerbau atau mesin mencampur tanah dan air untuk menyiapkan sawah.|El búfalo, o una máquina, mezcla la tierra y el agua para preparar el campo.
+Plante les brins de riz.|Plant the rice shoots.|Tanam bibit padinya.|Planta los brotes de arroz.
+Le riz grandit les pieds dans l'eau. L'eau empêche les mauvaises herbes de pousser.|Rice grows with its feet in water. The water keeps weeds away.|Padi tumbuh di dalam air. Air mencegah rumput liar.|El arroz crece con los pies en el agua. El agua frena las malas hierbas.
+Attends que le riz devienne doré.|Wait for the rice to turn golden.|Tunggu sampai padinya menguning.|Espera a que el arroz se vuelva dorado.
+Il faut entre trois et six mois pour que le riz soit prêt.|It takes three to six months for the rice to be ready.|Padi siap dipanen setelah tiga sampai enam bulan.|El arroz tarda entre tres y seis meses en estar listo.
+Coupe les épis.|Cut the rice.|Potong padinya.|Corta las espigas.
+Un seul épi porte souvent plus de cent grains.|One single head often carries more than a hundred grains.|Satu malai sering punya lebih dari seratus butir.|Una sola espiga suele tener más de cien granos.
+Frappe les épis pour faire tomber les grains.|Beat the rice to make the grains fall.|Pukul padinya supaya butirnya rontok.|Golpea las espigas para que caigan los granos.
+On enlève la peau de chaque grain. Ensuite, on peut le cuire et le manger.|The skin is removed from each grain. Then we can cook it and eat it.|Kulit setiap butir dilepas. Lalu nasinya dimasak dan dimakan.|Se quita la piel de cada grano. Luego se cuece y se come.
+#eau|Le voyage de l'eau|The journey of water|Perjalanan air|El viaje del agua
+Chauffe la mer avec le soleil.|Heat the sea with the sun.|Panaskan laut dengan matahari.|Calienta el mar con el sol.
+Le soleil chauffe la mer. Un peu d'eau devient de la vapeur et monte dans le ciel.|The sun heats the sea. Some water turns into vapour and rises into the sky.|Matahari memanaskan laut. Sebagian air menjadi uap dan naik ke langit.|El sol calienta el mar. Un poco de agua se convierte en vapor y sube al cielo.
+Touche les gouttes pour faire un nuage.|Tap the drops to make a cloud.|Sentuh tetes air untuk membuat awan.|Toca las gotas para hacer una nube.
+En haut, il fait froid. La vapeur redevient des gouttes minuscules : c'est le nuage.|It is cold up high. The vapour turns back into tiny drops: that is a cloud.|Di atas udaranya dingin. Uap menjadi tetes air kecil lagi. Itulah awan.|Arriba hace frío. El vapor vuelve a ser gotitas: es la nube.
+Pousse le nuage jusqu'à la montagne.|Push the cloud to the mountain.|Dorong awan ke gunung.|Empuja la nube hasta la montaña.
+Le vent emmène les nuages très loin.|The wind carries the clouds very far.|Angin membawa awan sangat jauh.|El viento lleva las nubes muy lejos.
+Appuie pour faire tomber la pluie.|Press to make it rain.|Tekan supaya hujan turun.|Pulsa para que llueva.
+Quand les gouttes sont trop lourdes, elles tombent. C'est la pluie, ou la neige s'il fait très froid.|When the drops are too heavy, they fall. It is rain, or snow if it is very cold.|Kalau tetesnya terlalu berat, hujan turun. Kalau sangat dingin, menjadi salju.|Cuando las gotas pesan mucho, caen. Es la lluvia, o la nieve si hace mucho frío.
+Suis la rivière jusqu'à la mer.|Follow the river to the sea.|Ikuti sungai sampai ke laut.|Sigue el río hasta el mar.
+L'eau retourne à la mer, et le voyage recommence. C'est toujours la même eau !|The water goes back to the sea, and the journey starts again. It is always the same water!|Air kembali ke laut, dan perjalanannya mulai lagi. Airnya selalu sama!|El agua vuelve al mar y el viaje empieza otra vez. ¡Siempre es la misma agua!
+#emotions|Mes émotions|My feelings|Perasaanku|Mis emociones
+Touche l'enfant qui est content.|Tap the child who is happy.|Sentuh anak yang senang.|Toca al niño que está contento.
+Le visage et le corps montrent ce que l'on ressent.|The face and the body show what we feel.|Wajah dan tubuh menunjukkan perasaan kita.|La cara y el cuerpo muestran lo que sentimos.
+Souffle pour faire partir la colère.|Blow the anger away.|Tiup supaya marahnya hilang.|Sopla para que se vaya el enfado.
+On a le droit d'être en colère, mais pas de taper. Souffler lentement aide à se calmer.|It is okay to be angry, but not to hit. Breathing out slowly helps us calm down.|Boleh marah, tapi tidak boleh memukul. Menghembuskan napas pelan membantu kita tenang.|Podemos enfadarnos, pero no pegar. Soplar despacio ayuda a calmarse.
+Allume la lampe pour voir ce qui fait peur.|Turn on the lamp to see what is scary.|Nyalakan lampu untuk melihat apa yang menakutkan.|Enciende la lámpara para ver qué da miedo.
+Ce n'était qu'un manteau ! Quand tu as peur, parles-en à un adulte.|It was only a coat! When you are scared, tell an adult.|Ternyata cuma jaket! Kalau takut, ceritakan pada orang dewasa.|¡Solo era un abrigo! Cuando tengas miedo, díselo a un adulto.
+Donne son doudou à l'enfant triste.|Give the sad child the teddy bear.|Berikan boneka kepada anak yang sedih.|Dale el peluche al niño triste.
+Pleurer, c'est permis. Un câlin et des mots doux aident à aller mieux.|It is okay to cry. A hug and kind words help us feel better.|Menangis itu boleh. Pelukan dan kata lembut membuat kita lebih baik.|Se puede llorar. Un abrazo y palabras amables ayudan a estar mejor.
+Danse de joie !|Dance for joy!|Menarilah dengan gembira!|¡Baila de alegría!
+La joie se partage : quand tu souris, les autres sourient aussi.|Joy is for sharing: when you smile, others smile too.|Kegembiraan itu menular. Saat kamu tersenyum, orang lain ikut tersenyum.|La alegría se comparte: cuando sonríes, los demás también sonríen.

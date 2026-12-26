@@ -59,3 +59,26 @@ Playwrite France Traditionnelle (TypeTogether), Andika (SIL), Baloo 2 (Ek Type),
 
 ## Logiciels et données
 qrcode-generator de Kazuhiko Arase (MIT). Lecture des chiffres entraînée sur MNIST (Y. LeCun, C. Cortes, C. Burges).
+
+## Cris des fiches (Wikimedia Commons, découpés et égalisés)
+
+| Fichier | Auteur | Licence |
+|---|---|---|
+| [Elephant voice - trumpeting.ogg](https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg) | தகவலுழவன் | CC0 |
+| [439280 schots angry-tiger.wav](https://commons.wikimedia.org/wiki/File:439280_schots_angry-tiger.wav) | schots | CC0 |
+| [Wolf howls.ogg](https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg) | non précisé | Public domain |
+| [Wiehern.ogg](https://commons.wikimedia.org/wiki/File:Wiehern.ogg) | Hü. | Public domain |
+| [157763 felix-blume a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav](https://commons.wikimedia.org/wiki/File:157763_felix-blume_a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav) | felix-blume | CC0 |
+| [161691 felixblume dolphin-screaming-underwater-in-caribbean-sea-mexico.wav](https://commons.wikimedia.org/wiki/File:161691_felixblume_dolphin-screaming-underwater-in-caribbean-sea-mexico.wav) | The user Felix.Blume  https://freesound.org/people/felix.blu | CC0 |
+| [Humpbackwhale2.ogg](https://commons.wikimedia.org/wiki/File:Humpbackwhale2.ogg) | Spyrogumas | CC0 |
+| [Rattlesnake.ogg](https://commons.wikimedia.org/wiki/File:Rattlesnake.ogg) | non précisé | Public domain |
+| [King Penguin Rookery Audio.oga](https://commons.wikimedia.org/wiki/File:King_Penguin_Rookery_Audio.oga) | Hullwarren | CC BY-SA 3.0 |
+| [Ciconia ciconia bill-clattering.ogg](https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_bill-clattering.ogg) | felix.blume | CC BY-SA 3.0 |
+| [Hirundo rustica - Barn Swallow - XC83449.ogg](https://commons.wikimedia.org/wiki/File:Hirundo_rustica_-_Barn_Swallow_-_XC83449.ogg) | Jonathon Jongsma | CC BY-SA 3.0 |
+| [Alligatorbellowedit.ogg](https://commons.wikimedia.org/wiki/File:Alligatorbellowedit.ogg) | Borisblue | Public domain |
+| [Tawny Owl (Strix aluco).ogg](https://commons.wikimedia.org/wiki/File:Tawny_Owl_%28Strix_aluco%29.ogg) | Chris Taklis | CC BY-SA 4.0 |
+| [Bee buzzing sound (animal noises).opus](https://commons.wikimedia.org/wiki/File:Bee_buzzing_sound_%28animal_noises%29.opus) | Free Sounds Library User Spanac | CC BY 3.0 |
+| [Phoenicopterus roseus - Greater Flamingo XC432217.mp3](https://commons.wikimedia.org/wiki/File:Phoenicopterus_roseus_-_Greater_Flamingo_XC432217.mp3) | Joost van Bruggen | CC BY-SA 4.0 |
+| [Killer whale simple.ogg](https://commons.wikimedia.org/wiki/File:Killer_whale_simple.ogg) | non précisé | Public domain |
+| [White-bellied Sea Eagle (Haliaeetus leucogaster) flight call from Ezhimala, Kerala.wav](https://commons.wikimedia.org/wiki/File:White-bellied_Sea_Eagle_%28Haliaeetus_leucogaster%29_flight_call_from_Ezhimala,_Kerala.wav) | Manoj Karingamadathil | CC BY-SA 4.0 |
+| [Amazona oratrix - Yellow-headed Amazon XC463757.mp3](https://commons.wikimedia.org/wiki/File:Amazona_oratrix_-_Yellow-headed_Amazon_XC463757.mp3) | Oliver Komar | CC BY-SA 4.0 |

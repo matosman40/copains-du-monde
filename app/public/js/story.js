@@ -1,13 +1,15 @@
 // Le village : quatre personnages, leurs histoires pour apprendre des mots, et les missions du jour
 import { logDone } from './admin.js';
-import { target, h, $, $$, D, PALS, CREW, itemById, em, picOf, palPic, sprite, tap, btn, buddy, pick, shuffle, rnd, clamp, routes, go, P, save, today, setg, voice, sayAs, say, tell, txt, snd, fx, burst, burstOn, confetti, setSetting, music, musicQuiet, markWord, pal, setPal, track, preload, unlock, au, current } from './core.js';
+import { ico, BUDDY, target, h, $, $$, D, PALS, CREW, itemById, em, picOf, palPic, sprite, tap, btn, buddy, pick, shuffle, rnd, clamp, routes, go, P, save, today, setg, voice, sayAs, say, tell, txt, snd, fx, burst, burstOn, confetti, setSetting, music, musicQuiet, markWord, pal, setPal, track, preload, unlock, au, current } from './core.js';
 import { scene } from './scene.js';
 import { micOK } from './games.js';
 // Mathieu enseigne toujours le français ; les autres, la langue que l'enfant découvre
-const tgOf = w => w === 'mathieu' ? 'fr' : target(), hpOf = w => tgOf(w) === 'fr' ? (setg('ui') === 'id' ? 'id' : null) : 'fr';
+// ou bien la langue choisie au village : les cinq copains parlent alors tous la même
+const IX = { id: 0, fr: 1, en: 2, es: 3 }, choisie = () => { const l = P()?.stl; return IX[l] === undefined ? null : l; };
+const tgOf = w => choisie() || (w === 'mathieu' ? 'fr' : target()), hpOf = w => tgOf(w) === setg('ui') ? null : setg('ui');
 const line = (w, key, l = tgOf(w)) => `a/${w}-${l}/${key}.mp3`;
-const C2 = (w, a) => tgOf(w) === 'id' ? a : [a[1], hpOf(w) ? a[0] : ''], W2 = { id: ['Bersamamu', 'Ikut aku!'], fr: ['Avec toi', 'Viens avec moi !'] };
-const title = s => setg('ui') === 'id' ? s.ti : s.t;
+const C2 = (w, a) => [a[IX[tgOf(w)]], hpOf(w) ? a[IX[hpOf(w)]] : ''], W2 = { en: ['With you', 'Come with me!'], es: ['Contigo', '¡Ven conmigo!'], id: ['Bersamamu', 'Ikut aku!'], fr: ['Avec toi', 'Viens avec moi !'] };
+const title = s => ({ id: s.ti, en: s.te, es: s.ts })[setg('ui')] || s.t;
 export const storyRoute = id => go('histoire', { id });
 
 /* ---------- Missions du jour ---------- */
@@ -16,7 +18,7 @@ const KIND = { listen: 'mots', memory: 'mots', animalNoise: 'mots', speak: 'mots
 const quest = () => { const p = P(); if (p.quest?.d !== today()) p.quest = { d: today(), k: {} }; return p.quest; };
 export function giveQuest(f) { const k = KIND[f]; if (k && !quest().k[k]) { quest().k[k] = 1; save(); } }
 export function quests(ctx) {
-  const q = quest(), ks = Object.keys(QK).filter(k => k !== 'histoire' || (setg('langs').includes('id') || setg('ui') === 'id')), all = ks.every(k => q.k[k]);
+  const q = quest(), ks = Object.keys(QK), all = ks.every(k => q.k[k]);
   const box = tap(h('button.chest' + (all && !q.done ? '.open' : '') + (q.done ? '.gone' : ''), { type: 'button', 'aria-label': 'Coffre du jour' }, em('🎁')), () => { if (!all || q.done) { box.classList.remove('shake'); void box.offsetWidth; box.classList.add('shake'); snd.no(); return; } q.done = 1; save(); go('bravo', { stars: 2, back: 'carte', args: {} }); });
   return h('div.quests', null, ...ks.map(k => tap(h('button.q' + (q.k[k] ? '.on' : ''), { type: 'button', 'aria-label': k }, em(QK[k][0])), () => go(QK[k][1]))), box);
 }
@@ -28,6 +30,8 @@ const head = (ctx, back, args) => h('header.bar', null, btn('round.home', em(bac
 routes.village = ctx => {
   ctx.el.append(scene('village'), head(ctx, 'carte')); const row = h('div.folks', null, ...CREW.map((w, i) => { const s = sprite(w), n = Object.keys(P().st || {}).filter(k => HOME[w].includes(k)).length; s.style.animationDelay = i * -.5 + 's'; const b = tap(h('button.folkb', { type: 'button', style: `--c:${PALS[w].c}` }, s, h('b.sign', null, PALS[w].n), h('span.dots', null, ...HOME[w].map((_, k) => h('i' + (k < n ? '.on' : ''))))), async () => { s.pose('joie'); snd.whoosh(); await ctx.wait(260); go('copain', { w }); }); setTimeout(() => ctx.alive && s.pose('coucou', 1400), 700 + i * 420); return b; }));
   const b = buddy(ctx, 'fr'); ctx.el.append(row); if (!PALS[pal()].s) ctx.el.append(b.el); b.say('village');
+  // en quelle langue raconte-t-on ? par défaut, Mathieu parle français et ses amis indonésien
+  const ch = h('div.vlg', null, ...['id', 'fr', 'en', 'es'].map(l => { const x = tap(h('button.vl' + (choisie() === l ? '.on' : ''), { type: 'button', 'aria-label': BUDDY[l].l }, h('b.sel', null, l.toUpperCase())), () => { P().stl = choisie() === l ? null : l; save(); $$('.vl', ch).forEach(y => y.classList.toggle('on', y === x && !!P().stl)); voice(line('shabila', 'h_moi')); }); return x; })); $('.bar', ctx.el).append(h('span.vlgt', null, ico('chats-circle-b')), ch);
 };
 const TICKLE = ['joie', 'victoire', 'fachee', 'coucou', 'joie'];
 routes.copain = async (ctx, { w }) => {
@@ -42,13 +46,13 @@ routes.copain = async (ctx, { w }) => {
 /* ---------- Histoires ---------- */
 const GONG = [[0, '#ef3e3e'], [1, '#ffb52e'], [2, '#4fbf4a'], [4, '#3f8cff'], [5, '#a052d9']];
 routes.histoire = async (ctx, { id }) => {
-  const st = ST[id], P0 = P(), tg = tgOf(st.w), hp = hpOf(st.w); P0.st ||= {}; const seen = P0.st[id] || 0, trad = hpOf(st.w) && setg('trad') && seen < 2, learned = new Map(); music({ umpet: 'cachette', ultah: 'parade' }[id] || PALS[st.w].m); ctx.clean.push(() => music(track()));
+  const st = ST[id], P0 = P(), tg = tgOf(st.w), hp = hpOf(st.w); P0.st ||= {}; const seen = P0.st[id + (choisie() ? ':' + tg : '')] || 0, trad = hpOf(st.w) && setg('trad') && seen < 2, learned = new Map(); music({ umpet: 'cachette', ultah: 'parade' }[id] || PALS[st.w].m); ctx.clean.push(() => music(track()));
   let bg = scene(st.bg); ctx.el.append(bg, head(ctx, 'copain', { w: st.w })); const cast = {}, team = h('div.team'), bub = h('div.speech'), stage = h('div.sstage'), prog = h('div.prog.sp2', null, ...st.steps.map(() => h('i'))); $('.bar', ctx.el).append(prog); $('.bar .sp', ctx.el).remove();
   const bag = st.bag ? h('div.bag', null, h('div.inbag'), em(st.bag)) : null; ctx.el.append(team, bub, stage, bag || ''); let now = null;
   const enter = async w => { if (cast[w]) return cast[w]; const s = sprite(w); cast[w] = s; const box = h('div.actor', null, s); team.append(box); s.walk(true); box.classList.add('walkin'); await ctx.wait(1150); s.pose('repos'); tap(box, () => { box.classList.remove('jump'); void box.offsetWidth; box.classList.add('jump'); s.pose('joie', 900); snd.up(); }); return s; };
   const speak = async (e, i, pose) => { // indonésien, puis français tant que l'histoire est nouvelle
     const w = e.w, s = await enter(w), key = `z_${id}_${i}`; Object.entries(cast).forEach(([k, x]) => x.parentNode.classList.toggle('on', k === w)); now = () => ctx.live(voice(line(w, key)));
-    const fr = hp && btn('frb', em(hp === 'fr' ? '🐓' : '🦧'), () => voice(line(w, key, hp)), 'Traduire'); bub.replaceChildren(h('b', null, e[tg]), hp ? h('small', null, e[hp]) : '', fr || ''); bub.classList.remove('on'); void bub.offsetWidth; bub.classList.add('on'); bub.style.setProperty('--c', PALS[w].c);
+    const fr = hp && btn('frb', em(BUDDY[hp].e), () => voice(line(w, key, hp)), 'Traduire'); bub.replaceChildren(h('b', null, e[tg]), hp ? h('small', null, e[hp]) : '', fr || ''); bub.classList.remove('on'); void bub.offsetWidth; bub.classList.add('on'); bub.style.setProperty('--c', PALS[w].c);
     s.pose(pose || 'coucou'); s.classList.add('chat'); await now(); if (trad) { await ctx.wait(200); await ctx.live(voice(line(w, key, hp))); } s.classList.remove('chat'); if (!pose || pose === 'coucou') s.pose('repos'); return s;
   };
   tap(bub, () => now?.());
@@ -83,7 +87,7 @@ routes.histoire = async (ctx, { id }) => {
     },
     async face(e, i) {
       const F = { senang: 'tres_joyeuse', sedih: 'triste', marah: 'colere', kaget: 'surprise' }, ms = shuffle([e.m, ...shuffle(Object.keys(F).filter(k => k !== e.m)).slice(0, 2)]), who = shuffle(e.m === 'kaget' || ms.includes('kaget') ? ['doudou', 'shabila', 'fira'] : CREW), els = ms.map((m, k) => { const s = sprite(who[k], 'facec'); s.face(F[m]); return h('button.card', { type: 'button' }, s); }); let end = false; cards(els); speak(e, i, { senang: 'joie', sedih: 'triste', marah: 'colere', kaget: 'coucou' }[e.m]);
-      await new Promise(r => els.forEach((c, k) => tap(c, async () => { if (end || c.classList.contains('off')) return; if (ms[k] === e.m) { end = true; snd.good(); c.classList.add('yes'); burstOn(c); c.append(h('span.lbl.sel', null, tg === 'id' ? ms[k] : { senang: 'content', sedih: 'triste', marah: 'en colère', kaget: 'surpris' }[ms[k]])); els.forEach(x => x !== c && x.classList.add('fade')); await ctx.wait(300); await cheer('doudou'); r(); } else { c.classList.add('off'); oops('doudou'); } })));
+      await new Promise(r => els.forEach((c, k) => tap(c, async () => { if (end || c.classList.contains('off')) return; if (ms[k] === e.m) { end = true; snd.good(); c.classList.add('yes'); burstOn(c); c.append(h('span.lbl.sel', null, { fr: { senang: 'content', sedih: 'triste', marah: 'en colère', kaget: 'surpris' }, en: { senang: 'happy', sedih: 'sad', marah: 'angry', kaget: 'surprised' }, es: { senang: 'contento', sedih: 'triste', marah: 'enfadado', kaget: 'sorprendido' } }[tg]?.[ms[k]] || ms[k])); els.forEach(x => x !== c && x.classList.add('fade')); await ctx.wait(300); await cheer('doudou'); r(); } else { c.classList.add('off'); oops('doudou'); } })));
     },
     async breathe(e, i) { const o = h('div.breath', null, em('🎈')); stage.replaceChildren(o); await speak(e, i); for (let k = 0; k < 3; k++) { o.classList.add('in'); snd.up(); await ctx.wait(2600); o.classList.remove('in'); snd.whoosh(); await ctx.wait(2600); } await cheer(e.w); },
     async simon(e, i) {
@@ -98,7 +102,7 @@ routes.histoire = async (ctx, { id }) => {
     },
   };
   await ctx.wait(400); for (let i = 0; i < st.steps.length; i++) { [...prog.children].forEach((x, j) => { x.classList.toggle('on', j < i); x.classList.toggle('cur', j === i); }); await T[st.steps[i].t](st.steps[i], i); }
-  P0.st[id] = seen + 1; giveQuest('histoire'); save(); bag?.remove(); bub.classList.remove('on');
+  P0.st[id] = (P0.st[id] || 0) + 1; if (choisie()) P0.st[id + ':' + tg] = seen + 1; giveQuest('histoire'); save(); bag?.remove(); bub.classList.remove('on');
   if (learned.size > 1) { // on revoit les mots appris
     team.classList.add('side'); const ws = [...learned].slice(0, 6).map(([k, w]) => { const it = itemById[k], c = tap(h('button.card.sm', { type: 'button' }, picOf(it), h('span.lbl.sel', null, it[tg])), async () => { c.classList.add('yes'); burstOn(c, 10); cast[w]?.pose('coucou', 900); await sayAs(w, tg, 'w_' + k); if (!c.dataset.k) { c.dataset.k = 1; left--; } if (left <= 0) next.classList.add('beat'); }); return c; }); let left = ws.length; const next = btn('go', em('▶'), () => fin(), 'Continuer'); let fin; const over = new Promise(r => fin = r); stage.replaceChildren(h('div.opts.recap', null, ...ws), next); await ctx.live(tell('mots_appris')); await over;
   }

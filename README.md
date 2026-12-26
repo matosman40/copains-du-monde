@@ -7,13 +7,20 @@ Un jeu pour apprendre les mots, les lettres et les nombres en **français, angla
 
 ## J'apprends à faire
 
-22 petits ateliers en 3D, à faire du doigt : gratter, brosser, visser, verser, trier, attendre. Chaque geste est expliqué par une voix, en quatre langues.
+27 petits ateliers en 3D, à faire du doigt : gratter, brosser, visser, verser, trier, attendre. Chaque geste est expliqué par une voix, en quatre langues.
 
-- **Les métiers** : fouille de dinosaures, soin du cheval, apiculteur, boulanger, vétérinaire, dentiste, volcan, pompier, mécanicien vélo, fusée, chocolatier, fromager, recyclage, batik.
+- **Les métiers** : fouille de dinosaures, soin du cheval, apiculteur, boulanger, vétérinaire, dentiste, pompier, mécanicien vélo, fusée, chocolatier, fromager, recyclage, batik.
+- **La nature** : volcan, voyage de l'eau, rizière.
 - **Mon corps** : digestion, caries, mains propres, sport et cœur, sommeil.
-- **Je grandis** : patience, politesse, bien parler.
+- **Je grandis** : patience, politesse, bien parler, émotions, traverser la rue, s'occuper d'un bébé.
 
-Une copie des progrès est faite chaque jour dans `/data/sauvegardes` et gardée quatorze jours.
+Les fiches de l'encyclopédie et les ateliers se répondent : l'abeille mène à l'apiculteur, et l'apiculteur à l'abeille.
+
+## Espace admin
+
+À la première ouverture, on choisit un code. Le serveur le vérifie : sans lui, personne ne peut effacer un profil, un message ou une photo, changer les réglages, ni restaurer. Code oublié : `docker exec copains touch /data/oubli-code`, puis rouvrir l'espace admin.
+
+Une copie des progrès est faite chaque jour dans `/data/sauvegardes` et gardée quatorze jours. L'onglet Sauvegardes restaure un profil ou tous. Le bouton « Bilan de la semaine », sur la page d'un enfant, prépare une feuille à imprimer.
 
 ## Installer dans CasaOS
 
@@ -53,7 +60,7 @@ Depuis la version 2.1, l'ancien conteneur `copains-tunnel` ne sert plus : il peu
 - **Les nombres** : compter, comparer, ajouter, enlever, puis nombre caché, rangement, dizaines, heure. La réponse s'écrit à la main et le jeu la lit.
 - **Les puzzles** : puzzle, ombres, labyrinthe, gratte-gratte, points à relier, suites, lettres mélangées.
 - **Le robot** : 17 niveaux de programmation sans lire, avec des blocs à glisser (flèches, boucle, si… sinon).
-- **Le village** : cinq copains et quinze histoires. Mathieu enseigne le français ; Shabila, Fira, Nena et Doudou parlent indonésien.
+- **Le village** : cinq copains et quinze histoires. Mathieu enseigne le français ; Shabila, Fira, Nena et Doudou parlent indonésien. Quatre boutons en haut font raconter toutes les histoires en français, en anglais, en espagnol ou en indonésien.
 - **Je parle** : écouter, répéter, s'entendre, et recevoir des étoiles selon la prononciation.
 - **La musique** : sept instruments et dix airs guidés.
 - **En voyage** : 22 lieux de France, d'Indonésie, d'Espagne, d'Angleterre et des États-Unis, avec des informations sur chaque lieu et chaque pays, et des liens vers l'encyclopédie.
@@ -62,7 +69,7 @@ Depuis la version 2.1, l'ancien conteneur `copains-tunnel` ne sert plus : il peu
 - **La fête** : quatre jeux et une boutique de chapeaux, payés avec les pièces gagnées.
 - **Les photos** : déguisements qui suivent le visage, miroir magique, smileys à imiter, voix rigolotes. Une photo devient un puzzle, un coloriage ou un message.
 - **La famille** : une image à découvrir ensemble chaque semaine, l'avancement de chacun, une messagerie (images, mots parlés, voix, photos, texte), une fresque commune et un livre de mots que tout le monde complète.
-- **Je découvre** : une encyclopédie parlée pour ceux qui ne lisent pas encore. 168 fiches en 12 thèmes (animaux, ferme, dinosaures, plantes, mer, ce qu'on mange, mon corps, météo, machines…), une photo et trois à sept faits par fiche, dans les quatre langues. Les fiches se suivent : l'abeille mène au miel, le miel à la ruche. L'enfant peut poser sa question au micro ; si la fiche n'existe pas, le jeu cherche dans Vikidia.
+- **Je découvre** : une encyclopédie parlée pour ceux qui ne lisent pas encore. 168 fiches en 12 thèmes (animaux, ferme, dinosaures, plantes, mer, ce qu'on mange, mon corps, météo, machines…), une photo et cinq à sept informations par fiche, et le vrai cri de 22 animaux, dans les quatre langues. Les fiches se suivent : l'abeille mène au miel, le miel à la ruche. L'enfant peut poser sa question au micro ; si la fiche n'existe pas, le jeu cherche dans Vikidia.
 - **Les jeux** : morpion, quatre à la suite, memory, dames et échecs. Contre un copain du jeu, à deux sur la tablette, ou à distance, en direct ou un coup par jour.
 - **Jeux de tête** : calcul mental, mots en 60 secondes, dictée, phrase à remettre en ordre, mot caché. À partir de 7 ans.
 - **Les langues**, pour un profil adulte : traducteur à dicter, dialogues à répéter, dictionnaire, correcteur et cartes à revoir.

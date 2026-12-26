@@ -228,6 +228,8 @@ for f in ('ency2_a.txt','ency2_b.txt'):
 BY={x['i']:x for x in ENC}
 for th,a,F in blocs('ency2_plus.txt',2):
     x=BY[a[0]]; x['l']=a[1].split(','); x['f']={l:x['f'][l]+F[l] for l in LG}
+for th,a,F in blocs('ency3.txt',2):
+    x=BY[a[0]]; x['l']=list(dict.fromkeys(a[1].split(',')+x.get('l',[])))[:4]; x['f']={l:x['f'][l]+F[l] for l in LG}
 VOY={a[0]:{'l':a[1].split(','),'f':F} for th,a,F in blocs('voyage2.txt',3)}
 for x in list(ENC)+[{'i':k,'l':[z for z in v['l'] if z!='eiffel']} for k,v in VOY.items()]:
     x.setdefault('l',[]); assert all(z in BY for z in x['l']),(x['i'],x['l'])

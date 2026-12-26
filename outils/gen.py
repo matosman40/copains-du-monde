@@ -10,10 +10,10 @@ for t in T:
     for ln in t[6].strip().split('\n'):
         f=ln.split('|'); it.append({'i':f[0],'e':f[1],'fr':f[2],'en':f[3],'id':f[4],'es':f[5]})
     themes.append({'i':t[0],'e':t[1],'t':dict(zip(('fr','en','id','es'),t[2:6])),'items':it})
-import scen,plus,colo
+import scen,scen_l,plus,colo
 extra=[dict(zip(('i','e','fr','en','id','es'),ln.split('|'))) for ln in X.split('\n')]
 stories=[]
-for i,w,e,t,b,bag,steps in scen.ST: stories.append({'i':i,'w':w,'e':e,'t':t,'ti':scen.TI[i],'bg':b,'bag':bag,'steps':steps})
+for i,w,e,t,b,bag,steps in scen.ST: stories.append({'i':i,'w':w,'e':e,'t':t,'ti':scen.TI[i],'te':scen_l.TE[i][0],'ts':scen_l.TE[i][1],'bg':b,'bag':bag,'steps':steps})
 def page(i,e,skip=5):
     P=colo.load(e); return {'i':i,'v':[32,32],'r':[[re.sub(r'(\d+\.\d{2})\d+',r'\1',d),colo.name(c)]+([c] if a<=skip else []) for d,c,a in P]}
 PG='papillon:🦋 chat:🐱 poisson:🐠 lion:🦁 perroquet:🦜 elephant:🐘 licorne:🦄 grenouille:🐸 coq:🐓 tortue:🐢 dino:🦖 abeille:🐝 hibou:🦉 coccinelle:🐞 chien:🐶 crabe:🦀 pingouin:🐧 maison:🏠 chateau:🏰 fusee:🚀 train:🚂 voiture:🚗 tracteur:🚜 bateau:⛵ helico:🚁 cerfvolant:🪁 cirque:🎪 volcan:🌋 arcenciel:🌈 tournesol:🌻 champignon:🍄 palmier:🌴 cupcake:🧁 gateau:🎂 glace:🍦 pasteque:🍉 cadeau:🎁 couronne:👑'
@@ -34,7 +34,7 @@ for ln in I.strip().split('\n'):
 let={l:[(dict(zip('we',w.split('|'))) if w.split('|')[0] else None) for w in v.split(',')] for l,v in L.items()}
 import ency,faire
 AMIS={a[0]:dict(zip(('fr','en','id','es'),a[1:])) for a in (l.split('|') for l in open('amis.txt').read().strip().split('\n'))}
-D={'faire':faire.lire(),'amis':AMIS,'enct':[dict(zip(('i','e','fr','en','id','es','bg'),x)) for x in ency.TH],'enc':[{k:v for k,v in x.items() if k!='w'} for x in ency.ENC],'themes':themes,'ins':ins,'let':let,'num':{l:v.split(',') for l,v in N.items()},'cri':{k:dict(zip(('fr','en','id','es'),v.split('|'))) for k,v in CRI.items()},'names':[slug(p) for p in PRENOMS],'extra':extra,'stories':stories,'chars':scen.CH,'colo':pages,'syc':plus.SYC,'split':{l:{x.split(':')[0]:x.split(':')[1].split('-') for x in v.split()} for l,v in plus.SPLIT.items()},'phr':[dict(zip(('a','b','fr','en','id','es'),r)) for r in plus.rows(plus.PHR)],'places':[{**dict(zip(('c','i','fr','en','id','es'),r)),**ency.VOY[r[1]]} for r in plus.rows(plus.LIEUX)],'pays':{k[1:]:v for k,v in ency.VOY.items() if k[0]=='@'},'G':G['G'],'S':G['S']}
+D={'faire':faire.lire(),'amis':AMIS,'enct':[dict(zip(('i','e','fr','en','id','es','bg'),x)) for x in ency.TH],'enc':[{k:v for k,v in x.items() if k!='w'} for x in ency.ENC],'themes':themes,'ins':ins,'let':let,'num':{l:v.split(',') for l,v in N.items()},'cri':{k:dict(zip(('fr','en','id','es'),v.split('|'))) for k,v in CRI.items()},'crf':[x['i'] for x in ency.ENC if os.path.exists(P+'s/c_'+x['i']+'.mp3')],'names':[slug(p) for p in PRENOMS],'extra':extra,'stories':stories,'chars':{w:{k:[*v,*scen_l.CH[w][k]] for k,v in c.items()} for w,c in scen.CH.items()},'colo':pages,'syc':plus.SYC,'split':{l:{x.split(':')[0]:x.split(':')[1].split('-') for x in v.split()} for l,v in plus.SPLIT.items()},'phr':[dict(zip(('a','b','fr','en','id','es'),r)) for r in plus.rows(plus.PHR)],'places':[{**dict(zip(('c','i','fr','en','id','es'),r)),**ency.VOY[r[1]]} for r in plus.rows(plus.LIEUX)],'pays':{k[1:]:v for k,v in ency.VOY.items() if k[0]=='@'},'G':G['G'],'S':G['S']}
 open(P+'js/data.js','w').write('// Fichier généré : vocabulaire, consignes, tracés\nexport const D='+json.dumps(D,ensure_ascii=False,separators=(',',':'))+';\n')
 open(P+'js/net.js','w').write('// Fichier généré : poids du réseau de lecture des chiffres\nexport const NET='+open('digits.json').read()+';\n')
 fs={re.sub('-fe0f','',f[:-5]):f for f in sorted(os.listdir(ED),reverse=True)}

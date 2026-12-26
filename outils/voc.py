@@ -281,7 +281,8 @@ OP={'fr':'plus|moins|égale','en':'plus|minus|equals','id':'tambah|kurang|sama d
 CRI={ # le cri dans chaque langue
 'chat':'Miaou !|Meow!|Meong!|¡Miau!','chien':'Ouaf ouaf !|Woof woof!|Guk guk!|¡Guau guau!','vache':'Meuh !|Moo!|Moo!|¡Muu!',
 'cochon':'Groin groin !|Oink oink!|Ngok ngok!|¡Oinc oinc!','mouton':'Bêêê !|Baa!|Mbek!|¡Bee!','poule':'Cot cot cot !|Cluck cluck!|Petok petok!|¡Cocorocó!',
-'grenouille':'Croa croa !|Ribbit!|Kwek kwek!|¡Croac croac!','coq':'Cocorico !|Cock-a-doodle-doo!|Kukuruyuk!|¡Quiquiriquí!'}
+'grenouille':'Croa croa !|Ribbit!|Kwek kwek!|¡Croac croac!','coq':'Cocorico !|Cock-a-doodle-doo!|Kukuruyuk!|¡Quiquiriquí!',
+'cheval':'Hiii !|Neigh!|Hihihi!|¡Hiii!','elephant':'Pouêêêt !|Toot toot!|Tuut tuut!|¡Turuuut!','tigre':'Grrr !|Roar!|Aum!|¡Grrr!','dauphin':'Clic clic clic !|Click click click!|Klik klik klik!|¡Clic clic clic!'}
 PRENOMS='Margot Mathieu Emma Louise Jade Alice Chloé Lina Rose Léa Anna Mia Julia Léna Inès Zoé Manon Camille Sarah Eva Agathe Juliette Lou Romane Nina Victoire Jeanne Lucie Clara Charlotte Gabriel Léo Raphaël Louis Arthur Jules Adam Lucas Hugo Maël Liam Noah Paul Nathan Tom Théo Ethan Sacha Axel Victor Martin Antoine Noé Robin Séraphin Mathis Maxime Simon Samuel Papa Maman Senara Siti Putri Dewi Ayu Rizky Dimas Bayu Intan Nabila Aisyah Alya Kirana Raka Arya Citra Lestari Wulan'.split()
 
 # mots des histoires, hors des thèmes

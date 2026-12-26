@@ -1,0 +1,590 @@
+tigre|lion,foret
+Il chasse seul, souvent la nuit.|On trouve encore des tigres à Sumatra, en Indonésie. Il faut les protéger.
+Tigers hunt alone, often at night.|There are still tigers in Sumatra, Indonesia. We must protect them.
+Harimau berburu sendirian, sering di malam hari.|Harimau masih hidup di Sumatra, Indonesia. Kita harus melindunginya.
+Caza solo, a menudo de noche.|Todavía hay tigres en Sumatra, en Indonesia. Hay que protegerlos.
+loup|renard,foret
+Les petits du loup s'appellent des louveteaux.|Il peut marcher des dizaines de kilomètres en une nuit.
+Baby wolves are called pups.|A wolf can walk dozens of kilometres in one night.
+Seluruh kawanan membantu merawat anak serigala.|Serigala bisa berjalan puluhan kilometer dalam semalam.
+Las crías del lobo se llaman lobeznos.|Puede andar decenas de kilómetros en una noche.
+renard|loup,poule,foret
+Il mange des souris, des fruits et des insectes.|En hiver, il s'enroule dans sa queue pour avoir chaud.
+It eats mice, fruit and insects.|In winter, it curls up in its tail to keep warm.
+Rubah makan tikus, buah dan serangga.|Saat dingin, rubah menghangatkan diri dengan ekornya.
+Come ratones, frutas e insectos.|En invierno, se enrolla en su cola para tener calor.
+oursbrun|ourspolaire,miel,foret
+Avant l'hiver, il mange beaucoup pour faire des réserves.|L'ourson est tout petit à la naissance : il tient dans deux mains.
+Before winter, it eats a lot to store fat.|A newborn cub is tiny: it fits in two hands.
+Sebelum musim dingin, beruang makan banyak sekali.|Anak beruang yang baru lahir sangat kecil, muat di dua tangan.
+Antes del invierno, come mucho para tener reservas.|Al nacer, el osezno es muy pequeño: cabe en dos manos.
+chauvesouris|hibou,moustique,oreille
+Une petite chauve-souris attrape des centaines d'insectes en une nuit.|Ses ailes sont faites de peau, tendue entre ses longs doigts.
+A small bat catches hundreds of insects in one night.|Its wings are made of skin stretched between long fingers.
+Kelelawar kecil menangkap ratusan serangga dalam semalam.|Sayapnya terbuat dari kulit di antara jari-jarinya yang panjang.
+Un murciélago pequeño atrapa cientos de insectos en una noche.|Sus alas son de piel, estirada entre sus largos dedos.
+castor|riviere,arbre,ecureuil
+Ses grandes dents orange poussent toute sa vie.|L'entrée de sa maison est cachée sous l'eau.
+Its big orange teeth keep growing all its life.|The entrance to its home is hidden under water.
+Gigi besarnya yang oranye terus tumbuh seumur hidup.|Pintu rumahnya tersembunyi di bawah air.
+Sus grandes dientes naranjas crecen toda la vida.|La entrada de su casa está escondida bajo el agua.
+ecureuil|gland,foret,castor
+Il descend des arbres la tête en bas.|Son nid rond est caché dans les branches.
+It climbs down trees head first.|Its round nest is hidden in the branches.
+Tupai turun dari pohon dengan kepala di bawah.|Sarangnya bulat dan tersembunyi di dahan.
+Baja de los árboles cabeza abajo.|Su nido redondo está escondido entre las ramas.
+rhinoceros|elephant,hippopotame,peau
+Sa corne est faite comme nos ongles.|À Java, en Indonésie, il reste moins de cent rhinocéros. Ils vivent dans un parc protégé.
+Its horn is made of the same stuff as our nails.|In Java, Indonesia, fewer than one hundred rhinos are left. They live in a protected park.
+Culanya terbuat dari bahan seperti kuku kita.|Di Jawa, badak tinggal kurang dari seratus ekor. Mereka hidup di taman yang dilindungi.
+Su cuerno está hecho de lo mismo que nuestras uñas.|En Java, en Indonesia, quedan menos de cien rinocerontes. Viven en un parque protegido.
+hippopotame|rhinoceros,riviere,crocodile
+Il ne nage pas vraiment : il marche au fond de l'eau.|Son nom veut dire cheval du fleuve.
+It does not really swim: it walks on the bottom.|Its name means river horse.
+Kuda nil tidak benar-benar berenang. Ia berjalan di dasar sungai.|Namanya berarti kuda sungai.
+No nada de verdad: camina por el fondo del agua.|Su nombre quiere decir caballo de río.
+zebre|cheval,lion,girafe
+Les zèbres vivent en groupe, souvent près des girafes et des gnous.|Leurs rayures gênent les mouches, qui n'arrivent pas bien à se poser.
+Zebras live in groups, often near giraffes and wildebeest.|Their stripes confuse flies, which cannot land easily.
+Zebra hidup berkelompok, sering dekat jerapah.|Garis-garisnya membuat lalat susah hinggap.
+Las cebras viven en grupo, a menudo cerca de las jirafas.|Sus rayas molestan a las moscas, que no logran posarse bien.
+koala|kangourou,arbre,sommeil
+Ce n'est pas un ours : il porte son bébé dans une poche.|Ses doigts ont des empreintes, presque comme les nôtres.
+It is not a bear: it carries its baby in a pouch.|Its fingers have prints, almost like ours.
+Koala bukan beruang. Bayinya hidup di dalam kantung.|Jarinya punya sidik jari, mirip dengan kita.
+No es un oso: lleva a su bebé en una bolsa.|Sus dedos tienen huellas, casi como las nuestras.
+crocodile|serpent,hippopotame,oeufdino
+Ses yeux et ses narines dépassent de l'eau pour surveiller et respirer.|Il existait déjà au temps des dinosaures.
+Its eyes and nostrils stay above the water to watch and breathe.|Its family already lived at the time of the dinosaurs.
+Mata dan hidungnya di atas air untuk mengintai dan bernapas.|Keluarga buaya sudah ada sejak zaman dinosaurus.
+Sus ojos y su nariz salen del agua para vigilar y respirar.|Su familia ya existía en tiempos de los dinosaurios.
+serpent|crocodile,oeuf,verdeterre
+Il avale ses repas entiers, sans mâcher.|La plupart des serpents ont peur de nous. On les laisse tranquilles.
+It swallows its food whole, without chewing.|Most snakes are afraid of us. We leave them alone.
+Ular menelan makanannya utuh, tanpa mengunyah.|Kebanyakan ular takut pada kita. Jangan diganggu.
+Se traga la comida entera, sin masticar.|Casi todas las serpientes nos tienen miedo. Hay que dejarlas tranquilas.
+grenouille|moustique,nenuphar,pluie
+Elle boit et respire aussi par la peau.|Les mâles coassent pour appeler les femelles.
+It also drinks and breathes through its skin.|The males croak to call the females.
+Katak juga minum dan bernapas lewat kulitnya.|Katak jantan bersuara untuk memanggil betina.
+También bebe y respira por la piel.|Los machos croan para llamar a las hembras.
+dromadaire|cactus,cheval,laine
+Ses longs cils protègent ses yeux du sable.|Le chameau est son cousin : lui, il a deux bosses.
+Its long eyelashes protect its eyes from the sand.|Its cousin, the Bactrian camel, has two humps.
+Bulu matanya yang panjang melindungi mata dari pasir.|Sepupunya, unta Baktria, punya dua punuk.
+Sus largas pestañas protegen sus ojos de la arena.|El camello es su primo: tiene dos jorobas.
+vache|lait,fromage,cheval
+Son estomac a quatre parties.|Chaque vache a ses taches à elle.
+Its stomach has four parts.|Every cow has its own pattern of spots.
+Perut sapi punya empat bagian.|Setiap sapi punya belang yang berbeda.
+Su estómago tiene cuatro partes.|Cada vaca tiene sus propias manchas.
+lait|vache,fromage,squelette
+Tous les bébés mammifères boivent du lait, même les baleines.|On chauffe le lait pour enlever les microbes.
+All baby mammals drink milk, even whales.|We heat milk to remove the germs.
+Semua bayi mamalia minum susu, bahkan paus.|Susu dipanaskan supaya kumannya hilang.
+Todas las crías de mamífero beben leche, hasta las ballenas.|Calentamos la leche para quitar los microbios.
+fromage|lait,vache,chevre
+Il faut environ dix litres de lait pour faire un kilo de fromage dur.|Certains fromages attendent plus d'un an dans une cave.
+It takes about ten litres of milk to make one kilo of hard cheese.|Some cheeses wait more than a year in a cellar.
+Untuk satu kilo keju keras, perlu sekitar sepuluh liter susu.|Ada keju yang disimpan lebih dari satu tahun.
+Hacen falta unos diez litros de leche para un kilo de queso duro.|Algunos quesos esperan más de un año en una bodega.
+mouton|laine,chevre
+Les moutons se reconnaissent entre eux par leur visage.|Le chien de berger aide à les garder ensemble.
+Sheep can recognise each other's faces.|The sheepdog helps keep them together.
+Domba bisa mengenali wajah temannya.|Anjing gembala membantu menjaga kawanan domba.
+Las ovejas se reconocen por la cara.|El perro pastor ayuda a mantenerlas juntas.
+laine|mouton,hiver,chevre
+La laine garde la chaleur, même un peu mouillée.|On peut la teindre de toutes les couleurs.
+Wool keeps you warm, even when it is a bit wet.|We can dye it any colour.
+Wol tetap hangat walaupun sedikit basah.|Wol bisa diwarnai macam-macam.
+La lana da calor, incluso un poco mojada.|Se puede teñir de todos los colores.
+poule|oeuf,plume,renard
+Elle dort perchée sur une branche ou un bâton.|Le coq est le papa, et le poussin, le petit.
+It sleeps perched on a branch or a stick.|The father is the rooster, and the baby is the chick.
+Ayam tidur bertengger di dahan atau tongkat.|Ayam jantan adalah ayahnya, dan anak ayam adalah bayinya.
+Duerme subida a una rama o a un palo.|El gallo es el papá, y el pollito, la cría.
+oeuf|poule,nid,oeufdino
+La coquille a des petits trous invisibles : le poussin respire à travers.|Le poussin casse sa coquille avec une petite pointe sur son bec.
+The shell has tiny holes, so the chick can breathe.|The chick breaks the shell with a little point on its beak.
+Kulit telur punya lubang kecil supaya anak ayam bisa bernapas.|Anak ayam memecahkan kulitnya dengan ujung paruh.
+La cáscara tiene agujeritos para que el pollito respire.|El pollito rompe la cáscara con una puntita del pico.
+cochon|tracteur,vache,mouton
+Il sent très bien les odeurs, même sous la terre.|Le bébé cochon s'appelle le porcelet.
+It has a great sense of smell, even for things underground.|A baby pig is called a piglet.
+Penciumannya tajam sekali, bahkan sampai ke dalam tanah.|Bayi babi sering tidur berdekatan supaya hangat.
+Huele muy bien, incluso lo que está bajo tierra.|La cría del cerdo se llama lechón.
+cheval|zebre,dromadaire,tracteur
+Ses oreilles bougent et montrent son humeur.|Le petit s'appelle le poulain. Il marche une ou deux heures après sa naissance.
+Its ears move and show its mood.|The baby is called a foal. It can walk one or two hours after birth.
+Telinganya bergerak dan menunjukkan perasaannya.|Anak kuda bisa berjalan satu atau dua jam setelah lahir.
+Sus orejas se mueven y muestran su humor.|La cría se llama potro. Camina una o dos horas después de nacer.
+chevre|mouton,fromage,montagne
+Ses yeux ont une pupille allongée, comme un trait.|Avec son lait, on fait du fromage de chèvre.
+Its eyes have long pupils, like a line.|Goat's cheese is made with its milk.
+Matanya punya pupil yang panjang seperti garis.|Susunya dibuat menjadi keju kambing.
+Sus ojos tienen una pupila alargada, como una raya.|Con su leche se hace queso de cabra.
+tracteur|ble,cheval,camion
+Avant le tracteur, des chevaux et des bœufs tiraient la charrue.|Il roule lentement, mais il est très fort.
+Before tractors, horses and oxen pulled the plough.|It is slow, but very strong.
+Sebelum ada traktor, bajak ditarik kuda dan kerbau.|Traktor berjalan pelan, tetapi sangat kuat.
+Antes del tractor, los caballos y los bueyes tiraban del arado.|Va despacio, pero tiene mucha fuerza.
+miel|abeille,ruche,pollen
+Son goût change avec les fleurs : lavande, acacia, forêt…|Le miel se garde très longtemps. Un bébé de moins d'un an ne doit pas en manger.
+Its taste changes with the flowers: lavender, acacia, forest…|Honey keeps for a very long time. Babies under one must not eat it.
+Rasanya berbeda tergantung bunganya.|Madu tahan sangat lama. Bayi di bawah satu tahun tidak boleh memakannya.
+Su sabor cambia con las flores: lavanda, acacia, bosque…|La miel se conserva mucho tiempo. Un bebé de menos de un año no debe comerla.
+ruche|abeille,miel,pollen
+Des gardiennes surveillent l'entrée.|L'été, les abeilles battent des ailes pour rafraîchir la ruche.
+Guard bees watch the entrance.|In summer, bees flap their wings to cool the hive.
+Lebah penjaga mengawasi pintu masuknya.|Saat panas, lebah mengepakkan sayap untuk mendinginkan sarang.
+Unas guardianas vigilan la entrada.|En verano, las abejas baten las alas para refrescar la colmena.
+pollen|abeille,rose,vent
+Le vent transporte aussi le pollen, parfois très loin.|Au printemps, il fait éternuer certaines personnes.
+The wind also carries pollen, sometimes very far.|In spring, it makes some people sneeze.
+Angin juga membawa serbuk sari, kadang sangat jauh.|Serbuk sari bisa membuat sebagian orang bersin.
+El viento también lleva el polen, a veces muy lejos.|En primavera, hace estornudar a algunas personas.
+chenille|papillon,feuille,nid
+Certaines chenilles ont des poils qui piquent : on regarde sans toucher.|La chenille du ver à soie fabrique le fil de soie.
+Some caterpillars have stinging hairs: look, but do not touch.|The silkworm caterpillar makes silk thread.
+Ada ulat yang bulunya gatal. Lihat saja, jangan disentuh.|Ulat sutra membuat benang sutra.
+Algunas orugas tienen pelos que pican: se miran sin tocar.|El gusano de seda fabrica el hilo de seda.
+libellule|moustique,nenuphar,riviere
+Quand elle est petite, elle vit sous l'eau.|Ses gros yeux voient presque tout autour d'elle.
+When it is young, it lives under water.|Its big eyes can see almost all around it.
+Saat masih kecil, capung hidup di dalam air.|Matanya yang besar bisa melihat hampir ke segala arah.
+Cuando es pequeña, vive bajo el agua.|Sus grandes ojos ven casi todo a su alrededor.
+moustique|grenouille,chauvesouris,libellule
+Il pond ses œufs dans l'eau qui ne bouge pas.|Une moustiquaire protège quand on dort.
+It lays its eggs in still water.|A mosquito net protects us while we sleep.
+Nyamuk bertelur di air yang tenang.|Kelambu melindungi kita saat tidur.
+Pone sus huevos en el agua quieta.|Un mosquitero nos protege cuando dormimos.
+verdeterre|racine,feuille,poule
+Il mange les feuilles mortes et les transforme en bonne terre.|Il sort quand il pleut, car sa peau doit rester humide.
+It eats dead leaves and turns them into good soil.|It comes out when it rains, because its skin must stay moist.
+Cacing makan daun kering dan mengubahnya menjadi tanah subur.|Cacing keluar saat hujan karena kulitnya harus lembap.
+Come hojas secas y las convierte en buena tierra.|Sale cuando llueve, porque su piel debe estar húmeda.
+luciole|etoile,coccinelle,foret
+Sa lumière ne chauffe pas.|Ce n'est pas une mouche, mais un coléoptère, comme la coccinelle.
+Its light does not get hot.|It is not a fly but a beetle, like the ladybird.
+Cahayanya tidak panas.|Kunang-kunang adalah sejenis kumbang.
+Su luz no calienta.|No es una mosca, sino un escarabajo, como la mariquita.
+aigle|nid,montagne,plume
+Il attrape ses proies avec ses griffes puissantes.|En Indonésie, l'oiseau du drapeau national, le Garuda, ressemble à un aigle.
+It catches its prey with powerful claws.|Indonesia's national symbol, the Garuda, looks like an eagle.
+Elang menangkap mangsa dengan cakarnya yang kuat.|Lambang negara Indonesia, Garuda, mirip dengan elang.
+Atrapa a sus presas con sus fuertes garras.|El símbolo de Indonesia, el Garuda, se parece a un águila.
+hirondelle|printemps,nid,cigogne
+Elle mange des insectes en plein vol.|Elle revient souvent au même nid, année après année.
+It eats insects while flying.|It often comes back to the same nest, year after year.
+Burung layang-layang makan serangga sambil terbang.|Ia sering kembali ke sarang yang sama setiap tahun.
+Come insectos mientras vuela.|A menudo vuelve al mismo nido, año tras año.
+cigogne|nid,hirondelle,grenouille
+Elle plane sur l'air chaud pour se reposer en voyageant.|En France, on en voit beaucoup en Alsace.
+It glides on warm air to rest while travelling.|In France, you can see many of them in Alsace.
+Bangau melayang di udara hangat supaya tidak cepat lelah.|Di Prancis, banyak bangau hidup di Alsace.
+Planea sobre el aire caliente para descansar mientras viaja.|En España, muchas hacen su nido en los campanarios.
+picvert|arbre,nid,foret
+Sa langue est très longue et collante pour attraper les fourmis.|Son cri ressemble à un rire.
+Its tongue is very long and sticky, to catch ants.|Its call sounds like laughter.
+Lidahnya sangat panjang dan lengket untuk menangkap semut.|Suaranya mirip orang tertawa.
+Su lengua es muy larga y pegajosa para atrapar hormigas.|Su canto parece una risa.
+nid|oeuf,plume,hirondelle
+Le plus petit nid est celui du colibri : il est grand comme une demi-coquille de noix.|Certains oiseaux tissent leur nid comme un panier.
+The smallest nest belongs to the hummingbird: it is as big as half a walnut shell.|Some birds weave their nest like a basket.
+Sarang paling kecil adalah sarang kolibri, sebesar setengah kulit kenari.|Burung manyar menganyam sarangnya seperti keranjang.
+El nido más pequeño es el del colibrí: es como media cáscara de nuez.|Algunos pájaros tejen su nido como una cesta.
+plume|paon,poule,nid
+Les plumes tombent et repoussent, comme nos cheveux.|Celles du canard sont grasses : l'eau glisse dessus.
+Feathers fall out and grow back, like our hair.|A duck's feathers are oily, so water slides off.
+Bulu bisa rontok dan tumbuh lagi, seperti rambut kita.|Bulu bebek berminyak, jadi air tidak menempel.
+Las plumas se caen y vuelven a crecer, como nuestro pelo.|Las del pato son grasas: el agua resbala.
+brachiosaure|girafe,feuille,fossile
+Il avalait des plantes toute la journée.|Il était aussi haut qu'un immeuble de quatre étages.
+It swallowed plants all day long.|It was as tall as a four-storey building.
+Ia makan tumbuhan sepanjang hari.|Tingginya seperti gedung empat lantai.
+Tragaba plantas todo el día.|Era tan alto como un edificio de cuatro pisos.
+spinosaure|crocodile,trex,fossile
+Il était plus long que le tyrannosaure.|On a trouvé ses os dans le désert, en Afrique.
+It was longer than the Tyrannosaurus.|Its bones were found in the desert, in Africa.
+Tubuhnya lebih panjang dari Tyrannosaurus.|Tulangnya ditemukan di gurun Afrika.
+Era más largo que el tiranosaurio.|Sus huesos se encontraron en el desierto, en África.
+mammouth|elephant,neige,fossile
+Ses défenses étaient longues et toutes courbées.|On en a retrouvé, gelés dans la glace, avec leurs poils.
+Its tusks were long and curved.|Some were found frozen in the ice, with their hair.
+Gadingnya panjang dan melengkung.|Ada mamut yang ditemukan beku di es, lengkap dengan bulunya.
+Sus colmillos eran largos y curvados.|Se han encontrado algunos congelados en el hielo, con su pelo.
+oeufdino|oeuf,fossile,crocodile
+Les plus gros œufs étaient grands comme un ballon.|Certains dinosaures couvaient leur nid, comme les oiseaux.
+The biggest eggs were as large as a ball.|Some dinosaurs sat on their nests, like birds.
+Telur yang paling besar sebesar bola.|Ada dinosaurus yang mengerami telurnya seperti burung.
+Los huevos más grandes eran como un balón.|Algunos dinosaurios incubaban su nido, como los pájaros.
+meteorite|etoile,comete,fossile
+Les plus petites brûlent dans le ciel : ce sont les étoiles filantes.|On peut toucher de vraies météorites dans certains musées.
+The smallest ones burn up in the sky: they are shooting stars.|You can touch real meteorites in some museums.
+Yang paling kecil terbakar di langit. Itulah bintang jatuh.|Di beberapa museum, kita bisa menyentuh meteorit asli.
+Las más pequeñas arden en el cielo: son las estrellas fugaces.|En algunos museos se pueden tocar meteoritos de verdad.
+dauphin|orque,baleine,vague
+Il dort avec la moitié de son cerveau, pour penser à respirer.|Chaque dauphin a son sifflement à lui, comme un prénom.
+It sleeps with half of its brain, so it remembers to breathe.|Each dolphin has its own whistle, like a name.
+Lumba-lumba tidur dengan setengah otaknya supaya tetap bernapas.|Setiap lumba-lumba punya siulan sendiri, seperti nama.
+Duerme con la mitad del cerebro, para no olvidarse de respirar.|Cada delfín tiene su propio silbido, como un nombre.
+meduse|tortuemer,corail,vague
+Elle existait déjà avant les dinosaures.|La tortue de mer aime la manger. Un sac plastique lui ressemble : on ne le jette jamais à la mer.
+Jellyfish lived even before the dinosaurs.|Sea turtles like to eat them. A plastic bag looks like one, so never throw one into the sea.
+Ubur-ubur sudah ada sebelum dinosaurus.|Penyu suka memakannya. Kantong plastik mirip ubur-ubur, jadi jangan buang ke laut.
+Ya existía antes de los dinosaurios.|A la tortuga marina le gusta comerla. Una bolsa de plástico se le parece: nunca se tira al mar.
+crabe|maree,etoilemer,escargot
+S'il perd une pince, elle peut repousser.|Le bernard-l'ermite est son cousin : il habite dans une coquille vide.
+If it loses a claw, it can grow back.|Its cousin, the hermit crab, lives in an empty shell.
+Kalau capitnya lepas, bisa tumbuh lagi.|Sepupunya, kelomang, tinggal di dalam cangkang kosong.
+Si pierde una pinza, puede volver a crecer.|El cangrejo ermitaño es su primo: vive en una concha vacía.
+etoilemer|crabe,corail,maree
+Elle mange des moules en sortant son estomac de son corps.|Elle n'a pas de sang : l'eau de mer circule dans son corps.
+It eats mussels by pushing its stomach out of its body.|It has no blood: sea water flows through its body.
+Bintang laut makan kerang dengan mengeluarkan perutnya.|Ia tidak punya darah. Air laut mengalir di tubuhnya.
+Come mejillones sacando el estómago de su cuerpo.|No tiene sangre: el agua del mar circula por su cuerpo.
+corail|poissonclown,etoilemer,tortuemer
+Quand l'eau devient trop chaude, il perd ses couleurs.|La plus grande barrière de corail se trouve en Australie.
+When the water gets too warm, it loses its colours.|The biggest coral reef is in Australia.
+Kalau air terlalu panas, karang kehilangan warnanya.|Terumbu karang terbesar ada di Australia.
+Cuando el agua está demasiado caliente, pierde sus colores.|La mayor barrera de coral está en Australia.
+phoque|ourspolaire,manchot,orque
+Le bébé phoque a souvent une fourrure blanche.|Ses moustaches sentent les poissons bouger dans l'eau.
+A baby seal often has white fur.|Its whiskers can feel fish moving in the water.
+Bayi anjing laut sering berbulu putih.|Kumisnya bisa merasakan gerakan ikan di air.
+La cría de foca suele tener el pelo blanco.|Sus bigotes notan los peces que se mueven en el agua.
+orque|dauphin,phoque,baleine
+Les orques chassent ensemble et s'apprennent des astuces.|La grand-mère guide souvent la famille.
+Orcas hunt together and teach each other tricks.|The grandmother often leads the family.
+Paus orca berburu bersama dan saling mengajari cara berburu.|Sang nenek sering memimpin keluarganya.
+Las orcas cazan juntas y se enseñan trucos.|La abuela suele guiar a la familia.
+maree|lune,crabe,vague
+Au Mont-Saint-Michel, la mer s'en va très loin, puis elle revient.|On regarde l'heure des marées avant de se promener sur la plage.
+At Mont-Saint-Michel, in France, the sea goes out very far, then comes back.|Check the tide times before walking on the beach.
+Di Mont-Saint-Michel, Prancis, laut surut sangat jauh lalu kembali.|Lihat jadwal pasang surut sebelum berjalan di pantai.
+En el Monte Saint-Michel, en Francia, el mar se va muy lejos y luego vuelve.|Hay que mirar la hora de las mareas antes de pasear por la playa.
+vague|vent,maree,bateau
+Une vague peut traverser tout l'océan.|On se baigne toujours avec un adulte, là où c'est surveillé.
+A wave can travel across a whole ocean.|Always swim with an adult, where there is a lifeguard.
+Ombak bisa menyeberangi seluruh samudra.|Berenanglah selalu bersama orang dewasa, di tempat yang dijaga.
+Una ola puede cruzar todo el océano.|Hay que bañarse siempre con un adulto, donde haya vigilancia.
+phare|bateau,vague,electricite
+Autrefois, un gardien vivait dans le phare pour allumer la lampe.|Aujourd'hui, presque tous les phares s'allument tout seuls.
+Long ago, a keeper lived in the lighthouse to light the lamp.|Today, almost all lighthouses turn on by themselves.
+Dulu, seorang penjaga tinggal di mercusuar untuk menyalakan lampu.|Sekarang, hampir semua mercusuar menyala sendiri.
+Antes, un farero vivía en el faro para encender la lámpara.|Hoy, casi todos los faros se encienden solos.
+rose|parfum,abeille,pollen
+Il existe des milliers de sortes de roses.|Les abeilles viennent y chercher du pollen.
+There are thousands of kinds of roses.|Bees come to collect its pollen.
+Ada ribuan jenis mawar.|Lebah datang mengambil serbuk sarinya.
+Hay miles de tipos de rosas.|Las abejas vienen a buscar su polen.
+gland|ecureuil,arbre,racine
+Si on le plante, sa racine sort en premier.|Il porte un petit chapeau, la cupule.
+If you plant it, the root comes out first.|It wears a little hat, called a cup.
+Kalau ditanam, akarnya keluar lebih dulu.|Biji ek memakai topi kecil.
+Si lo plantas, primero sale la raíz.|Lleva un sombrerito, la cúpula.
+feuille|arbre,automne,chenille
+Ses petites lignes transportent l'eau, comme des tuyaux.|Le sapin a des feuilles aussi : ce sont ses aiguilles.
+Its little lines carry water, like pipes.|Fir trees have leaves too: their needles.
+Garis-garis kecilnya mengalirkan air seperti pipa.|Pohon cemara juga punya daun, bentuknya seperti jarum.
+Sus rayitas llevan el agua, como tuberías.|El abeto también tiene hojas: son sus agujas.
+racine|carotte,arbre,verdeterre
+Les racines des arbres s'étalent souvent plus loin que leurs branches.|Elles tiennent la terre quand il pleut très fort.
+Tree roots often spread wider than the branches.|They hold the soil when it rains hard.
+Akar pohon sering menyebar lebih jauh dari dahannya.|Akar menahan tanah saat hujan deras.
+Las raíces de los árboles suelen llegar más lejos que sus ramas.|Sujetan la tierra cuando llueve mucho.
+nenuphar|grenouille,libellule,eau
+Sa fleur s'ouvre le jour et se ferme la nuit.|Le peintre Claude Monet en a peint des centaines.
+Its flower opens in the day and closes at night.|The painter Claude Monet painted hundreds of them.
+Bunganya mekar di siang hari dan menutup di malam hari.|Pelukis Claude Monet melukis ratusan teratai.
+Su flor se abre de día y se cierra de noche.|El pintor Claude Monet pintó cientos de ellos.
+cocotier|vague,arbre,sucre
+Dedans, il y a de l'eau fraîche à boire.|On utilise tout : le fruit, les feuilles et le bois.
+Inside, there is fresh water to drink.|People use everything: the fruit, the leaves and the wood.
+Di dalamnya ada air kelapa yang segar.|Semua bagiannya dipakai: buah, daun dan kayunya.
+Dentro hay agua fresca para beber.|Se usa todo: el fruto, las hojas y la madera.
+foret|arbre,renard,champignon
+Il y a plusieurs étages : le sol, les buissons et la cime des arbres.|En Indonésie, la forêt tropicale abrite les orangs-outans.
+It has several levels: the ground, the bushes and the treetops.|In Indonesia, the rainforest is home to orangutans.
+Hutan punya beberapa lapisan: tanah, semak dan pucuk pohon.|Hutan hujan Indonesia adalah rumah orangutan.
+Tiene varios pisos: el suelo, los arbustos y las copas de los árboles.|En Indonesia, la selva es la casa de los orangutanes.
+parfum|rose,abeille,cerveau
+La ville de Grasse, en France, est célèbre pour ses parfums.|Une odeur peut réveiller un souvenir.
+The town of Grasse, in France, is famous for its perfumes.|A smell can bring back a memory.
+Kota Grasse di Prancis terkenal dengan parfumnya.|Bau bisa mengingatkan kita pada kenangan.
+La ciudad de Grasse, en Francia, es famosa por sus perfumes.|Un olor puede despertar un recuerdo.
+pain|ble,sel,microbe
+La baguette est née en France. Elle est connue dans le monde entier.|Dans certains pays, le pain est tout plat.
+The baguette comes from France. It is famous all over the world.|In some countries, bread is completely flat.
+Roti baguette berasal dari Prancis dan terkenal di seluruh dunia.|Di beberapa negara, rotinya pipih.
+La baguette nació en Francia y se conoce en todo el mundo.|En algunos países, el pan es plano.
+ble|pain,tracteur,riz
+Il est vert au printemps, et doré quand il est mûr.|Les hommes le cultivent depuis environ dix mille ans.
+It is green in spring and golden when it is ripe.|People have grown it for about ten thousand years.
+Gandum hijau saat muda dan keemasan saat matang.|Manusia menanam gandum sejak sekitar sepuluh ribu tahun lalu.
+Es verde en primavera y dorado cuando está maduro.|Se cultiva desde hace unos diez mil años.
+chocolat|cacao,sucre,lait
+Il y a longtemps, en Amérique, on le buvait, et il était amer.|C'est un aliment dangereux pour les chiens : on ne leur en donne pas.
+Long ago, in the Americas, people drank it, and it was bitter.|It is dangerous for dogs: never give them any.
+Dulu di Amerika, cokelat diminum dan rasanya pahit.|Cokelat berbahaya untuk anjing. Jangan diberikan.
+Hace mucho, en América, se bebía y era amargo.|Es peligroso para los perros: no se les da.
+cacao|chocolat,foret,banane
+De minuscules moucherons aident ses fleurs à devenir des fruits.|Le cacaoyer aime l'ombre des grands arbres.
+Tiny flies help its flowers become fruits.|The cocoa tree likes the shade of tall trees.
+Lalat yang sangat kecil membantu bunganya menjadi buah.|Pohon kakao suka tempat teduh di bawah pohon besar.
+Unas mosquitas diminutas ayudan a sus flores a dar fruto.|Al árbol del cacao le gusta la sombra de los árboles grandes.
+riz|ble,eau,volcan
+On le plante à la main ou avec une machine, brin par brin.|À Bali, les rizières ressemblent à de grands escaliers verts.
+It is planted by hand or with a machine, one shoot at a time.|In Bali, rice fields look like big green stairs.
+Padi ditanam dengan tangan atau mesin, satu demi satu.|Di Bali, sawah berbentuk seperti tangga hijau yang besar.
+Se planta a mano o con una máquina, brote a brote.|En Bali, los arrozales parecen grandes escaleras verdes.
+banane|cacao,cocotier,pomme
+En Indonésie, on emballe la nourriture dans ses grandes feuilles.|Une feuille de bananier peut être plus grande qu'un adulte.
+In Indonesia, people wrap food in its big leaves.|A banana leaf can be longer than an adult is tall.
+Di Indonesia, makanan sering dibungkus daun pisang.|Daun pisang bisa lebih panjang dari orang dewasa.
+En Indonesia, se envuelve la comida en sus grandes hojas.|Una hoja de banano puede ser más larga que un adulto.
+pomme|abeille,arbre,fraise
+Coupe-la en travers : tu verras une étoile.|Une pomme flotte, car elle contient de l'air.
+Cut it sideways: you will see a star.|Apples float because they have air inside.
+Potong melintang, kamu akan melihat bentuk bintang.|Apel mengapung karena ada udara di dalamnya.
+Córtala de lado: verás una estrella.|La manzana flota porque tiene aire dentro.
+fraise|abeille,pomme,printemps
+Le fraisier fait de longues tiges qui donnent de nouveaux plants.|La fraise des bois est toute petite et sent très bon.
+The strawberry plant sends out long stems that make new plants.|Wild strawberries are tiny and smell lovely.
+Tanaman stroberi membuat batang panjang yang menjadi tanaman baru.|Stroberi liar sangat kecil dan harum.
+La planta hace tallos largos que dan plantas nuevas.|La fresa silvestre es pequeñita y huele muy bien.
+carotte|racine,renard,oeil
+Elle contient de la vitamine A, utile pour les yeux.|Si on la laisse en terre, elle fait des fleurs blanches.
+It contains vitamin A, which is good for the eyes.|If you leave it in the ground, it grows white flowers.
+Wortel mengandung vitamin A yang baik untuk mata.|Kalau dibiarkan di tanah, wortel akan berbunga putih.
+Tiene vitamina A, buena para los ojos.|Si se deja en la tierra, da flores blancas.
+tomate|ete,abeille,pommedeterre
+Il y en a des rouges, des jaunes, des vertes et des noires.|En Espagne, il y a une fête où l'on se lance des tomates !
+There are red, yellow, green and black ones.|In Spain, there is a festival where people throw tomatoes!
+Ada tomat merah, kuning, hijau dan hitam.|Di Spanyol, ada pesta saling melempar tomat!
+Los hay rojos, amarillos, verdes y negros.|¡En España hay una fiesta en la que la gente se lanza tomates!
+pommedeterre|tomate,racine,verdeterre
+Elle vient des montagnes d'Amérique du Sud.|On ne mange pas les parties vertes : elles donnent mal au ventre.
+It comes from the mountains of South America.|We do not eat the green parts: they can make you sick.
+Kentang berasal dari pegunungan Amerika Selatan.|Bagian yang hijau tidak boleh dimakan karena bisa membuat sakit perut.
+Viene de las montañas de América del Sur.|No se comen las partes verdes: dan dolor de barriga.
+sel|vague,eau,pain
+Autrefois, on salait la viande et le poisson pour les garder longtemps.|Un grain de sel est un minuscule cube.
+Long ago, meat and fish were salted to keep them longer.|A grain of salt is a tiny cube.
+Dulu, daging dan ikan digarami supaya awet.|Sebutir garam berbentuk kubus kecil.
+Antes, se salaba la carne y el pescado para conservarlos.|Un grano de sal es un cubo diminuto.
+sucre|dents,miel,cocotier
+Les fruits contiennent aussi du sucre, avec des vitamines.|En Indonésie, on fait du sucre brun avec des palmiers.
+Fruit also has sugar, along with vitamins.|In Indonesia, brown sugar is made from palm trees.
+Buah juga mengandung gula dan vitamin.|Di Indonesia, gula merah dibuat dari pohon aren atau kelapa.
+Las frutas también tienen azúcar, con vitaminas.|En Indonesia, se hace azúcar moreno con palmeras.
+coeur|sang,poumons,muscle
+Il est à peu près grand comme ton poing.|Pose la main sur ta poitrine après avoir couru : tu le sentiras.
+It is about the size of your fist.|Put your hand on your chest after running: you will feel it.
+Besarnya kira-kira seperti kepalan tanganmu.|Letakkan tangan di dada setelah berlari, kamu akan merasakannya.
+Es más o menos como tu puño.|Pon la mano en el pecho después de correr: lo sentirás.
+sang|coeur,poumons,microbe
+Il voyage dans des tuyaux : les artères et les veines.|Des petites cellules blanches se battent contre les microbes.
+It travels in tubes: the arteries and the veins.|Little white cells fight the germs.
+Darah mengalir di dalam pembuluh darah.|Sel darah putih melawan kuman.
+Viaja por tubos: las arterias y las venas.|Unas pequeñas células blancas luchan contra los microbios.
+poumons|coeur,sang,arbre
+L'air entre par le nez, qui le réchauffe et le nettoie.|Le poumon gauche est un peu plus petit, pour laisser de la place au cœur.
+Air comes in through the nose, which warms and cleans it.|The left lung is a bit smaller, to make room for the heart.
+Udara masuk lewat hidung yang menghangatkan dan membersihkannya.|Paru-paru kiri sedikit lebih kecil supaya ada tempat untuk jantung.
+El aire entra por la nariz, que lo calienta y lo limpia.|El pulmón izquierdo es un poco más pequeño, para dejar sitio al corazón.
+cerveau|sommeil,oeil,oreille
+Il travaille même quand tu dors.|Quand tu apprends, des chemins se créent dans ton cerveau.
+It works even when you sleep.|When you learn, new paths form in your brain.
+Otak tetap bekerja saat kamu tidur.|Saat belajar, jalan-jalan baru terbentuk di otakmu.
+Trabaja incluso cuando duermes.|Cuando aprendes, se crean caminos en tu cerebro.
+dents|sucre,microbe,lait
+L'émail qui les recouvre est la matière la plus dure du corps.|Devant, elles coupent. Derrière, elles écrasent.
+The enamel that covers them is the hardest thing in the body.|The front teeth cut, and the back teeth crush.
+Lapisan luarnya, email, adalah bagian paling keras di tubuh.|Gigi depan memotong, gigi belakang menggiling.
+El esmalte que los cubre es lo más duro del cuerpo.|Los de delante cortan y los de atrás trituran.
+squelette|muscle,lait,fossile
+Le plus petit os est dans l'oreille.|Un bébé a plus d'os qu'un adulte : certains se collent en grandissant.
+The smallest bone is in the ear.|A baby has more bones than an adult: some join together later.
+Tulang paling kecil ada di dalam telinga.|Bayi punya lebih banyak tulang daripada orang dewasa. Sebagian akan menyatu.
+El hueso más pequeño está en el oído.|Un bebé tiene más huesos que un adulto: algunos se unen al crecer.
+muscle|squelette,coeur,oeuf
+Quand on fait du sport, ils deviennent plus forts.|Quand il fait froid, ils tremblent pour te réchauffer.
+They get stronger when you play sports.|When it is cold, they shiver to warm you up.
+Otot menjadi lebih kuat saat kita berolahraga.|Saat dingin, otot gemetar untuk menghangatkan tubuh.
+Con el deporte, se hacen más fuertes.|Cuando hace frío, tiemblan para calentarte.
+oeil|cerveau,carotte,hibou
+La couleur de l'œil est celle de l'iris.|On cligne des yeux des milliers de fois par jour, sans y penser.
+The coloured part of the eye is called the iris.|We blink thousands of times a day without thinking.
+Bagian mata yang berwarna namanya iris.|Kita berkedip ribuan kali sehari tanpa berpikir.
+La parte de color del ojo se llama iris.|Parpadeamos miles de veces al día sin pensarlo.
+oreille|cerveau,squelette,chauvesouris
+Un bruit trop fort peut l'abîmer : on baisse le son.|On n'y met rien, même pas un coton-tige.
+A noise that is too loud can hurt it: turn the sound down.|We never put anything inside, not even a cotton bud.
+Suara terlalu keras bisa merusak telinga. Kecilkan suaranya.|Jangan memasukkan apa pun ke telinga.
+Un ruido muy fuerte puede dañarlo: hay que bajar el volumen.|No se mete nada dentro, ni un bastoncillo.
+peau|microbe,soleil,serpent
+C'est le plus grand organe du corps.|Elle se renouvelle sans arrêt : la vieille peau tombe en poussière.
+It is the biggest organ of the body.|It keeps renewing itself: old skin falls off as dust.
+Kulit adalah organ tubuh yang paling besar.|Kulit terus berganti, dan kulit lama jatuh seperti debu.
+Es el órgano más grande del cuerpo.|Se renueva sin parar: la piel vieja se cae como polvo.
+microbe|sang,dents,pain
+Quand on tousse, on met son coude devant la bouche.|Les vaccins apprennent au corps à se défendre contre certains microbes.
+When we cough, we cover our mouth with our elbow.|Vaccines teach the body to fight certain germs.
+Saat batuk, tutup mulut dengan siku.|Vaksin mengajari tubuh melawan kuman tertentu.
+Al toser, ponemos el codo delante de la boca.|Las vacunas enseñan al cuerpo a defenderse de algunos microbios.
+sommeil|cerveau,lune,koala
+On rêve plusieurs fois par nuit, même si on l'oublie.|Bâiller, se frotter les yeux : ton corps dit qu'il est fatigué.
+We dream several times a night, even if we forget.|Yawning and rubbing your eyes mean your body is tired.
+Kita bermimpi beberapa kali semalam walaupun lupa.|Menguap dan menggosok mata berarti tubuhmu lelah.
+Soñamos varias veces cada noche, aunque lo olvidemos.|Bostezar y frotarse los ojos: tu cuerpo dice que está cansado.
+eau|pluie,nuage,riviere
+Plus de la moitié de ton corps est faite d'eau.|On ferme le robinet quand on se brosse les dents.
+More than half of your body is water.|Turn off the tap while you brush your teeth.
+Lebih dari setengah tubuhmu adalah air.|Tutup keran saat menyikat gigi.
+Más de la mitad de tu cuerpo es agua.|Hay que cerrar el grifo al cepillarse los dientes.
+nuage|pluie,eau,avion
+Il paraît léger, mais il peut peser plus lourd que cent éléphants.|Les nuages gris foncé annoncent souvent la pluie.
+It looks light, but it can weigh more than a hundred elephants.|Dark grey clouds often mean rain.
+Awan terlihat ringan, tetapi bisa lebih berat dari seratus gajah.|Awan abu-abu gelap sering berarti hujan.
+Parece ligera, pero puede pesar más que cien elefantes.|Las nubes grises oscuras suelen anunciar lluvia.
+pluie|nuage,arcenciel,eau
+Avec du soleil et de la pluie, on peut voir un arc-en-ciel.|En Indonésie, il y a une saison des pluies.
+With sun and rain, you may see a rainbow.|In Indonesia, there is a rainy season.
+Kalau ada matahari dan hujan, pelangi bisa muncul.|Di Indonesia ada musim hujan.
+Con sol y lluvia, se puede ver un arcoíris.|En Indonesia, hay una estación de lluvias.
+riviere|eau,castor,pont
+L'eau use la roche et creuse des vallées.|Un fleuve est une grande rivière qui se jette dans la mer.
+Water wears away the rock and carves valleys.|Most rivers end their journey in the sea.
+Air mengikis batu dan membentuk lembah.|Sungai yang besar bermuara di laut.
+El agua desgasta la roca y forma valles.|Muchos ríos terminan su viaje en el mar.
+neige|hiver,eau,ourspolaire
+La neige protège les plantes du grand froid, comme une couverture.|Elle étouffe les bruits : après la neige, tout est calme.
+Snow protects plants from the cold, like a blanket.|It muffles sounds: after snow, everything is quiet.
+Salju melindungi tanaman dari dingin seperti selimut.|Salju meredam suara, jadi semuanya terasa sunyi.
+La nieve protege las plantas del frío, como una manta.|Amortigua los ruidos: después de nevar, todo está en calma.
+orage|electricite,nuage,pluie
+On voit l'éclair avant d'entendre le tonnerre, car la lumière va plus vite que le son.|Le paratonnerre protège les maisons.
+We see lightning before we hear thunder, because light is faster than sound.|A lightning rod protects houses.
+Kilat terlihat sebelum guntur terdengar, karena cahaya lebih cepat dari suara.|Penangkal petir melindungi rumah.
+Vemos el rayo antes de oír el trueno, porque la luz va más rápido que el sonido.|El pararrayos protege las casas.
+vent|eolienne,vague,nuage
+On ne le voit pas, mais on voit ce qu'il fait bouger.|La girouette montre d'où il vient.
+We cannot see it, but we can see what it moves.|A weather vane shows where it comes from.
+Angin tidak terlihat, tetapi kita melihat benda yang digerakkannya.|Penunjuk arah angin menunjukkan dari mana angin datang.
+No lo vemos, pero vemos lo que mueve.|La veleta indica de dónde viene.
+printemps|abeille,hirondelle,ete
+Les abeilles sortent chercher le nectar des fleurs.|C'est le bon moment pour semer dans le jardin.
+Bees come out to find nectar in the flowers.|It is a good time to plant seeds in the garden.
+Lebah keluar mencari nektar bunga.|Ini waktu yang baik untuk menanam benih.
+Las abejas salen a buscar el néctar de las flores.|Es un buen momento para sembrar en el jardín.
+ete|automne,soleil,tomate
+Il faut boire souvent et se protéger du soleil.|On cueille des tomates, des pêches et des abricots.
+Drink often and protect yourself from the sun.|We pick tomatoes, peaches and apricots.
+Minumlah sering dan lindungi diri dari matahari.|Saat musim panas, orang memetik tomat dan buah persik.
+Hay que beber a menudo y protegerse del sol.|Se recogen tomates, melocotones y albaricoques.
+automne|feuille,champignon,hiver
+Les écureuils font leurs réserves.|Les jours raccourcissent et il fait plus frais.
+Squirrels store their food.|The days get shorter and cooler.
+Tupai mengumpulkan makanan.|Hari menjadi lebih pendek dan lebih sejuk.
+Las ardillas guardan su comida.|Los días se acortan y hace más fresco.
+hiver|neige,printemps,ourspolaire
+La nuit tombe tôt.|On peut aider les oiseaux en leur donnant des graines.
+Night falls early.|We can help the birds by giving them seeds.
+Malam datang lebih cepat.|Kita bisa membantu burung dengan memberi biji-bijian.
+Se hace de noche muy pronto.|Podemos ayudar a los pájaros dándoles semillas.
+etoile|soleil,lune,comete
+Les étoiles bleues sont plus chaudes que les rouges.|On relie les étoiles pour dessiner des constellations.
+Blue stars are hotter than red ones.|We join the stars to draw constellations.
+Bintang biru lebih panas daripada bintang merah.|Orang menghubungkan bintang menjadi rasi bintang.
+Las estrellas azules son más calientes que las rojas.|Unimos las estrellas para dibujar constelaciones.
+mars|jupiter,fusee,volcan
+On y trouve le plus grand volcan connu du système solaire.|Sa couleur vient de la rouille dans sa poussière.
+It has the biggest known volcano in the solar system.|Its colour comes from the rust in its dust.
+Di sana ada gunung berapi terbesar di tata surya.|Warnanya berasal dari karat di debunya.
+Allí está el volcán más grande conocido del sistema solar.|Su color viene del óxido de su polvo.
+jupiter|mars,soleil,etoile
+Plus de mille Terres pourraient tenir dedans.|Elle a beaucoup de lunes : près d'une centaine.
+More than a thousand Earths could fit inside.|It has many moons: nearly a hundred.
+Lebih dari seribu Bumi bisa muat di dalamnya.|Jupiter punya hampir seratus bulan.
+Dentro cabrían más de mil Tierras.|Tiene muchas lunas: casi cien.
+astronaute|station,fusee,lune
+Il s'entraîne longtemps, même sous l'eau.|Il dort dans un sac attaché au mur.
+They train for a long time, even under water.|They sleep in a bag tied to the wall.
+Astronaut berlatih lama, bahkan di dalam air.|Mereka tidur di kantong yang diikat ke dinding.
+Se entrena mucho tiempo, incluso bajo el agua.|Duerme en un saco atado a la pared.
+fusee|astronaute,lune,station
+En 1969, une fusée a emmené des hommes vers la Lune.|Certaines fusées reviennent se poser debout.
+In 1969, a rocket took people to the Moon.|Some rockets come back and land standing up.
+Pada tahun 1969, roket membawa manusia ke Bulan.|Ada roket yang kembali dan mendarat tegak.
+En 1969, un cohete llevó personas a la Luna.|Algunos cohetes vuelven y aterrizan de pie.
+station|astronaute,fusee,etoile
+Le soir, on peut la voir passer, comme une étoile qui avance.|Ses grands panneaux prennent la lumière du Soleil pour l'électricité.
+In the evening, you can see it pass, like a moving star.|Its big panels turn sunlight into electricity.
+Malam hari, kita bisa melihatnya lewat seperti bintang berjalan.|Panel besarnya mengubah cahaya matahari menjadi listrik.
+Por la noche, se la puede ver pasar, como una estrella que se mueve.|Sus grandes paneles convierten la luz del Sol en electricidad.
+comete|meteorite,etoile,soleil
+La comète de Halley revient tous les soixante-seize ans environ.|En 2014, un petit robot s'est posé sur une comète.
+Halley's Comet comes back about every seventy-six years.|In 2014, a small robot landed on a comet.
+Komet Halley kembali kira-kira setiap tujuh puluh enam tahun.|Pada tahun 2014, robot kecil mendarat di sebuah komet.
+El cometa Halley vuelve cada setenta y seis años más o menos.|En 2014, un pequeño robot aterrizó en un cometa.
+montagne|neige,aigle,volcan
+Tout en haut, il y a moins d'air pour respirer.|Le mont Blanc est la plus haute montagne des Alpes.
+At the very top, there is less air to breathe.|Mont Blanc is the highest mountain in the Alps.
+Di puncak, udara untuk bernapas lebih sedikit.|Gunung tertinggi di Indonesia adalah Puncak Jaya, di Papua.
+Arriba del todo, hay menos aire para respirar.|El Teide es la montaña más alta de España.
+train|electricite,pont,velo
+Les trains modernes roulent souvent à l'électricité.|À un passage à niveau, on s'arrête et on attend.
+Modern trains often run on electricity.|At a level crossing, stop and wait.
+Kereta modern sering memakai listrik.|Di perlintasan kereta, kita berhenti dan menunggu.
+Los trenes modernos suelen usar electricidad.|En un paso a nivel, hay que parar y esperar.
+avion|vent,nuage,helicoptere
+La traînée blanche derrière lui est un petit nuage de glace.|Les pilotes parlent aux contrôleurs pour savoir où passer.
+The white trail behind it is a thin cloud of ice.|Pilots talk to controllers to know where to go.
+Garis putih di belakangnya adalah awan es tipis.|Pilot berbicara dengan petugas menara untuk mengetahui jalurnya.
+La estela blanca que deja es una nubecita de hielo.|Los pilotos hablan con los controladores para saber por dónde ir.
+helicoptere|avion,libellule,montagne
+Il décolle tout droit, sans piste.|La petite hélice de la queue l'empêche de tourner sur lui-même.
+It takes off straight up, without a runway.|The small propeller on its tail stops it from spinning.
+Helikopter terbang lurus ke atas tanpa landasan.|Baling-baling kecil di ekornya mencegahnya berputar.
+Despega recto, sin pista.|La pequeña hélice de la cola evita que gire sobre sí mismo.
+montgolfiere|vent,avion,nuage
+On ne peut pas la diriger : c'est le vent qui l'emmène.|Un brûleur chauffe l'air pour monter plus haut.
+You cannot steer it: the wind carries it.|A burner heats the air to make it rise.
+Balon udara tidak bisa dikemudikan. Angin yang membawanya.|Api memanaskan udara supaya balon naik.
+No se puede dirigir: la lleva el viento.|Un quemador calienta el aire para subir más.
+bateau|vague,phare,sousmarin
+L'avant s'appelle la proue, et l'arrière, la poupe.|Sur un bateau, on porte un gilet de sauvetage.
+The front is called the bow, and the back is the stern.|On a boat, we wear a life jacket.
+Bagian depan kapal disebut haluan, bagian belakang disebut buritan.|Di kapal, kita memakai jaket pelampung.
+La parte de delante es la proa, y la de atrás, la popa.|En un barco, llevamos un chaleco salvavidas.
+sousmarin|bateau,pieuvre,orque
+Avec le périscope, on regarde au-dessus de l'eau.|Des petits sous-marins explorent le fond des océans.
+With a periscope, people can see above the water.|Small submarines explore the bottom of the ocean.
+Dengan periskop, orang bisa melihat ke atas permukaan air.|Kapal selam kecil menjelajahi dasar laut.
+Con el periscopio, se mira por encima del agua.|Unos submarinos pequeños exploran el fondo del mar.
+velo|muscle,train,vent
+Les premiers vélos n'avaient pas de pédales : on poussait avec les pieds.|Faire du vélo ne pollue pas et rend fort.
+The first bikes had no pedals: people pushed with their feet.|Riding a bike does not pollute, and it makes you strong.
+Sepeda pertama tidak punya pedal. Orang mendorong dengan kaki.|Bersepeda tidak mencemari udara dan membuat badan kuat.
+Las primeras bicis no tenían pedales: se empujaba con los pies.|Ir en bici no contamina y nos hace fuertes.
+camion|eau,helicoptere,tracteur
+Les pompiers soignent aussi les blessés et sauvent les animaux.|Ils s'habillent en moins de deux minutes.
+Firefighters also help injured people and rescue animals.|They get dressed in less than two minutes.
+Pemadam kebakaran juga menolong orang terluka dan hewan.|Mereka berpakaian dalam waktu kurang dari dua menit.
+Los bomberos también ayudan a los heridos y salvan animales.|Se visten en menos de dos minutos.
+pont|riviere,train,bateau
+Les Romains construisaient déjà des ponts de pierre. Certains tiennent encore debout.|Il existe des ponts pour que les animaux traversent les routes.
+The Romans already built stone bridges. Some are still standing.|There are bridges that help animals cross roads.
+Orang Romawi dulu membangun jembatan batu. Sebagian masih berdiri.|Ada jembatan khusus supaya hewan bisa menyeberang jalan.
+Los romanos ya construían puentes de piedra. Algunos siguen en pie.|Hay puentes para que los animales crucen las carreteras.
+electricite|orage,eolienne,train
+Une pile contient une petite réserve d'électricité.|Éteins la lumière en sortant : tu protèges la planète.
+A battery holds a small store of electricity.|Turn off the light when you leave: it helps the planet.
+Baterai menyimpan sedikit listrik.|Matikan lampu saat keluar. Itu membantu bumi.
+Una pila guarda un poco de electricidad.|Apaga la luz al salir: así cuidas el planeta.
+eolienne|vent,electricite,montagne
+On en installe aussi en mer, là où le vent souffle fort.|Le moulin à vent est son ancêtre : il écrasait le grain.
+Some are built at sea, where the wind is strong.|Its ancestor, the windmill, used to grind grain.
+Ada juga yang dipasang di laut, tempat angin bertiup kencang.|Nenek moyangnya, kincir angin, dulu menggiling gandum.
+También se ponen en el mar, donde el viento sopla fuerte.|El molino de viento es su antepasado: molía el grano.

@@ -2,7 +2,7 @@ import asyncio,sys,io
 from PIL import Image
 from playwright.async_api import async_playwright
 # vignettes : l'étape la plus parlante de chaque jeu, au milieu du geste
-V=dict(dino=5,cheval=1,miel=1,pain=5,veto=1,dents=2,volcan=3,pompier=3,velo=5,fusee=3,chocolat=4,fromage=5,recyclage=1,batik=1,digestion=4,carie=2,mains=3,sport=1,dodo=5,patience=3,politesse=2,parler=1)
+V=dict(dino=5,cheval=1,miel=1,pain=5,veto=1,dents=2,volcan=3,pompier=3,velo=5,fusee=3,chocolat=4,fromage=5,recyclage=1,batik=1,digestion=4,carie=2,mains=3,sport=1,dodo=5,patience=3,politesse=2,parler=1,bebe=1,rue=4,riziere=4,eau=4,emotions=1)
 async def main():
     G=sys.argv[1].split(',') if len(sys.argv)>1 else list(V)
     async with async_playwright() as p:
@@ -12,7 +12,7 @@ async def main():
         await pg.fill('.name','V'); await pg.click('.ages .chip >> nth=2',force=True); await pg.click('.go',force=True); await pg.wait_for_timeout(2500)
         await pg.add_style_tag(content='.s-metier .bar,.gpill,.gauge,.ghand,.gaide,#fx,.gload,.gveil,.nxs{display:none!important}')
         for g in G:
-            await pg.evaluate("""async([g,n])=>{window.__vite=1;window.__lite=1.5;window.__S=null;const [c,m,q]=await Promise.all([import('/js/core.js'),import('/js/gestes.js'),0]);const L={metiers1:['dino','cheval','miel','pain','veto','dents','volcan'],metiers2:['pompier','velo','fusee','chocolat','fromage','recyclage','batik']};const f=Object.keys(L).find(k=>L[k].includes(g))||'corps';c.routes.vign=async ctx=>{const S=await m.studio(ctx),M=await import('/js/'+f+'.js');const T2=k=>({fr:''});const st=await M[g](S,{quiz:()=>new Promise(()=>{}),choix:()=>new Promise(()=>{}),T2});window.__n=0;for(let i=0;i<n;i++){window.__n=i+1;if(i===n-1){window.__last=1;st[i]();}else{const p=st[i]();const iv=setInterval(()=>S.g?.auto?.(),350);await p;clearInterval(iv);}}};window.__last=0;c.go('vign')}""",[g,V[g]])
+            await pg.evaluate("""async([g,n])=>{window.__vite=1;window.__lite=1.5;window.__S=null;const [c,m,q]=await Promise.all([import('/js/core.js'),import('/js/gestes.js'),0]);const L={metiers1:['dino','cheval','miel','pain','veto','dents','volcan'],metiers2:['pompier','velo','fusee','chocolat','fromage','recyclage','batik'],metiers3:['eau','riziere','bebe','rue','emotions']};const f=Object.keys(L).find(k=>L[k].includes(g))||'corps';c.routes.vign=async ctx=>{const S=await m.studio(ctx),M=await import('/js/'+f+'.js');const T2=k=>({fr:''});const st=await M[g](S,{quiz:()=>new Promise(()=>{}),choix:()=>new Promise(()=>{}),T2});window.__n=0;for(let i=0;i<n;i++){window.__n=i+1;if(i===n-1){window.__last=1;st[i]();}else{const p=st[i]();const iv=setInterval(()=>S.g?.auto?.(),350);await p;clearInterval(iv);}}};window.__last=0;c.go('vign')}""",[g,V[g]])
             for _ in range(200):
                 if await pg.evaluate("window.__last&&(window.__S?.g||%d)"%(1 if g in('politesse',) else 0)): break
                 await pg.wait_for_timeout(200)

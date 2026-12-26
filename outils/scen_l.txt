@@ -1,0 +1,169 @@
+#pasar|At the market|En el mercado
+Hello! Let's go to the market!|¡Hola! ¡Vamos al mercado!
+I want to make a fruit dessert. I need lots of fruit!|Quiero hacer un postre de frutas. ¡Necesito mucha fruta!
+Pass me the mango, please.|Pásame el mango, por favor.
+I also want a banana.|También quiero un plátano.
+Where is the pineapple?|¿Dónde está la piña?
+And now, the watermelon!|¡Y ahora, la sandía!
+Take three oranges!|¡Coge tres naranjas!
+Hooray! The basket is full!|¡Bien! ¡La cesta está llena!
+Thank you for helping me!|¡Gracias por ayudarme!
+#nasgor|Fried rice|El arroz frito
+Hello, sweetheart! Nena is going to cook fried rice.|¡Hola, cariño! Nena va a cocinar arroz frito.
+Do you want to help Nena?|¿Quieres ayudar a Nena?
+First, the rice.|Primero, el arroz.
+Then, two eggs.|Después, dos huevos.
+We need a carrot.|Necesitamos una zanahoria.
+Now, a tomato.|Ahora, un tomate.
+Stir, stir, stir!|¡Mezcla, mezcla, mezcla!
+Mmm, it's delicious!|¡Mmm, está delicioso!
+I'm thirsty. Where is the water?|Tengo sed. ¿Dónde está el agua?
+Enjoy your meal!|¡Buen provecho!
+#pantai|At the beach|En la playa
+Hi! Today, we're going to the beach!|¡Hola! ¡Hoy vamos a la playa!
+Help me pack the bag!|¡Ayúdame a llenar la mochila!
+It's very hot! I need a hat.|¡Hace mucho calor! Necesito un sombrero.
+Where are my glasses?|¿Dónde están mis gafas?
+Let's take the ball!|¡Llevamos la pelota!
+Look! The sea!|¡Mira! ¡El mar!
+Find the boat!|¡Busca el barco!
+Tap four fish!|¡Toca cuatro peces!
+Great! That was so much fun!|¡Genial! ¡Ha sido muy divertido!
+#kebun|Hungry animals|Los animales tienen hambre
+Good morning, sweetheart! Nena's animals are hungry.|¡Buenos días, cariño! Los animales de Nena tienen hambre.
+Feed the hen.|Da de comer a la gallina.
+Now, feed the duck.|Ahora, da de comer al pato.
+Where is the cow?|¿Dónde está la vaca?
+I can see a rabbit!|¡Veo un conejo!
+Rabbits love carrots. Where is the carrot?|Al conejo le gustan las zanahorias. ¿Dónde está la zanahoria?
+Pick up five eggs.|Recoge cinco huevos.
+Oh, you work so well!|¡Oh, qué bien trabajas!
+#baju|It's raining!|¡Llueve!
+Come on, let's go for a walk!|¡Venga, vamos a pasear!
+Oh! It's raining outside!|¡Oh! ¡Está lloviendo!
+We need a coat.|Necesitamos un abrigo.
+Then, the socks.|Después, los calcetines.
+And now, the shoes!|¡Y ahora, los zapatos!
+The rain has stopped!|¡Ya no llueve!
+Look at the sky! Where is the rainbow?|¡Mira el cielo! ¿Dónde está el arcoíris?
+And where is the sun?|¿Y dónde está el sol?
+How beautiful!|¡Qué bonito!
+#umpet|Hide and seek|El escondite
+Let's play hide and seek!|¡Jugamos al escondite!
+Hee hee! Find me!|¡Ji, ji! ¡Búscame!
+Doudou is on the chair!|¡Doudou está encima de la silla!
+Doudou is under the chair!|¡Doudou está debajo de la silla!
+Doudou is behind the tree!|¡Doudou está detrás del árbol!
+Doudou is in front of the tree!|¡Doudou está delante del árbol!
+Doudou is in the box!|¡Doudou está dentro de la caja!
+You found me! Shall we play again?|¡Me has encontrado! ¿Jugamos otra vez?
+#rasa|Feelings|Las emociones
+Look at my face!|¡Mira mi cara!
+I am happy! Where is the happy face?|¡Estoy contento! ¿Dónde está la cara contenta?
+I am sad. Where is the sad face?|Estoy triste. ¿Dónde está la cara triste?
+Will you give me a hug?|¿Me das un abrazo?
+Thank you! Now I am happy!|¡Gracias! ¡Ahora estoy contento!
+Grrr! I am angry! Where is the angry face?|¡Grrr! ¡Estoy enfadado! ¿Dónde está la cara enfadada?
+Breathe in. Breathe out.|Coge aire. Suelta el aire.
+Oh! I am surprised! Where is the surprised face?|¡Oh! ¡Estoy sorprendido! ¿Dónde está la cara sorprendida?
+All feelings are okay!|¡Todas las emociones están bien!
+#gong|Do as I do|Haz como yo
+Let's make music! Do as I do!|¡Hagamos música! ¡Haz como yo!
+Your turn now!|¡Ahora te toca a ti!
+You play so well!|¡Tocas muy bien!
+#tidur|Good night, Doudou|Buenas noches, Doudou
+Aaah! I'm sleepy.|¡Aaah! Tengo sueño.
+Where is my bed?|¿Dónde está mi cama?
+I want to drink some milk.|Quiero beber leche.
+Will you read me a book?|¿Me lees un libro?
+Look at the sky! Where is the moon?|¡Mira el cielo! ¿Dónde está la luna?
+Count three stars.|Cuenta tres estrellas.
+Will you give me a hug?|¿Me das un abrazo?
+Good night! I love you.|¡Buenas noches! Te quiero.
+#ultah|The birthday|El cumpleaños
+Today is Doudou's birthday!|¡Hoy es el cumpleaños de Doudou!
+Nena made a cake. Where is the cake?|Nena ha hecho un pastel. ¿Dónde está el pastel?
+We need a balloon!|¡Necesitamos un globo!
+I brought a present. Where is the present?|He traído un regalo. ¿Dónde está el regalo?
+Put four candles.|Pon cuatro velas.
+One, two, three, blow!|¡Uno, dos, tres, sopla!
+Happy birthday!|¡Feliz cumpleaños!
+Thank you! I am so happy!|¡Gracias! ¡Estoy muy contento!
+#gerak|Let's move!|¡A moverse!
+Come and move with me!|¡Ven a moverte conmigo!
+Jump three times!|¡Salta tres veces!
+Clap your hands!|¡Da palmas!
+Raise your arms!|¡Levanta los brazos!
+Turn around!|¡Da una vuelta!
+Touch your feet!|¡Tócate los pies!
+Still like a statue!|¡Quieto como una estatua!
+Let's dance!|¡A bailar!
+Bravo! You have so much energy!|¡Bravo! ¡Tienes mucha energía!
+#ecole|At school|En el colegio
+Hello! Welcome to school!|¡Hola! ¡Bienvenidos al colegio!
+Let's pack your school bag.|Preparamos tu mochila.
+Take the book.|Coge el libro.
+Now, the pencil.|Ahora, el lápiz.
+Take three apples for your snack.|Coge tres manzanas para la merienda.
+Sit down! Where is the chair?|¡Siéntate! ¿Dónde está la silla?
+Open the door!|¡Abre la puerta!
+You are ready for school!|¡Ya puedes ir al colegio!
+#petitdej|Breakfast|El desayuno
+Good morning! It's breakfast time!|¡Buenos días! ¡Es la hora del desayuno!
+I would like some bread, please.|Quisiera pan, por favor.
+With honey!|¡Con miel!
+I'm thirsty. I would like some milk.|Tengo sed. Quisiera leche.
+And two strawberries.|Y dos fresas.
+I love chocolate! Where is the chocolate?|¡Me encanta el chocolate! ¿Dónde está el chocolate?
+It's delicious! Thank you very much!|¡Está delicioso! ¡Muchas gracias!
+#polis|Magic words|Las palabras mágicas
+There are magic words!|¡Hay palabras mágicas!
+In the morning, we say: hello!|Por la mañana, decimos: ¡hola!
+To ask for something, we say: please!|Para pedir algo, decimos: ¡por favor!
+When we get a present, we say: thank you!|Cuando nos dan un regalo, decimos: ¡gracias!
+When we bump into a friend, we say: sorry!|Cuando empujamos a un amigo, decimos: ¡perdón!
+In the evening, we say: good night!|Por la noche, decimos: ¡buenas noches!
+You are so polite!|¡Qué buena educación!
+#peintre|The painter|El pintor
+I want to paint a picture. I need colours!|Quiero pintar un cuadro. ¡Necesito colores!
+For the sun, yellow!|Para el sol, ¡amarillo!
+For the sea, blue!|Para el mar, ¡azul!
+For the tree, green!|Para el árbol, ¡verde!
+For the apple, red!|Para la manzana, ¡rojo!
+And for the flower, pink!|Y para la flor, ¡rosa!
+Our picture is beautiful!|¡Nuestro cuadro es precioso!
+#shabila
+Hello! I'm Shabila. Come and play!|¡Hola! Soy Shabila. ¡Ven a jugar!
+Very good!|¡Muy bien!
+Yes, that's it!|¡Sí, eso es!
+Great!|¡Genial!
+Almost! Try again.|¡Casi! Prueba otra vez.
+Not that one. Try again!|Ese no. ¡Prueba otra vez!
+#fira
+Hi hi! I'm Fira! I love music!|¡Hola, hola! ¡Soy Fira! ¡Me encanta la música!
+Awesome!|¡Qué fuerte!
+Brilliant!|¡Genial!
+Yippee, that's it!|¡Yupi, eso es!
+Oops! Come on, try again!|¡Uy! ¡Venga, otra vez!
+Not yet. Come on, one more time!|Todavía no. ¡Venga, una vez más!
+#nena
+Hello, sweetheart. I'm Nena. I like cooking.|Hola, cariño. Soy Nena. Me gusta cocinar.
+What a clever child!|¡Qué listo es este niño!
+Oh, well done, sweetheart!|¡Oh, muy bien, cariño!
+That's right, sweetheart!|¡Eso es, cariño!
+Slowly, slowly. Try again.|Despacito. Prueba otra vez.
+It doesn't matter, try again.|No pasa nada, prueba otra vez.
+#doudou
+Hello! I'm Doudou! Give me a hug!|¡Hola! ¡Soy Doudou! ¡Dame un abrazo!
+Hooray!|¡Hurra!
+Yippee! Yippee!|¡Yupi! ¡Yupi!
+You're super!|¡Eres genial!
+Uh oh! Try again!|¡Oh, oh! ¡Otra vez!
+Hee hee, not that one!|¡Ji, ji, ese no!
+#mathieu
+Hello! I'm Mathieu. Let's learn together!|¡Hola! Soy Mathieu. ¡Vamos a aprender juntos!
+Well done!|¡Bravo!
+Yes, exactly!|¡Sí, exacto!
+Very, very good!|¡Muy, muy bien!
+Almost! Try again.|¡Casi! Prueba otra vez.
+No problem. Listen again.|No pasa nada. Escucha otra vez.
