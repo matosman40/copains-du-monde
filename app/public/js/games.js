@@ -1,5 +1,5 @@
 // Toutes les petites activités : chacune renvoie vrai si l'enfant réussit du premier coup
-import { hush, toWav, starRow, capN, niv, showHand, palPic, pal, h, $, $$, D, BUDDY, LANGS, itemById, allItems, em, picOf, tap, btn, pick, shuffle, rnd, clamp, say, tell, txt, snd, burstOn, burst, praise, cheerUp, seq, skill, score, markWord, pickWords, wstat, setg, fx, confetti, av, voice, preload, musicQuiet, unlock, au, load, P, save, eurl, calm } from './core.js';
+import { limit, decode, hush, toWav, starRow, capN, niv, showHand, palPic, pal, h, $, $$, D, BUDDY, LANGS, itemById, allItems, em, picOf, tap, btn, pick, shuffle, rnd, clamp, say, tell, txt, snd, burstOn, burst, praise, cheerUp, seq, skill, score, markWord, pickWords, wstat, setg, fx, confetti, av, voice, preload, musicQuiet, unlock, au, load, P, save, eurl, calm } from './core.js';
 import { tracePad, numberBoxes, accepts } from './trace.js';
 export const theme = id => D.themes.find(t => t.i === id);
 const NOISY = Object.keys(D.cri).filter(k => itemById[k]);
@@ -42,7 +42,7 @@ export async function present(g, it) {
   await ctx.live(say(l, 'w_' + it.i)); await ctx.wait(450); await ctx.live(say(l, 'w_' + it.i)); await ctx.wait(350);
 }
 export async function memory(g, { themeId, first }) {
-  const { ctx, l } = g, sk = 'memory', lv = skill(sk).lv, n = [3, 4, 6, 6, 8][lv];
+  const { ctx, l } = g, sk = 'memory', lv = Math.min(4, skill(sk).lv + niv()), n = [4, 6, 8, 10, 12][lv];
   const its = shuffle((themeId ? theme(themeId) : pick(D.themes.slice(0, 10))).items).slice(0, n), deck = shuffle([...its, ...its]);
   const grid = h('div.memo.m' + n); g.stage.replaceChildren(grid); let open = [], left = n, errs = 0, busy = false;
   const seen = new Set(); lead(g, 'memory', first);
@@ -52,7 +52,7 @@ export async function memory(g, { themeId, first }) {
       c.addEventListener('pointerdown', async () => {
         if (busy || c.classList.contains('up')) return; snd.flip(); c.classList.add('up'); open.push([c, it]); const talk = say(l, 'w_' + it.i);
         if (open.length < 2) return; const [[a, x], [b, y]] = open; open = []; busy = true;
-        if (x === y) { await ctx.wait(350); a.classList.add('ok'); b.classList.add('ok'); burstOn(a, 9); burstOn(b, 9); snd.good(); g.b.jump(); markWord(l, x.i, true); busy = false; if (!--left) { await ctx.live(talk); score(sk, errs <= n); await ctx.live(praise()); res(errs <= n); } }
+        if (x === y) { await ctx.wait(350); a.classList.add('ok'); b.classList.add('ok'); burstOn(a, 9); burstOn(b, 9); snd.good(); g.b.jump(); markWord(l, x.i, true); busy = false; if (!--left) { grid.dataset.end = 1; await ctx.live(talk); score(sk, errs <= n); await ctx.live(praise()); res(errs <= n); } }
         else { if (seen.has(x.i) && seen.has(y.i)) errs++; await ctx.live(talk); await ctx.wait(250); a.classList.remove('up'); b.classList.remove('up'); busy = false; }
         seen.add(x.i); seen.add(y.i);
       }); return c;
@@ -93,7 +93,7 @@ export async function bubbles(g, { first, letter }) {
         const b = h('button.bub.sel', { type: 'button', style: `left:${4 + lane * 19 + rnd(4)}%;--h:${rnd(360)};animation-duration:${(calm ? 13 : 10.5) - lv * .8}s` }, h('b', null, low && Math.random() < .5 ? c.toLowerCase() : c)); field.append(b); b.addEventListener('animationend', e => e.animationName === 'rise' && b.remove());
         b.addEventListener('pointerdown', async () => {
           if (end || b.dataset.p) return; const r = b.getBoundingClientRect();
-          if (c === L) { b.dataset.p = 1; burst(r.x + r.width / 2, r.y + r.height / 2, 14, 'dot'); snd.good(); b.remove(); got.children[hits].classList.add('on'); hits++; if (hits < need) say(l, 'l_' + L); else { end = true; g.b.jump(); $$('.bub', field).forEach(x => x.classList.add('gone')); score(sk, miss <= 1); g.b.text(L); await ctx.live(say(l, D.let[l][AZ.indexOf(L)] ? 'c_' + L : 'l_' + L)); await ctx.live(praise()); res(miss <= 1); } }
+          if (c === L) { b.dataset.p = 1; burst(r.x + r.width / 2, r.y + r.height / 2, 14, 'dot'); snd.good(); b.remove(); got.children[hits].classList.add('on'); hits++; if (hits < need) say(l, 'l_' + L); else { end = true; g.b.jump(); field.dataset.end = 1; $$('.bub', field).forEach(x => x.classList.add('gone')); score(sk, miss <= 1); g.b.text(L); await ctx.live(say(l, D.let[l][AZ.indexOf(L)] ? 'c_' + L : 'l_' + L)); await ctx.live(praise()); res(miss <= 1); } }
           else { miss++; snd.no(); b.classList.remove('shake'); void b.offsetWidth; b.classList.add('shake'); say(l, 'l_' + c).then(() => ctx.alive && !end && setTimeout(() => ctx.alive && !end && say(l, 'l_' + L), 250)); }
         });
       } setTimeout(spawn, 1150);
@@ -150,7 +150,7 @@ export async function writeWord(g, { first, item }) {
   const slots = [...W].map(c => h('span.slot.sel', null, c)), bar = h('div.slots', null, picOf(it, 'mini'), ...slots), area = h('div.wstage'); g.stage.replaceChildren(h('div.wordwrap', null, bar, area));
   const sub = { ...g, stage: area }; if (first) await g.b.say('mot'); let ok = true;
   for (let i = 0; i < W.length; i++) { slots[i].classList.add('now'); say(l, 'l_' + W[i]); const r = await trace(sub, { name: W[i], mode: 1, quick: true }); ok &&= r; slots[i].classList.replace('now', 'full'); snd.good(); await ctx.wait(420); }
-  bar.classList.add('big'); area.replaceChildren(picOf(it, 'huge')); burst(innerWidth / 2, innerHeight / 2, 24); await ctx.live(say(l, 'w_' + it.i)); markWord(l, it.i, true); score('ecrire', ok); await ctx.live(praise()); return ok;
+  bar.classList.add('big'); bar.dataset.end = 1; area.replaceChildren(picOf(it, 'huge')); burst(innerWidth / 2, innerHeight / 2, 24); await ctx.live(say(l, 'w_' + it.i)); markWord(l, it.i, true); score('ecrire', ok); await ctx.live(praise()); return ok;
 }
 
 /* ---------- Nombres ---------- */
@@ -171,7 +171,7 @@ export async function answer(g, val, { sk, key, first, host, after }) { // écri
       const v = +r.map(x => x.d).join(''); bad++; miss++; box.show(v, 'ko'); snd.no(); await ctx.live(v <= 20 ? say(l, 'n_' + v) : cheerUp()); await ctx.wait(300); box.unshow(); box.clear(); if (bad === 1) await ctx.live(cheerUp()); if (bad >= 2) after?.hint?.(); if (bad >= 3) labels();
     }
   })();
-  await ctx.live(over); snd.good(); burstOn(host, 22); g.b.jump(); score(sk, !miss); g.q = miss ? miss > 1 ? 1 : 2 : 3; await ctx.live(say(l, 'n_' + val)); return !miss;
+  await ctx.live(over); host.dataset.end = 1; snd.good(); burstOn(host, 22); g.b.jump(); score(sk, !miss); g.q = miss ? miss > 1 ? 1 : 2 : 3; await ctx.live(say(l, 'n_' + val)); return !miss;
 }
 const spread = n => { const cols = n <= 4 ? 2 : n <= 9 ? 3 : 5, o = []; for (let i = 0; i < n; i++) o.push(`--x:${(Math.random() - .5) * 14}%;--r:${(Math.random() - .5) * 16}deg`); return [cols, o]; };
 const things = (n, e, cls = '') => { const [c, o] = spread(n); return h('div.things' + cls, { style: `--cols:${c}` }, ...o.map(s => h('button.thing', { type: 'button', style: s }, em(e)))); };
@@ -236,10 +236,10 @@ export async function record(ctx, { ring, mic, max = 4200, silence = 850 }) {
   const mime = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm'].find(m => MediaRecorder.isTypeSupported(m)), rec = new MediaRecorder(stream, mime ? { mimeType: mime } : {}), chunks = []; rec.ondataavailable = e => e.data.size && chunks.push(e.data);
   const src = au.ctx.createMediaStreamSource(stream), an = au.ctx.createAnalyser(); an.fftSize = 1024; src.connect(an); const buf = new Float32Array(1024); let loud = 0, quietAt = 0, t0 = performance.now(), base = .012; mic?.classList.add('rec'); rec.start();
   await new Promise(r => { const f = () => { if (!ctx.alive) return r(); an.getFloatTimeDomainData(buf); let s = 0; for (const v of buf) s += v * v; s = Math.sqrt(s / 1024); const t = performance.now() - t0; if (t < 200) base = Math.min(.05, Math.max(base, s * 1.6)); if (ring) ring.style.transform = `scale(${1 + Math.min(.9, s * 7)})`; if (s > base + .02) { loud++; quietAt = t; } if ((loud > 5 && t - quietAt > silence && t > 1100) || t > max) return r(); requestAnimationFrame(f); }; f(); });
-  src.disconnect(); mic?.classList.remove('rec'); if (ring) ring.style.transform = ''; const blob = await new Promise(r => { rec.onstop = () => r(new Blob(chunks, { type: rec.mimeType })); try { rec.stop(); } catch { r(new Blob(chunks)); } }); if (!ctx.alive) closeMic(); return { blob, loud };
+  src.disconnect(); mic?.classList.remove('rec'); if (ring) ring.style.transform = ''; const blob = await new Promise(r => { rec.onstop = () => r(new Blob(chunks, { type: rec.mimeType })); const last = () => r(new Blob(chunks, { type: rec.mimeType })); setTimeout(last, 2500); try { rec.stop(); } catch { last(); } }); if (!ctx.alive) closeMic(); return { blob, loud };
 }
 /** le serveur de la maison compare le mot entendu au mot attendu et à ses voisins */
 async function judgeVoice(blob, l, it) {
-  try { const buf = await blob.arrayBuffer(), a = await new Promise((ok, ko) => au.ctx.decodeAudioData(buf, ok, ko)), wav = toWav(a); if (!wav) return null; const th = D.themes.find(t => t.items.includes(it)), r = await fetch('api/ecoute', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ l, wav, word: it[l], others: (th?.items || []).filter(x => x !== it && x[l] !== it[l]).map(x => x[l]) }) }); return r.ok ? await r.json() : null; } catch { return null; }
+  try { const buf = await blob.arrayBuffer(), a = await decode(buf), wav = toWav(a); if (!wav) return null; const th = D.themes.find(t => t.items.includes(it)), r = await limit(fetch('api/ecoute', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ l, wav, word: it[l], others: (th?.items || []).filter(x => x !== it && x[l] !== it[l]).map(x => x[l]) }) }), 9000); return r.ok ? await r.json() : null; } catch { return null; }
 }
 const speakAgain = (g, it, okay, first, themeId) => { g.tries = (g.tries || 0) + 1; if (g.tries > 2) { g.tries = 0; return okay(false); } g.used.delete('s' + it.i); return speak(g, { first: false, themeId }); };

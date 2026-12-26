@@ -1,0 +1,321 @@
+#plantes
+rose|🌹|Rose|la rose|the rose|mawar|la rosa|pollen,abeille,parfum
+La rose est une fleur qui sent bon.|Ses épines la protègent des animaux.|Avec ses pétales, on fait du parfum.
+The rose is a flower that smells nice.|Its thorns protect it from animals.|We make perfume with its petals.
+Mawar adalah bunga yang harum.|Durinya melindunginya dari hewan.|Kelopaknya dipakai untuk membuat parfum.
+La rosa es una flor que huele muy bien.|Sus espinas la protegen de los animales.|Con sus pétalos se hace perfume.
+gland|🌰|Acorn|le gland|the acorn|biji ek|la bellota|arbre,ecureuil,graine
+Le gland est le fruit du chêne.|Un grand chêne était un petit gland, autrefois.|Les écureuils et les sangliers en mangent.
+An acorn is the fruit of the oak tree.|A big oak tree was once a small acorn.|Squirrels and wild boars eat them.
+Ini adalah buah pohon ek.|Pohon ek yang besar dulunya biji kecil ini.|Tupai dan babi hutan memakannya.
+La bellota es el fruto del roble.|Un roble enorme fue antes una pequeña bellota.|Las ardillas y los jabalíes las comen.
+feuille|🍃|Leaf|la feuille|the leaf|daun|la hoja|arbre,automne,chenille,soleil
+La feuille fabrique la nourriture de la plante avec la lumière.|Elle rejette de l'oxygène, que nous respirons.|En automne, beaucoup de feuilles jaunissent et tombent.
+The leaf makes food for the plant with light.|It gives out oxygen, which we breathe.|In autumn, many leaves turn yellow and fall.
+Daun membuat makanan tumbuhan dengan cahaya.|Daun mengeluarkan oksigen yang kita hirup.|Di negara empat musim, daun gugur pada musim gugur.
+La hoja fabrica la comida de la planta con la luz.|Suelta oxígeno, que nosotros respiramos.|En otoño, muchas hojas se ponen amarillas y caen.
+racine|🌱|Root|la racine|the root|akar|la raíz|carotte,arbre,verdeterre
+La racine tient la plante dans la terre.|Elle boit l'eau, comme avec une paille.|La carotte est une racine que l'on mange.
+The root holds the plant in the ground.|It drinks water, like through a straw.|A carrot is a root that we eat.
+Akar menahan tumbuhan di tanah.|Akar menyerap air, seperti sedotan.|Wortel adalah akar yang kita makan.
+La raíz sujeta la planta en la tierra.|Bebe el agua, como con una pajita.|La zanahoria es una raíz que comemos.
+nenuphar|🪷|Nymphaeaceae|le nénuphar|the water lily|teratai|el nenúfar|grenouille,libellule,racine
+Ses feuilles flottent sur l'eau.|Ses racines sont dans la vase, tout au fond.|Certains nénuphars géants peuvent porter un petit enfant.
+Its leaves float on the water.|Its roots are in the mud, at the bottom.|Some giant water lilies can carry a small child.
+Daunnya mengapung di atas air.|Akarnya ada di lumpur, di dasar kolam.|Daun teratai raksasa bisa menahan anak kecil.
+Sus hojas flotan en el agua.|Sus raíces están en el barro del fondo.|Algunos nenúfares gigantes pueden sostener a un niño pequeño.
+cocotier|🌴|Coconut|le cocotier|the coconut tree|pohon kelapa|el cocotero|vague,graine,riz
+Le cocotier pousse au bord des mers chaudes.|La noix de coco flotte et voyage sur la mer.|En Indonésie, on cuisine avec son lait.
+The coconut tree grows near warm seas.|A coconut floats and travels on the sea.|In Indonesia, people cook with its milk.
+Pohon kelapa tumbuh di tepi laut yang hangat.|Kelapa bisa mengapung dan terbawa laut.|Di Indonesia, kita memasak dengan santannya.
+El cocotero crece junto a los mares cálidos.|El coco flota y viaja por el mar.|En Indonesia se cocina con su leche.
+foret|🌲|Forest|la forêt|the forest|hutan|el bosque|arbre,loup,champignon,ecureuil
+La forêt est la maison de beaucoup d'animaux.|Ses arbres gardent l'air plus frais.|On y marche doucement et on ne laisse rien par terre.
+The forest is home to many animals.|Its trees keep the air cooler.|We walk softly there and leave nothing behind.
+Hutan adalah rumah bagi banyak hewan.|Pohon-pohonnya membuat udara lebih sejuk.|Berjalanlah pelan dan jangan membuang sampah.
+El bosque es la casa de muchos animales.|Sus árboles mantienen el aire más fresco.|Caminamos despacio y no dejamos nada en el suelo.
+parfum|🧴|Perfume|le parfum|the perfume|parfum|el perfume|rose,abeille
+Le parfum sent bon grâce aux fleurs, aux fruits ou au bois.|On fait chauffer des fleurs pour en garder l'odeur.|Notre nez peut reconnaître des milliers d'odeurs.
+Perfume smells nice thanks to flowers, fruit or wood.|Flowers are heated to keep their smell.|Our nose can recognise thousands of smells.
+Parfum harum berkat bunga, buah, atau kayu.|Bunga dipanaskan untuk diambil wanginya.|Hidung kita bisa mengenali ribuan bau.
+El perfume huele bien gracias a flores, frutas o madera.|Se calientan flores para guardar su olor.|Nuestra nariz reconoce miles de olores.
+#manger
+pain|🥖|Bread|le pain|the bread|roti|el pan|ble,tracteur,sel
+On fait le pain avec de la farine, de l'eau, du sel et de la levure.|La levure fait des bulles : la pâte gonfle.|Puis le boulanger le cuit dans un four très chaud.
+Bread is made with flour, water, salt and yeast.|Yeast makes bubbles, so the dough rises.|Then the baker bakes it in a very hot oven.
+Roti dibuat dari tepung, air, garam, dan ragi.|Ragi membuat gelembung, jadi adonan mengembang.|Lalu roti dipanggang di oven yang panas.
+El pan se hace con harina, agua, sal y levadura.|La levadura hace burbujas y la masa crece.|Luego el panadero lo cuece en un horno muy caliente.
+ble|🌾|Wheat|le blé|the wheat|gandum|el trigo|pain,tracteur,graine
+Le blé est une herbe avec des grains.|On écrase les grains pour faire de la farine.|Avec la farine, on fait du pain, des pâtes et des gâteaux.
+Wheat is a grass with grains.|We crush the grains to make flour.|With flour, we make bread, pasta and cakes.
+Gandum adalah tanaman yang berbulir.|Bijinya digiling menjadi tepung.|Dari tepung, kita membuat roti, pasta, dan kue.
+El trigo es una hierba con granos.|Se muelen los granos para hacer harina.|Con harina hacemos pan, pasta y pasteles.
+chocolat|🍫|Chocolate|le chocolat|the chocolate|cokelat|el chocolate|cacao,lait,sucre
+Le chocolat vient des graines du cacaoyer.|On les fait sécher, griller, puis on les écrase.|On ajoute du sucre, et parfois du lait.
+Chocolate comes from the seeds of the cacao tree.|They are dried, roasted, then crushed.|Sugar is added, and sometimes milk.
+Cokelat berasal dari biji kakao.|Bijinya dijemur, dipanggang, lalu digiling.|Kemudian ditambah gula, dan kadang susu.
+El chocolate viene de las semillas del cacao.|Se secan, se tuestan y se muelen.|Se añade azúcar y a veces leche.
+cacao|🤎|Theobroma cacao|le cacao|the cacao|kakao|el cacao|chocolat,arbre,foret
+Le fruit du cacaoyer pousse directement sur le tronc.|Dedans, il y a des graines dans une pulpe blanche.|L'Indonésie cultive beaucoup de cacao.
+The cacao fruit grows right on the trunk.|Inside, there are seeds in a white pulp.|Indonesia grows a lot of cacao.
+Buah kakao tumbuh langsung di batang pohon.|Di dalamnya ada biji dengan daging putih.|Indonesia menanam banyak kakao.
+El fruto del cacao crece directamente en el tronco.|Dentro hay semillas en una pulpa blanca.|Indonesia cultiva mucho cacao.
+riz|🍚|Rice|le riz|the rice|padi dan nasi|el arroz|eau,ble,cocotier
+Le riz pousse souvent dans des champs pleins d'eau.|En Indonésie, on en mange presque tous les jours.|Des milliards de personnes en mangent dans le monde.
+Rice often grows in fields full of water.|In Indonesia, people eat it almost every day.|Billions of people in the world eat rice.
+Padi sering tumbuh di sawah yang berair.|Di Indonesia, kita makan nasi hampir setiap hari.|Miliaran orang di dunia makan nasi.
+El arroz crece a menudo en campos llenos de agua.|En Indonesia se come casi todos los días.|Miles de millones de personas comen arroz.
+banane|🍌|Banana|la banane|the banana|pisang|el plátano|orangoutan,arbre,cocotier
+Le bananier n'est pas un arbre, c'est une herbe géante.|Les bananes poussent la pointe vers le haut.|On les cueille vertes, puis elles jaunissent.
+The banana plant is not a tree, it is a giant herb.|Bananas grow with their tips pointing up.|They are picked green, then turn yellow.
+Pohon pisang sebenarnya bukan pohon, tetapi herba raksasa.|Buah pisang tumbuh dengan ujung ke atas.|Pisang dipetik hijau, lalu menjadi kuning.
+El plátano no crece en un árbol, sino en una hierba gigante.|Los plátanos crecen con la punta hacia arriba.|Se recogen verdes y luego se ponen amarillos.
+pomme|🍎|Apple|la pomme|the apple|apel|la manzana|pollen,abeille,automne
+La pomme pousse sur le pommier.|Avant d'être un fruit, c'était une fleur blanche et rose.|Il y a des pommes rouges, jaunes et vertes.
+Apples grow on apple trees.|Before being a fruit, it was a white and pink flower.|There are red, yellow and green apples.
+Apel tumbuh di pohon apel.|Sebelum menjadi buah, apel adalah bunga putih dan merah muda.|Ada apel merah, kuning, dan hijau.
+La manzana crece en el manzano.|Antes de ser fruta, era una flor blanca y rosa.|Hay manzanas rojas, amarillas y verdes.
+fraise|🍓|Strawberry|la fraise|the strawberry|stroberi|la fresa|abeille,graine,printemps
+La fraise pousse près du sol.|Les petits grains dessus sont ses vrais fruits.|Les abeilles l'aident à être belle et ronde.
+Strawberries grow close to the ground.|The little grains on them are the true fruits.|Bees help them to be nice and round.
+Stroberi tumbuh di dekat tanah.|Bintik kecil di kulitnya adalah buah yang sebenarnya.|Lebah membantu stroberi tumbuh bagus.
+La fresa crece cerca del suelo.|Los granitos de fuera son sus verdaderos frutos.|Las abejas la ayudan a ser bonita y redonda.
+carotte|🥕|Carrot|la carotte|the carrot|wortel|la zanahoria|racine,verdeterre,oeil
+La carotte pousse sous la terre.|On ne voit que ses feuilles vertes dehors.|Il existe des carottes orange, violettes, jaunes et blanches.
+Carrots grow under the ground.|Only their green leaves show outside.|There are orange, purple, yellow and white carrots.
+Wortel tumbuh di dalam tanah.|Dari luar hanya terlihat daun hijaunya.|Ada wortel oranye, ungu, kuning, dan putih.
+La zanahoria crece bajo la tierra.|Fuera solo se ven sus hojas verdes.|Hay zanahorias naranjas, moradas, amarillas y blancas.
+tomate|🍅|Tomato|la tomate|the tomato|tomat|el tomate|graine,soleil,ete
+La tomate est un fruit, car elle a des graines dedans.|Elle est verte, puis le soleil l'aide à rougir.|Elle vient d'Amérique du Sud.
+The tomato is a fruit, because it has seeds inside.|It is green, then turns red as it ripens.|It comes from South America.
+Tomat adalah buah karena ada biji di dalamnya.|Awalnya hijau, lalu menjadi merah saat matang.|Tomat berasal dari Amerika Selatan.
+El tomate es una fruta porque tiene semillas dentro.|Es verde y se pone rojo al madurar.|Viene de América del Sur.
+pommedeterre|🥔|Potato|la pomme de terre|the potato|kentang|la patata|racine,tracteur,carotte
+Elle grossit sous la terre.|Avec elle, on fait des frites et de la purée.|Si on en plante une, elle en donne plusieurs.
+It grows under the ground.|We use it to make chips and mash.|If you plant one, it gives several.
+Kentang tumbuh besar di dalam tanah.|Dari kentang, kita membuat kentang goreng.|Kalau ditanam satu, hasilnya banyak.
+Crece bajo la tierra.|Con ella hacemos patatas fritas y puré.|Si plantas una, da varias.
+sel|🧂|Salt|le sel|the salt|garam|la sal|vague,soleil,pain
+Le sel vient de la mer ou de mines sous la terre.|Dans les marais salants, le soleil fait partir l'eau et le sel reste.|Il donne du goût, mais il en faut peu.
+Salt comes from the sea or from mines underground.|In salt marshes, the sun dries the water and salt stays.|It gives flavour, but we need only a little.
+Garam berasal dari laut atau tambang di bawah tanah.|Di tambak garam, matahari mengeringkan air dan garam tersisa.|Garam memberi rasa, tetapi pakailah sedikit saja.
+La sal viene del mar o de minas bajo la tierra.|En las salinas, el sol seca el agua y queda la sal.|Da sabor, pero hace falta poca.
+sucre|🍬|Sugar|le sucre|the sugar|gula|el azúcar|chocolat,dents,miel
+Le sucre vient de la canne à sucre ou de la betterave.|La canne à sucre est une herbe plus haute que toi.|Trop de sucre abîme les dents.
+Sugar comes from sugar cane or sugar beet.|Sugar cane is a grass taller than you.|Too much sugar is bad for teeth.
+Gula berasal dari tebu atau bit gula.|Tebu adalah rumput yang lebih tinggi darimu.|Terlalu banyak gula merusak gigi.
+El azúcar viene de la caña o de la remolacha.|La caña de azúcar es una hierba más alta que tú.|Demasiado azúcar estropea los dientes.
+#corps
+coeur|❤|Heart|le cœur|the heart|jantung|el corazón|sang,muscle,poumons
+Le cœur est un muscle qui pousse le sang.|Il bat jour et nuit, sans s'arrêter.|Quand tu cours, il bat plus vite.
+The heart is a muscle that pushes blood.|It beats day and night, without stopping.|When you run, it beats faster.
+Jantung adalah otot yang memompa darah.|Jantung berdetak siang dan malam tanpa berhenti.|Saat kamu berlari, detaknya lebih cepat.
+El corazón es un músculo que empuja la sangre.|Late día y noche, sin parar.|Cuando corres, late más rápido.
+sang|🩸|Red blood cell|le sang|the blood|darah|la sangre|coeur,poumons,moustique
+Le sang voyage dans tout ton corps.|Il apporte l'oxygène et la nourriture partout.|Quand tu te coupes, il sèche et fait une croûte.
+Blood travels all around your body.|It carries oxygen and food everywhere.|When you cut yourself, it dries and makes a scab.
+Darah mengalir ke seluruh tubuhmu.|Darah membawa oksigen dan makanan ke mana-mana.|Kalau kamu terluka, darah mengering dan menutup luka.
+La sangre viaja por todo tu cuerpo.|Lleva oxígeno y alimento a todas partes.|Cuando te cortas, se seca y hace una costra.
+poumons|🫁|Lung|les poumons|the lungs|paru-paru|los pulmones|coeur,sang,feuille
+Tes deux poumons se remplissent d'air, comme des ballons.|Ils prennent l'oxygène dont ton corps a besoin.|Tu respires des milliers de fois par jour.
+Your two lungs fill with air, like balloons.|They take the oxygen your body needs.|You breathe thousands of times a day.
+Dua paru-parumu terisi udara seperti balon.|Paru-paru mengambil oksigen untuk tubuhmu.|Kamu bernapas ribuan kali sehari.
+Tus dos pulmones se llenan de aire, como globos.|Toman el oxígeno que tu cuerpo necesita.|Respiras miles de veces al día.
+cerveau|🧠|Human brain|le cerveau|the brain|otak|el cerebro|oeil,oreille,sommeil
+Le cerveau commande tout ton corps.|Il te sert à penser, à parler et à te souvenir.|Les os du crâne le protègent, et ton casque aussi !
+The brain controls your whole body.|It helps you to think, to talk and to remember.|Your skull protects it, and your helmet too!
+Otak mengatur seluruh tubuhmu.|Otak dipakai untuk berpikir, berbicara, dan mengingat.|Tulang kepala melindunginya, helm juga!
+El cerebro manda en todo tu cuerpo.|Te sirve para pensar, hablar y recordar.|El cráneo lo protege, ¡y tu casco también!
+dents|🦷|Human tooth|les dents|the teeth|gigi|los dientes|sucre,crocodile,castor
+Les enfants ont vingt dents de lait.|Vers six ans, elles tombent et des grandes les remplacent.|On les brosse deux fois par jour.
+Children have twenty milk teeth.|Around the age of six, they fall out and big ones replace them.|We brush them twice a day.
+Anak-anak punya dua puluh gigi susu.|Sekitar umur enam tahun, gigi itu lepas dan diganti gigi besar.|Sikat gigi dua kali sehari.
+Los niños tienen veinte dientes de leche.|Hacia los seis años se caen y salen los grandes.|Se cepillan dos veces al día.
+squelette|🦴|Human skeleton|le squelette|the skeleton|kerangka|el esqueleto|muscle,lait,fossile
+Un adulte a 206 os.|Les os tiennent ton corps debout et le protègent.|Un os cassé peut se réparer tout seul, avec un plâtre et du temps.
+An adult has 206 bones.|Bones hold your body up and protect it.|A broken bone can heal, with a cast and some time.
+Orang dewasa punya 206 tulang.|Tulang menegakkan dan melindungi tubuhmu.|Tulang yang patah bisa sembuh dengan gips dan waktu.
+Un adulto tiene 206 huesos.|Los huesos sostienen tu cuerpo y lo protegen.|Un hueso roto puede curarse con una escayola y tiempo.
+muscle|💪|Muscle|le muscle|the muscle|otot|el músculo|squelette,coeur
+Tes muscles tirent sur les os pour te faire bouger.|Tu en as plus de six cents.|Même pour sourire, tu utilises des muscles.
+Your muscles pull on your bones to make you move.|You have more than six hundred.|Even to smile, you use muscles.
+Ototmu menarik tulang agar kamu bisa bergerak.|Kamu punya lebih dari enam ratus otot.|Untuk tersenyum pun kamu memakai otot.
+Tus músculos tiran de los huesos para moverte.|Tienes más de seiscientos.|Hasta para sonreír usas músculos.
+oeil|👁|Human eye|l'œil|the eye|mata|el ojo|cerveau,soleil,aigle
+Le rond noir de l'œil s'appelle la pupille.|Elle s'agrandit dans le noir pour laisser entrer la lumière.|Les larmes nettoient tes yeux.
+The black circle in the eye is called the pupil.|It gets bigger in the dark to let light in.|Tears clean your eyes.
+Lingkaran hitam di mata disebut pupil.|Pupil membesar saat gelap agar cahaya masuk.|Air mata membersihkan matamu.
+El círculo negro del ojo se llama pupila.|Se agranda en la oscuridad para dejar entrar la luz.|Las lágrimas limpian tus ojos.
+oreille|👂|Ear|l'oreille|the ear|telinga|la oreja|cerveau,chauvesouris,elephant
+L'oreille attrape les sons.|Dedans, un petit tambour se met à vibrer.|Elle t'aide aussi à garder l'équilibre.
+The ear catches sounds.|Inside, a little drum starts to shake.|It also helps you to keep your balance.
+Telinga menangkap suara.|Di dalamnya ada gendang kecil yang bergetar.|Telinga juga membantu keseimbanganmu.
+La oreja atrapa los sonidos.|Dentro, un pequeño tambor empieza a vibrar.|También te ayuda a mantener el equilibrio.
+peau|✋|Human skin|la peau|the skin|kulit|la piel|soleil,microbe,serpent
+La peau protège tout ton corps.|Elle sent le chaud, le froid et les chatouilles.|Au soleil, on met de la crème et un chapeau.
+Skin protects your whole body.|It feels hot, cold and tickles.|In the sun, we use sun cream and a hat.
+Kulit melindungi seluruh tubuhmu.|Kulit merasakan panas, dingin, dan geli.|Di bawah matahari, pakailah tabir surya dan topi.
+La piel protege todo tu cuerpo.|Siente el calor, el frío y las cosquillas.|Al sol, usamos crema y sombrero.
+microbe|🦠|Bacteria|le microbe|the microbe|mikroba|el microbio|peau,dents,sang
+Les microbes sont si petits qu'on ne les voit pas.|Certains rendent malade, d'autres sont utiles.|Se laver les mains avec du savon en enlève beaucoup.
+Microbes are so small that we cannot see them.|Some make us ill, others are useful.|Washing our hands with soap removes many of them.
+Mikroba sangat kecil sampai tidak terlihat.|Ada yang membuat sakit, ada juga yang berguna.|Mencuci tangan dengan sabun menghilangkan banyak mikroba.
+Los microbios son tan pequeños que no se ven.|Algunos nos ponen enfermos y otros son útiles.|Lavarse las manos con jabón quita muchos.
+sommeil|😴|Sleep|le sommeil|the sleep|tidur|el sueño|lune,cerveau,koala
+Quand tu dors, ton corps grandit et se repose.|Ton cerveau range tout ce que tu as appris.|Les enfants ont besoin de plus de sommeil que les adultes.
+When you sleep, your body grows and rests.|Your brain sorts what you have learned.|Children need more sleep than adults.
+Saat kamu tidur, tubuhmu tumbuh dan beristirahat.|Otakmu merapikan semua yang kamu pelajari.|Anak-anak butuh tidur lebih lama dari orang dewasa.
+Cuando duermes, tu cuerpo crece y descansa.|Tu cerebro ordena lo que has aprendido.|Los niños necesitan dormir más que los adultos.
+#temps
+eau|💧|Water|l'eau|the water|air|el agua|pluie,nuage,neige,riviere
+L'eau peut être liquide, en glace ou en vapeur.|Elle monte dans le ciel, devient nuage, puis retombe en pluie.|Tous les êtres vivants en ont besoin.
+Water can be liquid, ice or vapour.|It rises into the sky, becomes a cloud, then falls as rain.|All living things need it.
+Air bisa cair, menjadi es, atau uap.|Air naik ke langit, menjadi awan, lalu turun sebagai hujan.|Semua makhluk hidup membutuhkannya.
+El agua puede ser líquida, hielo o vapor.|Sube al cielo, se hace nube y vuelve a caer como lluvia.|Todos los seres vivos la necesitan.
+nuage|☁|Cloud|le nuage|the cloud|awan|la nube|pluie,eau,orage
+Un nuage est fait de toutes petites gouttes d'eau.|Quand elles deviennent trop lourdes, il pleut.|Le brouillard est un nuage posé par terre.
+A cloud is made of tiny drops of water.|When they get too heavy, it rains.|Fog is a cloud that sits on the ground.
+Awan terbuat dari tetes air yang sangat kecil.|Kalau terlalu berat, turunlah hujan.|Kabut adalah awan yang ada di dekat tanah.
+Una nube está hecha de gotitas de agua.|Cuando pesan demasiado, llueve.|La niebla es una nube a ras de suelo.
+pluie|🌧|Rain|la pluie|the rain|hujan|la lluvia|nuage,arcenciel,riviere,graine
+La pluie tombe des nuages.|Elle arrose les plantes et remplit les rivières.|Après la pluie, cherche les escargots !
+Rain falls from the clouds.|It waters the plants and fills the rivers.|After the rain, look for snails!
+Hujan turun dari awan.|Hujan menyiram tanaman dan mengisi sungai.|Setelah hujan, carilah siput!
+La lluvia cae de las nubes.|Riega las plantas y llena los ríos.|Después de la lluvia, ¡busca caracoles!
+riviere|🏞|River|la rivière|the river|sungai|el río|pluie,castor,vague
+La rivière commence souvent par une petite source.|Elle descend la montagne et va vers la mer.|Des poissons, des loutres et des castors y vivent.
+A river often starts as a small spring.|It runs down the mountain towards the sea.|Fish, otters and beavers live there.
+Sungai sering berawal dari mata air kecil.|Sungai mengalir dari gunung ke laut.|Ikan dan berang-berang hidup di sana.
+El río suele empezar en un pequeño manantial.|Baja la montaña y va hacia el mar.|Allí viven peces, nutrias y castores.
+neige|❄|Snowflake|la neige|the snow|salju|la nieve|hiver,eau,ourspolaire
+Les flocons sont de petits cristaux de glace.|Ils ont six branches.|La neige paraît blanche, mais la glace est transparente.
+Snowflakes are little ice crystals.|They have six sides.|Snow looks white, but ice is see-through.
+Kepingan salju adalah kristal es kecil.|Bentuknya bersisi enam.|Salju terlihat putih, padahal es itu bening.
+Los copos son pequeños cristales de hielo.|Tienen seis puntas.|La nieve parece blanca, pero el hielo es transparente.
+orage|⛈|Lightning|l'orage|the storm|badai petir|la tormenta|nuage,pluie,electricite
+L'éclair est une énorme étincelle dans le ciel.|Le tonnerre est le bruit de l'éclair.|Pendant l'orage, on rentre à la maison et on évite les arbres.
+Lightning is a huge spark in the sky.|Thunder is the sound of lightning.|During a storm, we go indoors and stay away from trees.
+Petir adalah percikan listrik besar di langit.|Guntur adalah suara petir.|Saat badai, masuklah ke rumah dan jauhi pohon.
+El rayo es una chispa enorme en el cielo.|El trueno es el ruido del rayo.|Durante la tormenta entramos en casa y evitamos los árboles.
+vent|💨|Wind|le vent|the wind|angin|el viento|vague,eolienne,graine
+Le vent, c'est de l'air qui bouge.|Il pousse les bateaux à voile et les cerfs-volants.|Il fait voyager les graines du pissenlit.
+Wind is air that moves.|It pushes sailing boats and kites.|It carries dandelion seeds far away.
+Angin adalah udara yang bergerak.|Angin mendorong perahu layar dan layang-layang.|Angin juga menerbangkan biji bunga.
+El viento es aire que se mueve.|Empuja los veleros y las cometas.|Lleva lejos las semillas del diente de león.
+printemps|🌸|Spring (season)|le printemps|the spring|musim semi|la primavera|abeille,nid,ete
+Au printemps, les fleurs s'ouvrent.|Beaucoup de bébés animaux naissent.|Les jours deviennent plus longs.
+In spring, flowers open.|Many baby animals are born.|The days get longer.
+Pada musim semi, bunga-bunga mekar.|Banyak bayi hewan lahir.|Siang hari menjadi lebih panjang.
+En primavera se abren las flores.|Nacen muchas crías de animales.|Los días son más largos.
+ete|🏖|Summer|l'été|the summer|musim panas|el verano|soleil,luciole,automne
+L'été est la saison la plus chaude.|Le soleil se couche très tard.|En Indonésie, il fait chaud toute l'année.
+Summer is the hottest season.|The sun sets very late.|In Indonesia, it is hot all year round.
+Musim panas adalah musim yang paling panas.|Matahari terbenam sangat malam.|Di Indonesia, cuaca hangat sepanjang tahun.
+El verano es la estación más cálida.|El sol se pone muy tarde.|En Indonesia hace calor todo el año.
+automne|🍂|Autumn|l'automne|the autumn|musim gugur|el otoño|feuille,champignon,hiver
+Les feuilles deviennent jaunes, orange et rouges.|On ramasse des champignons et des châtaignes.|Des oiseaux partent vers les pays chauds.
+Leaves turn yellow, orange and red.|People pick mushrooms and chestnuts.|Some birds leave for warm countries.
+Daun menjadi kuning, oranye, dan merah.|Orang mengumpulkan jamur dan kastanye.|Beberapa burung terbang ke negeri yang hangat.
+Las hojas se ponen amarillas, naranjas y rojas.|Se recogen setas y castañas.|Algunas aves se van a países cálidos.
+hiver|⛄|Winter|l'hiver|the winter|musim dingin|el invierno|neige,herisson,printemps
+L'hiver est la saison la plus froide.|Beaucoup d'arbres n'ont plus de feuilles.|Le hérisson et la marmotte dorment.
+Winter is the coldest season.|Many trees have no leaves.|Hedgehogs and marmots sleep.
+Musim dingin adalah musim yang paling dingin.|Banyak pohon tidak berdaun.|Landak susu dan marmut tidur.
+El invierno es la estación más fría.|Muchos árboles no tienen hojas.|El erizo y la marmota duermen.
+#ciel
+etoile|🌟|Pleiades|l'étoile|the star|bintang|la estrella|soleil,lune,fusee
+Une étoile est une énorme boule de gaz très chaud.|Le Soleil est une étoile, la plus proche de nous.|Les autres paraissent petites parce qu'elles sont très loin.
+A star is a huge ball of very hot gas.|The Sun is a star, the closest one to us.|The others look small because they are very far away.
+Bintang adalah bola gas raksasa yang sangat panas.|Matahari adalah bintang yang paling dekat dengan kita.|Bintang lain terlihat kecil karena sangat jauh.
+Una estrella es una bola enorme de gas muy caliente.|El Sol es una estrella, la más cercana.|Las otras parecen pequeñas porque están muy lejos.
+mars|🔴|Mars|Mars|Mars|Mars|Marte|terre,jupiter,fusee
+Mars est une planète rouge et froide.|Des robots roulent dessus et prennent des photos.|Personne n'y est encore allé.
+Mars is a red and cold planet.|Robots drive on it and take photos.|Nobody has been there yet.
+Mars adalah planet merah yang dingin.|Robot berjalan di sana dan mengambil foto.|Belum ada orang yang pergi ke sana.
+Marte es un planeta rojo y frío.|Hay robots que ruedan por allí y hacen fotos.|Todavía no ha ido nadie.
+jupiter|🟠|Jupiter|Jupiter|Jupiter|Jupiter|Júpiter|saturne,mars,terre
+Jupiter est la plus grande planète autour du Soleil.|Sa tache rouge est une tempête plus grande que la Terre.|On ne peut pas marcher dessus : elle est en gaz.
+Jupiter is the biggest planet around the Sun.|Its red spot is a storm bigger than the Earth.|We cannot walk on it: it is made of gas.
+Jupiter adalah planet terbesar yang mengelilingi Matahari.|Bintik merahnya adalah badai yang lebih besar dari Bumi.|Kita tidak bisa berjalan di sana karena terbuat dari gas.
+Júpiter es el planeta más grande alrededor del Sol.|Su mancha roja es una tormenta más grande que la Tierra.|No se puede caminar en él: es de gas.
+astronaute|🧑‍🚀|File:Bruce McCandless II during EVA in 1984.jpg\|Astronaut|l'astronaute|the astronaut|astronaut|el astronauta|fusee,station,lune
+L'astronaute voyage dans l'espace.|Il flotte, car il ne sent plus son poids.|Dehors, sa combinaison lui donne de l'air.
+Astronauts travel in space.|They float, because they do not feel their weight.|Outside, their spacesuit gives them air.
+Astronaut bepergian ke luar angkasa.|Ia melayang karena tidak merasakan beratnya.|Di luar, baju angkasa memberinya udara.
+El astronauta viaja por el espacio.|Flota porque no siente su peso.|Fuera, su traje le da aire.
+fusee|🚀|Ariane 5|la fusée|the rocket|roket|el cohete|astronaute,lune,station
+La fusée crache du feu vers le bas pour monter.|Elle va si vite qu'elle quitte la Terre.|Elle emporte des satellites ou des astronautes.
+A rocket shoots fire down to go up.|It goes so fast that it leaves the Earth.|It carries satellites or astronauts.
+Roket menyemburkan api ke bawah agar bisa naik.|Roket sangat cepat sampai meninggalkan Bumi.|Roket membawa satelit atau astronaut.
+El cohete echa fuego hacia abajo para subir.|Va tan rápido que sale de la Tierra.|Lleva satélites o astronautas.
+station|🛰|International Space Station|la station spatiale|the space station|stasiun luar angkasa|la estación espacial|astronaute,fusee,terre
+C'est une maison qui tourne autour de la Terre.|Elle fait le tour de la Terre en une heure et demie.|Les astronautes y vivent et font des expériences.
+It is a house that goes around the Earth.|It goes around the Earth in an hour and a half.|Astronauts live there and do experiments.
+Ini adalah rumah yang mengelilingi Bumi.|Satu putaran hanya satu setengah jam.|Astronaut tinggal dan melakukan percobaan di sana.
+Es una casa que gira alrededor de la Tierra.|Da una vuelta en una hora y media.|Los astronautas viven allí y hacen experimentos.
+comete|🌠|Comet|la comète|the comet|komet|el cometa|meteorite,etoile,soleil
+La comète est une boule de glace et de poussière.|Près du Soleil, elle fait une longue queue brillante.|Certaines reviennent nous voir après de longues années.
+A comet is a ball of ice and dust.|Near the Sun, it grows a long bright tail.|Some come back to see us after many years.
+Komet adalah bola es dan debu.|Di dekat Matahari, ekornya panjang dan bersinar.|Ada yang kembali setelah bertahun-tahun.
+El cometa es una bola de hielo y polvo.|Cerca del Sol le sale una cola larga y brillante.|Algunos vuelven a vernos después de muchos años.
+montagne|⛰|Matterhorn|la montagne|the mountain|gunung|la montaña|volcan,neige,aigle
+Une montagne met des millions d'années à grandir.|En haut, il fait plus froid et il y a de la neige.|La plus haute du monde s'appelle l'Everest.
+A mountain takes millions of years to grow.|At the top, it is colder and there is snow.|The highest in the world is called Everest.
+Gunung tumbuh selama jutaan tahun.|Di puncaknya lebih dingin, kadang bersalju.|Yang tertinggi di dunia bernama Everest.
+Una montaña tarda millones de años en crecer.|Arriba hace más frío y hay nieve.|La más alta del mundo se llama Everest.
+#engins
+train|🚄|TGV|le train|the train|kereta api|el tren|pont,electricite,avion
+Le train roule sur des rails.|Les premiers avançaient grâce à la vapeur.|Le TGV français roule à 300 kilomètres à l'heure, parfois plus.
+Trains run on rails.|The first ones were powered by steam.|The French TGV runs at 300 kilometres an hour, sometimes more.
+Kereta api berjalan di atas rel.|Kereta pertama digerakkan oleh uap.|TGV di Prancis melaju 300 kilometer per jam, bahkan lebih.
+El tren circula sobre raíles.|Los primeros funcionaban con vapor.|El TGV francés va a 300 kilómetros por hora, a veces más.
+avion|✈|Airbus A320 family|l'avion|the plane|pesawat|el avión|aigle,helicoptere,montgolfiere
+Ses ailes le portent dans l'air quand il va vite.|Ses moteurs aspirent l'air et le poussent derrière.|Pour aller de France en Indonésie, il faut plus de douze heures.
+Its wings carry it in the air when it goes fast.|Its engines suck in air and push it out behind.|It takes more than twelve hours to go from France to Indonesia.
+Sayapnya mengangkatnya di udara saat melaju cepat.|Mesinnya menyedot udara dan mendorongnya ke belakang.|Dari Prancis ke Indonesia butuh lebih dari dua belas jam.
+Sus alas lo sostienen en el aire cuando va rápido.|Sus motores aspiran el aire y lo empujan hacia atrás.|De Francia a Indonesia se tarda más de doce horas.
+helicoptere|🚁|Eurocopter EC145|l'hélicoptère|the helicopter|helikopter|el helicóptero|avion,camion,libellule
+Il a de grandes pales qui tournent sur le toit.|Il peut rester immobile dans le ciel.|Il va chercher les blessés en montagne.
+It has big blades that spin on top.|It can stay still in the sky.|It rescues injured people in the mountains.
+Helikopter punya baling-baling besar di atas.|Helikopter bisa diam di langit.|Helikopter menolong orang yang terluka di gunung.
+Tiene grandes palas que giran arriba.|Puede quedarse quieto en el cielo.|Rescata a los heridos en la montaña.
+montgolfiere|🎈|Hot air balloon|la montgolfière|the hot-air balloon|balon udara|el globo aerostático|vent,avion,mouton
+L'air chaud monte, et le ballon monte avec lui.|Elle a été inventée en France, il y a plus de deux cents ans.|Ses premiers passagers étaient un mouton, un canard et un coq !
+Hot air rises, and the balloon rises with it.|It was invented in France, more than two hundred years ago.|Its first passengers were a sheep, a duck and a rooster!
+Udara panas naik, dan balon ikut naik.|Balon udara ditemukan di Prancis lebih dari dua ratus tahun lalu.|Penumpang pertamanya adalah domba, bebek, dan ayam jantan!
+El aire caliente sube, y el globo sube con él.|Se inventó en Francia hace más de doscientos años.|¡Sus primeros pasajeros fueron una oveja, un pato y un gallo!
+bateau|⛵|Sailing ship|le bateau|the boat|kapal|el barco|vague,vent,phare,sousmarin
+Le bateau flotte, même s'il est très lourd.|Le bateau à voile avance grâce au vent.|Les gros cargos transportent nos jouets et nos bananes.
+A boat floats, even if it is very heavy.|A sailing boat moves thanks to the wind.|Big cargo ships carry our toys and bananas.
+Kapal mengapung walaupun sangat berat.|Perahu layar bergerak berkat angin.|Kapal besar membawa mainan dan pisang kita.
+El barco flota, aunque pese mucho.|El velero avanza gracias al viento.|Los grandes cargueros llevan nuestros juguetes y plátanos.
+sousmarin|🤿|Submarine|le sous-marin|the submarine|kapal selam|el submarino|bateau,baleine,pieuvre
+Le sous-marin voyage sous la mer.|Pour descendre, il se remplit d'eau.|Pour remonter, il chasse l'eau avec de l'air.
+A submarine travels under the sea.|To go down, it fills with water.|To come up, it pushes the water out with air.
+Kapal selam berjalan di bawah laut.|Untuk turun, ia mengisi tangkinya dengan air.|Untuk naik, airnya didorong keluar dengan udara.
+El submarino viaja bajo el mar.|Para bajar, se llena de agua.|Para subir, expulsa el agua con aire.
+velo|🚲|Bicycle|le vélo|the bicycle|sepeda|la bicicleta|muscle,cerveau
+Tes jambes poussent les pédales, et la chaîne fait tourner la roue.|Plus tu roules, plus c'est facile de tenir debout.|On met toujours un casque.
+Your legs push the pedals, and the chain turns the wheel.|The more you roll, the easier it is to balance.|We always wear a helmet.
+Kakimu mengayuh pedal, dan rantai memutar roda.|Kalau melaju, sepeda lebih mudah seimbang.|Selalu pakai helm.
+Tus piernas empujan los pedales y la cadena hace girar la rueda.|Cuando avanzas, es más fácil mantener el equilibrio.|Siempre llevamos casco.
+camion|🚒|Fire engine|le camion de pompiers|the fire engine|mobil pemadam kebakaran|el camión de bomberos|eau,helicoptere
+Il transporte de l'eau, des tuyaux et une grande échelle.|Sa sirène dit : laissez-moi passer !|En France, pour appeler les pompiers, on fait le 18 ou le 112.
+It carries water, hoses and a long ladder.|Its siren says: let me through!|In Europe, you call 112 for help.
+Mobil ini membawa air, selang, dan tangga panjang.|Sirenenya berkata: beri jalan!|Di Indonesia, nomor pemadam kebakaran adalah 113.
+Lleva agua, mangueras y una escalera larga.|Su sirena dice: ¡dejadme pasar!|En Europa, para pedir ayuda, se llama al 112.
+pont|🌉|Millau Viaduct|le pont|the bridge|jembatan|el puente|train,riviere
+Le pont permet de passer au-dessus d'une rivière ou d'une route.|Celui de Millau, en France, est plus haut que la tour Eiffel.|Certains ponts s'ouvrent pour les bateaux.
+A bridge lets us cross over a river or a road.|The one in Millau, France, is taller than the Eiffel Tower.|Some bridges open for boats.
+Jembatan membantu kita menyeberangi sungai atau jalan.|Jembatan Millau di Prancis lebih tinggi dari Menara Eiffel.|Ada jembatan yang bisa terbuka untuk kapal.
+El puente permite pasar por encima de un río o una carretera.|El de Millau, en Francia, es más alto que la torre Eiffel.|Algunos puentes se abren para los barcos.
+electricite|💡|Incandescent light bulb|l'électricité|the electricity|listrik|la electricidad|orage,eolienne,train
+L'électricité allume les lampes et fait marcher la tablette.|Elle voyage dans des fils.|C'est dangereux : on ne met jamais les doigts dans une prise.
+Electricity lights the lamps and powers the tablet.|It travels in wires.|It is dangerous: never put your fingers in a socket.
+Listrik menyalakan lampu dan tablet.|Listrik mengalir di dalam kabel.|Listrik berbahaya, jangan masukkan jari ke stopkontak.
+La electricidad enciende las lámparas y hace funcionar la tableta.|Viaja por los cables.|Es peligrosa: nunca metas los dedos en un enchufe.
+eolienne|🌬|Wind turbine|l'éolienne|the wind turbine|kincir angin|el aerogenerador|vent,electricite
+Le vent fait tourner ses grandes pales.|En tournant, elle fabrique de l'électricité.|Ses pales peuvent être plus longues qu'un avion.
+The wind turns its big blades.|As it turns, it makes electricity.|Its blades can be longer than a plane.
+Angin memutar baling-balingnya yang besar.|Saat berputar, kincir ini membuat listrik.|Baling-balingnya bisa lebih panjang dari pesawat.
+El viento hace girar sus grandes palas.|Al girar, fabrica electricidad.|Sus palas pueden ser más largas que un avión.

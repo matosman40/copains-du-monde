@@ -194,9 +194,15 @@ export function music(name) {
   volumes(); if (setg('music') > 0 && !quiet) musicEl.play().catch(() => { }); else musicEl.pause();
 }
 export function musicQuiet(q) { quiet = q; duck(); if (musicEl) q ? setTimeout(() => quiet && musicEl.pause(), 300) : music(track()); }
+/** une attente ne dure jamais plus que prévu : réseau lent, son coupé par la tablette… le jeu continue */
+export const limit = (p, ms) => new Promise((ok, ko) => { const t = setTimeout(() => ko(Error('trop long')), ms); Promise.resolve(p).then(v => { clearTimeout(t); ok(v); }, e => { clearTimeout(t); ko(e); }); });
+export const LOG = []; export const oops = (w, e) => { const m = `${new Date().toLocaleTimeString('fr-FR')} ${w} : ${e?.stack || e}`.slice(0, 500); console.error(m); LOG.push(m); if (LOG.length > 30) LOG.shift(); try { localStorage.setItem('copains-journal', JSON.stringify(LOG)); } catch { } };
+try { LOG.push(...JSON.parse(localStorage.getItem('copains-journal') || '[]')); } catch { }
+addEventListener('error', e => e.message && oops(screen?.name || 'départ', e.error || e.message)); addEventListener('unhandledrejection', e => oops(screen?.name || 'départ', e.reason));
+export const decode = b => limit(new Promise((ok, ko) => au.ctx.decodeAudioData(b, ok, ko)), 5000);
 export async function load(url) {
   if (cache.has(url)) { const b = cache.get(url); cache.delete(url); cache.set(url, b); return b; }
-  const p = fetch(url).then(r => { if (!r.ok) throw Error(r.status); return r.arrayBuffer(); }).then(b => new Promise((ok, ko) => au.ctx.decodeAudioData(b, ok, ko)));
+  const p = limit(fetch(url).then(r => { if (!r.ok) throw Error(r.status); return r.arrayBuffer(); }), 12000).then(decode);
   cache.set(url, p); p.catch(() => cache.delete(url));
   if (cache.size > 160) cache.delete(cache.keys().next().value);
   return p;
@@ -213,7 +219,7 @@ export function voice(url, rate = 1, backup) {
   return new Promise(res => {
     const me = talking = { done: res }; duck();
     const end = () => { if (talking === me) { talking = null; duck(); } res(); };
-    load(url).then(b => { if (talking !== me) return res(); me.s = start(b, au.voice, rate); me.s.onended = end; document.dispatchEvent(new CustomEvent('talk', { detail: b.duration / rate })); setTimeout(end, b.duration / rate * 1000 + 400); }).catch(() => { if (backup && talking === me) { talking = null; voice(backup, rate).then(res); } else end(); });
+    if (au.ctx.state !== 'running') au.ctx.resume().catch(() => { }); limit(load(url), 4000).then(b => { if (talking !== me) return res(); me.s = start(b, au.voice, rate); me.s.onended = end; document.dispatchEvent(new CustomEvent('talk', { detail: b.duration / rate })); setTimeout(end, b.duration / rate * 1000 + 400); }).catch(() => { if (backup && talking === me) { talking = null; voice(backup, rate).then(res); } else end(); });
   });
 }
 export const av = (l, k) => `a/${l}/${k}.mp3`;
@@ -268,18 +274,21 @@ export function go(name, args = {}) {
     on(t, ev, f, o) { t.addEventListener(ev, f, o); ctx.clean.push(() => t.removeEventListener(ev, f, o)); },
     // une attente d'un écran quitté ne reprend jamais
     wait: ms => new Promise(r => setTimeout(() => ctx.alive && r(), ms)),
-    live: p => new Promise(r => Promise.resolve(p).then(v => ctx.alive && r(v))),
+    live: p => new Promise(r => Promise.resolve(p).catch(e => oops(name, e)).then(v => ctx.alive && r(v))),
   };
-  screen = ctx; app.append(el); routes[name](ctx, args); return ctx;
+  screen = ctx; app.append(el); if (fresh && /^(carte|profils|adulte)$/.test(name)) { location.reload(); return ctx; }
+  // un écran qui casse ne laisse jamais l'enfant devant une page vide : retour au menu
+  const lost = e => { oops(name, e); if (ctx.alive && el.isConnected) setTimeout(() => ctx.alive && go(name === 'carte' || !P() ? 'profils' : 'carte'), 400); }; try { Promise.resolve(routes[name](ctx, args)).catch(lost); } catch (e) { lost(e); } return ctx;
 }
 export const current = () => screen;
+let fresh = false; if ('serviceWorker' in navigator && navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener('controllerchange', () => fresh = true); // nouvelle version : prise au prochain passage par la carte
 
 /* ---------- Mascotte qui parle ---------- */
 export function buddy(ctx, l, key) {
   const w = pal(), spr = PALS[w].s, img = palPic(w, 'b-img'), bub = h('p.bubble'), el = h('div.buddy' + (spr ? '.perso' : ''), { style: `--c:${PALS[w].c}` }, h('button.b-btn', { type: 'button', 'aria-label': 'Répéter' }, h('i.b-sh'), img), bub);
   const o = {
     el, key, img, again: null,
-    text(t) { bub.textContent = t; bub.classList.toggle('on', !!t); },
+    text(t) { bub.textContent = t; bub.classList.toggle('on', !!t); clearTimeout(o.bt); if (t) o.bt = setTimeout(() => bub.classList.remove('on'), 6500); }, // la bulle ne cache pas le jeu
     async say(k) { o.key = k; o.text(txt(k)); return ctx.live(tell(k)); },
     jump() { if (spr) img.pose(pick(['joie', 'victoire']), 1500); img.classList.remove('jump'); void img.offsetWidth; img.classList.add('jump'); },
   };

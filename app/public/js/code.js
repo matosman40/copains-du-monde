@@ -46,7 +46,7 @@ routes.codeur = async (ctx, { n }) => {
   async function start() {
     if (running || !size(prog)) { if (!running) { snd.no(); pals.classList.add('beat'); setTimeout(() => pals.classList.remove('beat'), 900); } return; } running = true; run.classList.remove('beat'); const nq = cells.filter(c => c._c === '?').length, sets = nq ? [Array.from({ length: nq }, (_, i) => i % 2 === 0), Array.from({ length: nq }, (_, i) => i % 2 === 1)] : [[]];
     try { for (const s of sets) await play(s); } catch (e) { if (e) throw e; tries++; running = false; $$('.lit,.err', ctx.el).forEach(x => x.classList.remove('lit')); hero.firstChild.pose('repos'); hero.classList.remove('bump'); put(sx, sy); await ctx.live(tell('c_rate')); $$('.err', ctx.el).forEach(x => x.classList.remove('err')); draw(); return; }
-    hero.firstChild.pose('victoire'); snd.win(); confetti(); burstOn(hero, 40); const nice = size(prog) <= best; P().code = Math.max(P().code || 0, n + 1); P().stars += nice ? 2 : 1; save(); giveQuest('pattern'); b.jump(); await ctx.live(praise()); const next = btn('go.run.beat', em('▶'), () => go(n + 1 < LV.length ? 'codeur' : 'code', { n: n + 1 }), 'Suivant'); ctx.el.append(h('div.cwin', null, h('div.bigstar', null, em('⭐'), nice ? em('⭐') : null), next));
+    hero.firstChild.pose('victoire'); snd.win(); confetti(); burstOn(hero, 40); const nice = size(prog) <= best; P().code = Math.max(P().code || 0, n + 1); P().stars += nice ? 2 : 1; save(); giveQuest('pattern'); b.jump(); praise(); await ctx.wait(900); const next = btn('go.run.beat', em('▶'), () => go(n + 1 < LV.length ? 'codeur' : 'code', { n: n + 1 }), 'Suivant'); ctx.el.append(h('div.cwin', null, h('div.bigstar', null, em('⭐'), nice ? em('⭐') : null), next));
   }
   b.say(key);
 };

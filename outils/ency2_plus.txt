@@ -1,0 +1,250 @@
+lion|tigre,zebre,elephant
+Seul le papa lion a une crinière.|Il dort jusqu'à vingt heures par jour.
+Only the male lion has a mane.|Lions sleep up to twenty hours a day.
+Hanya singa jantan yang punya surai.|Singa tidur sampai dua puluh jam sehari.
+Solo el macho tiene melena.|Duerme hasta veinte horas al día.
+elephant|mammouth,rhinoceros,oreille
+La plus vieille femelle guide la famille.|Un éléphant se souvient longtemps des lieux et des amis.
+The oldest female leads the family.|Elephants remember places and friends for a long time.
+Gajah betina tertua memimpin keluarganya.|Gajah lama mengingat tempat dan temannya.
+La hembra más vieja guía a la familia.|El elefante recuerda mucho tiempo lugares y amigos.
+girafe|zebre,feuille,brachiosaure
+Elle a sept os dans le cou, comme toi, mais très longs.|Pour boire, elle écarte ses pattes avant.
+It has seven bones in its neck, like you, but very long ones.|To drink, it spreads its front legs.
+Lehernya punya tujuh tulang, sama sepertimu, tetapi panjang.|Untuk minum, ia melebarkan kaki depannya.
+Tiene siete huesos en el cuello, como tú, pero muy largos.|Para beber, separa las patas delanteras.
+orangoutan|foret,banane,tigre
+Le bébé reste avec sa maman pendant des années.|Il se protège de la pluie avec de grandes feuilles.
+The baby stays with its mother for years.|It uses big leaves to shelter from the rain.
+Anaknya tinggal bersama ibunya bertahun-tahun.|Ia berlindung dari hujan dengan daun besar.
+La cría se queda con su madre durante años.|Se protege de la lluvia con hojas grandes.
+panda|bambou,oursbrun,koala
+Le panda est un ours.|Il grimpe aux arbres et adore jouer dans la neige.
+The panda is a bear.|It climbs trees and loves playing in the snow.
+Panda adalah beruang.|Panda memanjat pohon dan suka bermain salju.
+El panda es un oso.|Trepa a los árboles y le encanta jugar en la nieve.
+kangourou|koala,muscle
+Sa queue l'aide à garder l'équilibre.|Le bébé est grand comme un haricot à la naissance.
+Its tail helps it to balance.|At birth, the baby is as small as a bean.
+Ekornya membantu menjaga keseimbangan.|Saat lahir, bayinya sekecil kacang.
+Su cola le ayuda a mantener el equilibrio.|Al nacer, la cría es como una judía.
+ourspolaire|phoque,neige,oursbrun
+Il sent un phoque de très loin.|La glace fond parce que la Terre se réchauffe, et il a besoin d'elle.
+It can smell a seal from very far away.|It needs the ice, but the ice is melting because the Earth is getting warmer.
+Ia bisa mencium anjing laut dari jauh.|Es mencair karena Bumi makin hangat, padahal ia membutuhkannya.
+Huele una foca desde muy lejos.|Necesita el hielo, pero se derrite porque la Tierra se calienta.
+herisson|hiver,verdeterre,escargot
+Il sort la nuit pour manger des vers et des insectes.|Il ne faut pas lui donner de lait : cela le rend malade.
+It comes out at night to eat worms and insects.|Do not give it milk: it makes it ill.
+Ia keluar malam hari untuk makan cacing dan serangga.|Jangan beri susu, nanti ia sakit.
+Sale de noche para comer gusanos e insectos.|No hay que darle leche: le sienta mal.
+manchot|phoque,neige,oeuf
+Les manchots se serrent les uns contre les autres pour avoir chaud.|Ils glissent sur le ventre pour aller plus vite.
+Penguins huddle together to keep warm.|They slide on their belly to go faster.
+Penguin saling merapat agar hangat.|Mereka meluncur dengan perut agar lebih cepat.
+Los pingüinos se juntan para darse calor.|Se deslizan sobre la barriga para ir más rápido.
+hibou|chauvesouris,nid,foret
+Il chasse des souris.|Ses grands yeux ne bougent pas : il doit tourner la tête.
+It hunts mice.|Its big eyes cannot move, so it has to turn its head.
+Burung hantu berburu tikus.|Matanya tidak bisa bergerak, jadi ia memutar kepalanya.
+Caza ratones.|Sus grandes ojos no se mueven: tiene que girar la cabeza.
+flamant|cigogne,sel
+Il filtre l'eau avec son bec pour trouver des petites crevettes.|Il vit avec des milliers d'autres flamants.
+It filters water with its beak to find tiny shrimps.|It lives with thousands of other flamingos.
+Ia menyaring air dengan paruhnya untuk mencari udang kecil.|Ia hidup bersama ribuan flamingo lain.
+Filtra el agua con el pico para encontrar camarones.|Vive con miles de flamencos.
+paon|plume,perroquet
+Ses longues plumes tombent chaque année et repoussent.|Il peut voler, mais pas très loin.
+Its long feathers fall out every year and grow back.|It can fly, but not very far.
+Bulu panjangnya lepas setiap tahun lalu tumbuh lagi.|Merak bisa terbang, tetapi tidak jauh.
+Sus plumas largas se caen cada año y vuelven a crecer.|Puede volar, pero no muy lejos.
+autruche|oeuf,girafe
+Ses yeux sont plus gros que son cerveau.|Elle n'a que deux doigts à chaque patte.
+Its eyes are bigger than its brain.|It has only two toes on each foot.
+Matanya lebih besar dari otaknya.|Setiap kakinya hanya punya dua jari.
+Sus ojos son más grandes que su cerebro.|Solo tiene dos dedos en cada pata.
+perroquet|plume,graine,foret
+Il mange en tenant sa nourriture avec sa patte.|Certains perroquets vivent plus de cinquante ans.
+It eats by holding its food with its foot.|Some parrots live more than fifty years.
+Ia makan sambil memegang makanan dengan kakinya.|Ada burung beo yang hidup lebih dari lima puluh tahun.
+Come sujetando la comida con la pata.|Algunos loros viven más de cincuenta años.
+colibri|abeille,helicoptere,pollen
+Ses ailes battent si vite qu'on ne les voit presque plus.|Son nid est grand comme une coquille de noix.
+Its wings beat so fast that we can hardly see them.|Its nest is the size of a walnut shell.
+Sayapnya mengepak sangat cepat sampai hampir tidak terlihat.|Sarangnya sekecil kulit kenari.
+Sus alas se mueven tan rápido que casi no se ven.|Su nido es como una cáscara de nuez.
+canard|plume,riviere,nid
+Il plonge la tête sous l'eau pour manger.|Le pain n'est pas bon pour lui : il préfère les plantes.
+It puts its head under water to eat.|Bread is not good for ducks: plants are better.
+Bebek memasukkan kepalanya ke air untuk makan.|Roti tidak baik untuk bebek, lebih baik tumbuhan.
+Mete la cabeza bajo el agua para comer.|El pan no es bueno para él: prefiere las plantas.
+trex|triceratops,dents,meteorite,poule
+Ses dents étaient longues comme des bananes.|Les oiseaux sont de sa famille.
+Its teeth were as long as bananas.|Birds belong to its family.
+Giginya sepanjang pisang.|Burung adalah kerabatnya.
+Sus dientes eran largos como plátanos.|Las aves son de su familia.
+triceratops|trex,rhinoceros,oeufdino
+Sa tête était plus longue qu'un lit d'adulte.|Il vivait en même temps que le tyrannosaure.
+Its head was longer than a grown-up's bed.|It lived at the same time as the tyrannosaurus.
+Kepalanya lebih panjang dari tempat tidur orang dewasa.|Ia hidup pada masa yang sama dengan tiranosaurus.
+Su cabeza era más larga que la cama de un adulto.|Vivía en la misma época que el tiranosaurio.
+diplodocus|brachiosaure,feuille
+Il pouvait faire claquer sa queue comme un fouet, pensent les savants.|Il vivait en troupeau.
+Scientists think it could crack its tail like a whip.|It lived in herds.
+Menurut ilmuwan, ekornya bisa dicambukkan.|Ia hidup berkelompok.
+Los científicos creen que usaba la cola como un látigo.|Vivía en manada.
+stegosaure|ankylosaure,fossile
+Son cerveau était tout petit pour un si gros animal.|Il vivait bien avant le tyrannosaure.
+Its brain was tiny for such a big animal.|It lived long before the tyrannosaurus.
+Otaknya kecil sekali untuk hewan sebesar itu.|Ia hidup jauh sebelum tiranosaurus.
+Su cerebro era diminuto para un animal tan grande.|Vivió mucho antes que el tiranosaurio.
+velociraptor|plume,poule,trex
+Il courait vite sur deux pattes.|Il ne pouvait pas voler, malgré ses plumes.
+It ran fast on two legs.|It could not fly, even with feathers.
+Ia berlari cepat dengan dua kaki.|Ia tidak bisa terbang walaupun berbulu.
+Corría rápido sobre dos patas.|No podía volar, aunque tenía plumas.
+ankylosaure|stegosaure,trex
+Il était lourd et bas comme un petit camion.|Même ses paupières étaient protégées, pensent les savants.
+It was heavy and low, like a small truck.|Scientists think even its eyelids were protected.
+Tubuhnya berat dan rendah seperti truk kecil.|Menurut ilmuwan, kelopak matanya pun terlindungi.
+Era pesado y bajo, como un camión pequeño.|Los científicos creen que hasta sus párpados estaban protegidos.
+pteranodon|chauvesouris,aigle,fossile
+Ses ailes ouvertes étaient plus larges qu'une voiture n'est longue.|Il n'avait pas de dents.
+Its open wings were wider than a car is long.|It had no teeth.
+Rentang sayapnya lebih lebar dari panjang mobil.|Ia tidak punya gigi.
+Sus alas abiertas eran más anchas que el largo de un coche.|No tenía dientes.
+fossile|squelette,trex,mammouth
+Les paléontologues les dégagent avec des pinceaux.|On trouve aussi des fossiles de coquillages et de feuilles.
+Palaeontologists clean them with brushes.|We also find fossils of shells and leaves.
+Ahli fosil membersihkannya dengan kuas.|Ada juga fosil kerang dan daun.
+Los paleontólogos los limpian con pinceles.|También hay fósiles de conchas y de hojas.
+tournesol|graine,abeille,soleil
+On presse ses graines pour faire de l'huile.|Les oiseaux adorent ses graines en hiver.
+Its seeds are pressed to make oil.|Birds love its seeds in winter.
+Bijinya diperas menjadi minyak.|Burung suka sekali makan bijinya.
+Con sus semillas se hace aceite.|A los pájaros les encantan sus semillas en invierno.
+cactus|dromadaire,eau,soleil
+Certains cactus vivent plus de cent ans.|Il fait parfois de très belles fleurs.
+Some cacti live more than a hundred years.|Sometimes they grow beautiful flowers.
+Ada kaktus yang hidup lebih dari seratus tahun.|Kadang kaktus berbunga sangat indah.
+Algunos cactus viven más de cien años.|A veces dan flores preciosas.
+arbre|feuille,racine,gland,foret
+Chaque année, son tronc fait un nouveau cercle.|En comptant les cercles, on connaît son âge.
+Every year, its trunk makes a new ring.|By counting the rings, we know its age.
+Setiap tahun batangnya membuat lingkaran baru.|Dengan menghitung lingkaran, kita tahu umurnya.
+Cada año, su tronco hace un anillo nuevo.|Contando los anillos sabemos su edad.
+rafflesia|dionee,foret
+Elle n'a ni feuille ni tige.|Sa fleur peut être plus large qu'une roue de vélo d'enfant.
+It has no leaves and no stem.|Its flower can be wider than the wheel of a child's bike.
+Rafflesia tidak punya daun dan batang.|Bunganya bisa lebih lebar dari roda sepeda anak.
+No tiene hojas ni tallo.|Su flor puede ser más ancha que la rueda de una bici infantil.
+dionee|rafflesia,moustique
+Elle met plusieurs jours à digérer une mouche.|Elle pousse dans une terre pauvre, alors elle complète son repas.
+It takes several days to digest a fly.|It grows in poor soil, so insects complete its meal.
+Ia butuh beberapa hari untuk mencerna lalat.|Tanahnya miskin, jadi serangga melengkapi makanannya.
+Tarda varios días en digerir una mosca.|Crece en tierra pobre, así que los insectos completan su comida.
+graine|racine,gland,pollen,vent
+Certaines graines voyagent avec le vent, d'autres dans le ventre des oiseaux.|Le haricot germe en quelques jours : essaie avec du coton !
+Some seeds travel with the wind, others in birds' tummies.|A bean sprouts in a few days: try with cotton wool!
+Ada biji yang terbawa angin, ada juga yang terbawa burung.|Kacang bertunas dalam beberapa hari, cobalah dengan kapas!
+Unas semillas viajan con el viento y otras en la barriga de los pájaros.|La judía brota en pocos días: ¡prueba con algodón!
+bambou|panda,cocotier
+Il est léger, mais très solide.|En Indonésie, l'angklung est un instrument en bambou.
+It is light, but very strong.|In Indonesia, the angklung is an instrument made of bamboo.
+Bambu ringan tetapi sangat kuat.|Angklung adalah alat musik dari bambu.
+Es ligero, pero muy resistente.|En Indonesia, el angklung es un instrumento de bambú.
+champignon|foret,automne,microbe
+Sous la terre, il a de longs fils très fins.|Il aide la forêt en mangeant les feuilles mortes.
+Under the ground, it has long thin threads.|It helps the forest by eating dead leaves.
+Di dalam tanah ada benang-benangnya yang halus.|Jamur membantu hutan dengan mengurai daun mati.
+Bajo la tierra tiene hilos largos y finos.|Ayuda al bosque comiéndose las hojas muertas.
+baleine|orque,dauphin,vague
+Son cœur est gros comme une petite voiture.|Elle chante pour parler aux autres baleines.
+Its heart is as big as a small car.|It sings to talk to other whales.
+Jantungnya sebesar mobil kecil.|Paus bernyanyi untuk berbicara dengan paus lain.
+Su corazón es grande como un coche pequeño.|Canta para hablar con otras ballenas.
+requin|dents,poissonclown,dauphin
+Il existait déjà avant les dinosaures.|Il attaque très rarement les hommes.
+Sharks were already here before the dinosaurs.|They very rarely attack people.
+Hiu sudah ada sebelum dinosaurus.|Hiu sangat jarang menyerang manusia.
+Ya existía antes que los dinosaurios.|Ataca muy pocas veces a las personas.
+pieuvre|crabe,sousmarin,meduse
+Si elle a peur, elle lâche un nuage d'encre.|Elle n'a pas d'os : elle passe par un tout petit trou.
+When it is scared, it squirts a cloud of ink.|It has no bones: it can squeeze through a tiny hole.
+Kalau takut, gurita menyemburkan tinta.|Gurita tidak bertulang, jadi bisa lewat lubang kecil.
+Si tiene miedo, suelta una nube de tinta.|No tiene huesos: pasa por un agujero muy pequeño.
+tortuemer|meduse,oeuf,corail
+Elle revient pondre sur la plage où elle est née.|Elle confond les sacs en plastique avec des méduses : gardons la mer propre.
+It comes back to lay eggs on the beach where it was born.|It mistakes plastic bags for jellyfish: let's keep the sea clean.
+Ia kembali bertelur di pantai tempat ia lahir.|Ia mengira kantong plastik itu ubur-ubur, jadi jagalah laut tetap bersih.
+Vuelve a poner huevos en la playa donde nació.|Confunde las bolsas de plástico con medusas: ¡mantengamos limpio el mar!
+poissonclown|corail,requin,meduse
+Il ne s'éloigne presque jamais de sa maison.|Il fait un nid près de l'anémone et surveille ses œufs.
+It almost never goes far from its home.|It makes a nest near the anemone and guards its eggs.
+Ia hampir tidak pernah jauh dari rumahnya.|Ia menjaga telurnya di dekat anemon.
+Casi nunca se aleja de su casa.|Hace un nido cerca de la anémona y cuida sus huevos.
+hippocampe|poissonclown,corail
+Il nage debout.|Le matin, le papa et la maman dansent ensemble.
+It swims standing up.|In the morning, the father and mother dance together.
+Kuda laut berenang tegak.|Pada pagi hari, induknya menari bersama.
+Nada de pie.|Por la mañana, el papá y la mamá bailan juntos.
+papillon|chenille,pollen,abeille
+Ses ailes sont couvertes de toutes petites écailles colorées.|Certains papillons font des milliers de kilomètres.
+Its wings are covered with tiny coloured scales.|Some butterflies travel thousands of kilometres.
+Sayapnya tertutup sisik kecil berwarna.|Ada kupu-kupu yang terbang ribuan kilometer.
+Sus alas están cubiertas de escamas de colores.|Algunas mariposas recorren miles de kilómetros.
+abeille|miel,ruche,pollen,rose
+Elle a cinq yeux et quatre ailes.|Dans la ruche, chacune a son travail : nettoyer, nourrir, garder ou butiner.|Elle pique seulement pour se défendre.|Sans les abeilles, il y aurait moins de pommes, de fraises et de cerises.
+It has five eyes and four wings.|In the hive, every bee has a job: cleaning, feeding, guarding or collecting.|It stings only to defend itself.|Without bees, there would be fewer apples, strawberries and cherries.
+Lebah punya lima mata dan empat sayap.|Di sarang, setiap lebah punya tugas: membersihkan, memberi makan, menjaga, atau mencari nektar.|Lebah menyengat hanya untuk membela diri.|Tanpa lebah, apel, stroberi, dan ceri akan lebih sedikit.
+Tiene cinco ojos y cuatro alas.|En la colmena, cada una tiene su trabajo: limpiar, alimentar, vigilar o recolectar.|Solo pica para defenderse.|Sin abejas habría menos manzanas, fresas y cerezas.
+coccinelle|chenille,feuille,luciole
+C'est l'amie du jardinier.|L'hiver, elle dort serrée contre d'autres coccinelles.
+It is the gardener's friend.|In winter, it sleeps close to other ladybirds.
+Kepik adalah sahabat tukang kebun.|Pada musim dingin, kepik tidur berkumpul.
+Es amiga del jardinero.|En invierno duerme junto a otras mariquitas.
+fourmi|ruche,picvert,graine
+La fourmi a deux estomacs : un pour elle et un pour partager.|Certaines fourmis élèvent des pucerons, comme des vaches.
+Ants have two stomachs: one for themselves and one to share.|Some ants keep greenfly, like cows.
+Semut punya dua perut: satu untuk dirinya, satu untuk berbagi.|Ada semut yang memelihara kutu daun, seperti sapi.
+La hormiga tiene dos estómagos: uno para ella y otro para compartir.|Algunas hormigas crían pulgones, como vacas.
+araignee|moustique,libellule
+Son fil est très fin et très solide.|Elle refait souvent sa toile.
+Its thread is very thin and very strong.|It often makes a new web.
+Benangnya sangat halus tetapi kuat.|Laba-laba sering membuat jaring baru.
+Su hilo es muy fino y muy fuerte.|A menudo vuelve a hacer su tela.
+escargot|pluie,herisson,feuille
+Il a des milliers de dents minuscules.|Quand il fait sec, il ferme sa coquille.
+It has thousands of tiny teeth.|When it is dry, it closes its shell.
+Siput punya ribuan gigi yang sangat kecil.|Kalau kering, siput menutup cangkangnya.
+Tiene miles de dientes diminutos.|Cuando está seco, cierra su concha.
+soleil|etoile,feuille,comete
+Sa lumière met huit minutes pour arriver jusqu'à nous.|La Terre en fait le tour en un an.
+Its light takes eight minutes to reach us.|The Earth goes around it in one year.
+Cahayanya butuh delapan menit untuk sampai ke sini.|Bumi mengelilinginya dalam satu tahun.
+Su luz tarda ocho minutos en llegar.|La Tierra le da la vuelta en un año.
+lune|maree,astronaute,etoile
+On la voit ronde, en croissant, ou pas du tout.|Les traces de pas des astronautes y sont toujours.
+We see it round, as a crescent, or not at all.|The astronauts' footprints are still there.
+Kadang Bulan terlihat bulat, sabit, atau tidak terlihat.|Jejak kaki astronaut masih ada di sana.
+La vemos redonda, creciente o no la vemos.|Las huellas de los astronautas siguen allí.
+terre|lune,mars,montagne
+Elle tourne sur elle-même en un jour : cela fait le jour et la nuit.|C'est la seule planète connue où il y a de la vie.
+It spins around in one day: that makes day and night.|It is the only known planet with life.
+Bumi berputar dalam satu hari, maka ada siang dan malam.|Bumi satu-satunya planet yang diketahui punya kehidupan.
+Gira sobre sí misma en un día: por eso hay día y noche.|Es el único planeta conocido donde hay vida.
+saturne|jupiter,comete
+Elle est si légère qu'elle flotterait sur l'eau.|On peut voir ses anneaux avec un petit télescope.
+It is so light that it would float on water.|You can see its rings with a small telescope.
+Saturnus sangat ringan sampai bisa mengapung di air.|Cincinnya terlihat dengan teleskop kecil.
+Es tan ligero que flotaría en el agua.|Sus anillos se ven con un telescopio pequeño.
+volcan|montagne,terre
+Il y a aussi des volcans au fond de la mer.|En refroidissant, la lave devient de la roche noire.
+There are also volcanoes at the bottom of the sea.|When it cools, lava turns into black rock.
+Ada juga gunung berapi di dasar laut.|Saat dingin, lava menjadi batu hitam.
+También hay volcanes en el fondo del mar.|Al enfriarse, la lava se convierte en roca negra.
+arcenciel|pluie,soleil,oeil
+Le rouge est en haut et le violet en bas.|Vu d'un avion, il peut être tout rond.
+Red is at the top and violet at the bottom.|From a plane, it can be a full circle.
+Merah ada di atas dan ungu di bawah.|Dari pesawat, pelangi bisa berbentuk lingkaran.
+El rojo está arriba y el violeta abajo.|Desde un avión puede verse redondo.

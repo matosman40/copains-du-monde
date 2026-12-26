@@ -1,5 +1,5 @@
 # L'encyclopédie parlée : id | emoji | article Wikipédia (photo) | fr | en | id | es, puis trois faits en fr / en / id
-TH=[('animaux','🦁','Les animaux','Animals','Hewan','Los animales','savane'),('oiseaux','🦜','Les oiseaux','Birds','Burung','Las aves','jungle'),('dinos','🦖','Les dinosaures','Dinosaurs','Dinosaurus','Los dinosaurios','jungle'),('plantes','🌻','Les plantes','Plants','Tumbuhan','Las plantas','prairie'),('mer','🐋','La mer','The sea','Laut','El mar','plage'),('betes','🐞','Les petites bêtes','Little creatures','Hewan kecil','Los bichitos','prairie'),('ciel','🪐','Le ciel et la Terre','Sky and Earth','Langit dan Bumi','El cielo y la Tierra','ciel')]
+TH=[('animaux','🦁','Les animaux','Animals','Hewan','Los animales','savane'),('oiseaux','🦜','Les oiseaux','Birds','Burung','Las aves','jungle'),('dinos','🦖','Les dinosaures','Dinosaurs','Dinosaurus','Los dinosaurios','jungle'),('plantes','🌻','Les plantes','Plants','Tumbuhan','Las plantas','prairie'),('mer','🐋','La mer','The sea','Laut','El mar','plage'),('betes','🐞','Les petites bêtes','Little creatures','Hewan kecil','Los bichitos','prairie'),('ciel','🪐','Le ciel et la Terre','Sky and Earth','Langit dan Bumi','El cielo y la Tierra','ciel'),('ferme','🐄','La ferme','The farm','Peternakan','La granja','prairie'),('manger','🍞','Ce qu’on mange','What we eat','Makanan kita','Lo que comemos','cuisine'),('corps','🫀','Mon corps','My body','Tubuhku','Mi cuerpo','ecole'),('temps','⛅','Le temps qu’il fait','Weather and seasons','Cuaca dan musim','El tiempo','ciel'),('engins','🚂','Les machines','Machines','Mesin','Las máquinas','village')]
 EN='''
 #animaux
 lion|🦁|Lion|le lion|the lion|singa|el león
@@ -215,20 +215,44 @@ while i<len(L):
     a=L[i].split('|'); f=[x.split('|') for x in L[i+1:i+4]]; assert len(a)==7 and all(len(x)==3 for x in f),(a,f); ENC.append({'i':a[0],'t':t,'e':a[1],'w':a[2],'fr':a[3],'en':a[4],'id':a[5],'es':a[6],'f':dict(zip(('fr','en','id'),f))}); i+=4
 ES={l.split('|')[0]:l.strip().split('|')[1:] for l in open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'ency_es.txt')) if l.strip()}
 for x in ENC: x['f']['es']=ES[x['i']]; assert len(x['f']['es'])==3
+# suite de l'encyclopédie : nouvelles fiches, faits en plus, liens entre les fiches (abeille → miel → ruche)
+import os
+HERE=os.path.dirname(os.path.abspath(__file__)); LG=('fr','en','id','es')
+def blocs(f,n):
+    L=[x for x in open(os.path.join(HERE,f)).read().strip().split('\n') if x]; i=0; th=None
+    while i<len(L):
+        if L[i][0]=='#': th=L[i][1:]; i+=1; continue
+        F={l:L[i+1+j].split('|') for j,l in enumerate(LG)}; assert len({len(v) for v in F.values()})==1,L[i]; yield th,L[i].replace('\\|','\u00a6').split('|'),F; i+=5
+for f in ('ency2_a.txt','ency2_b.txt'):
+    for th,a,F in blocs(f,3): ENC.append({'i':a[0],'t':th,'e':a[1],'w':a[2].replace('\u00a6','|'),'fr':a[3],'en':a[4],'id':a[5],'es':a[6],'f':F,'l':a[7].split(',')})
+BY={x['i']:x for x in ENC}
+for th,a,F in blocs('ency2_plus.txt',2):
+    x=BY[a[0]]; x['l']=a[1].split(','); x['f']={l:x['f'][l]+F[l] for l in LG}
+VOY={a[0]:{'l':a[1].split(','),'f':F} for th,a,F in blocs('voyage2.txt',3)}
+for x in list(ENC)+[{'i':k,'l':[z for z in v['l'] if z!='eiffel']} for k,v in VOY.items()]:
+    x.setdefault('l',[]); assert all(z in BY for z in x['l']),(x['i'],x['l'])
+for v in VOY.values(): v['l']=[z for z in v['l'] if z in BY]
 if __name__=='__main__':
     # voix : Mathieu (fr), voix anglaise du jeu, Shabila (id), nom seul en espagnol
     import os; from voix2 import put; from tts import *; from kk import K; O=OUT
     es=None
-    for x in ENC:
+    def lire(k,F): # chaque fait dans les quatre langues
+        global es
+        for n in range(len(F['fr'])):
+            put(F['fr'][n],'fr','mathieu',f"{O}fr/{k}_{n}.mp3"); put(F['id'][n],'id','shabila',f"{O}id/{k}_{n}.mp3"); p=f"{O}en/{k}_{n}.mp3"
+            if not os.path.exists(p): a,sr=K.create(F['en'][n],voice='af_heart',speed=.92,lang='en-us'); save(a,sr,p)
+            p=f"{O}es/{k}_{n}.mp3"
+            if not os.path.exists(p): es=es or eng('es'); a,sr=say(es,F['es'][n],.86); save(a,sr,p)
+    if 'voyage' in __import__('sys').argv:
+        for k,v in VOY.items(): lire('y_'+k.replace('@','pays_'),v['f']); print(k,flush=True)
+        raise SystemExit
+    import sys; PART=sys.argv[1:] and (int(sys.argv[1]),int(sys.argv[2]))
+    for x in (ENC[PART[0]::PART[1]] if PART else ENC):
         put(x['fr'],'fr','mathieu',f"{O}fr/k_{x['i']}.mp3",True); put(x['id'],'id','shabila',f"{O}id/k_{x['i']}.mp3",True)
         p=f"{O}en/k_{x['i']}.mp3"
         if not os.path.exists(p): a,sr=K.create(x['en']+'.',voice='af_heart',speed=.9,lang='en-us'); save(a,sr,p)
         p=f"{O}es/k_{x['i']}.mp3"
         if not os.path.exists(p): es=es or eng('es'); a,sr=say(es,x['es']+'.',.86); save(a,sr,p)
-        for n in range(3):
-            put(x['f']['fr'][n],'fr','mathieu',f"{O}fr/k_{x['i']}_{n}.mp3"); put(x['f']['id'][n],'id','shabila',f"{O}id/k_{x['i']}_{n}.mp3"); p=f"{O}en/k_{x['i']}_{n}.mp3"
-            if not os.path.exists(p): a,sr=K.create(x['f']['en'][n],voice='af_heart',speed=.92,lang='en-us'); save(a,sr,p)
-            p=f"{O}es/k_{x['i']}_{n}.mp3"
-            if not os.path.exists(p): es=es or eng('es'); a,sr=say(es,x['f']['es'][n],.86); save(a,sr,p)
+        lire(f"k_{x['i']}",x['f'])
         print(x['i'],flush=True)
     print('FINI')
