@@ -17,13 +17,18 @@ Mettre à jour : `cd /var/lib/casaos/apps/copains-du-monde && docker compose pul
 
 ## Sur l'iPad
 
-| Adresse | Micro | Remarque |
-|---|---|---|
-| `http://IP:8105` | non | la plus simple, à la maison |
-| `https://IP:8106` | oui | accepter une fois l'avertissement de Safari |
-| Lien Cloudflare | oui | dans le jeu : ⚙ → Tablette et micro, avec un QR code |
+Le conteneur ouvre lui-même un tunnel Cloudflare gratuit, sans compte ni nom de domaine. Micro et caméra demandent cette adresse en https.
 
-Dans Safari : Partager → « Sur l'écran d'accueil » pour jouer en plein écran. Le lien Cloudflare contient une clé familiale ; sans elle, le serveur refuse l'accès. Il change quand le conteneur redémarre.
+| Adresse | Micro et caméra | Remarque |
+|---|---|---|
+| Lien Cloudflare | oui | dans le jeu : ⚙ → Tablette et micro, avec un QR code. Marche partout |
+| `http://IP:8105/lien` | oui | adresse fixe à la maison, qui mène toujours au lien Cloudflare du moment |
+| `https://IP:8106` | oui | sans Internet ; accepter une fois l'avertissement du navigateur |
+| `http://IP:8105` | non | la plus simple |
+
+Le lien contient une clé familiale ; sans elle, le serveur refuse l'accès. Il change quand le conteneur redémarre. S'il ne répond plus, le jeu en ouvre un autre tout seul. Pour s'en passer : `TUNNEL: "off"`.
+
+Depuis la version 2.1, l'ancien conteneur `copains-tunnel` ne sert plus : il peut être supprimé.
 
 ## Les îles
 
@@ -40,6 +45,9 @@ Dans Safari : Partager → « Sur l'écran d'accueil » pour jouer en plein écr
 - **Je dessine** : atelier complet, 42 coloriages, coloriage magique, autocollants, galerie.
 - **Mon jardin** : un grand monde à parcourir. On nourrit, on arrose, on récolte, on saute sur le trampoline.
 - **La fête** : quatre jeux et une boutique de chapeaux, payés avec les pièces gagnées.
+- **Les photos** : déguisements qui suivent le visage, miroir magique, smileys à imiter, voix rigolotes. Une photo devient un puzzle, un coloriage ou un message.
+- **La famille** : une image à découvrir ensemble chaque semaine, l'avancement de chacun, une messagerie (images, mots parlés, voix, photos, texte), une fresque commune et un livre de mots que tout le monde complète.
+- **Les langues**, pour un profil adulte : traducteur à dicter, dialogues à répéter, dictionnaire, correcteur et cartes à revoir.
 - **L'aventure** : neuf étapes courtes choisies selon ce que l'enfant sait déjà.
 
 ## Étoiles et niveau
@@ -56,7 +64,11 @@ Dans ⚙ → Voix, un parent peut enregistrer n'importe quel mot. Sa voix rempla
 
 ## Vie privée
 
-Pas de compte, pas de publicité, pas de mesure d'audience. Les prénoms, progrès et dessins restent dans `/DATA/AppData/copains-du-monde`. La voix de l'enfant est écoutée sur le serveur de la maison, puis oubliée : elle n'est ni enregistrée ni envoyée ailleurs.
+Pas de compte, pas de publicité, pas de mesure d'audience. Les prénoms, progrès et dessins restent dans `/DATA/AppData/copains-du-monde`. La voix de l'enfant est écoutée sur le serveur de la maison, puis oubliée. Les photos et les messages, vocaux compris, y sont gardés et se suppriment dans ⚙. Le visage est suivi sur la tablette : aucune image ne part tant que l'enfant ne prend pas de photo.
+
+Avec le lien Cloudflare, tout traverse le réseau de Cloudflare, qui déchiffre le trafic au passage. Pour rester entièrement à la maison, utiliser `https://IP:8106`.
+
+« Les langues » et « Le livre » envoient le texte à traduire, chercher ou corriger à MyMemory, Wiktionary, Tatoeba et LanguageTool. Cela s'éteint dans ⚙ → Réglages.
 
 ## Développement
 

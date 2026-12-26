@@ -19,6 +19,12 @@ Wikimedia Commons. Auteur et licence de chaque photo : [`app/public/v/credits.js
 - Espagnol : Piper, voix davefx (CC0).
 - Indonésien et voix des copains : Supertonic 3 (Supertone, licence OpenRAIL-M).
 
+## Suivi du visage
+MediaPipe Tasks Vision et Face Landmarker (Google, Apache 2.0), exécutés sur la tablette.
+
+## Services de langue
+MyMemory (Translated), Wiktionary (CC BY-SA 4.0), Tatoeba (CC BY 2.0 FR), [LanguageTool](https://languagetool.org).
+
 ## Reconnaissance de la parole
 Whisper base (OpenAI, MIT) avec sherpa-onnx (k2-fsa, Apache 2.0).
 
