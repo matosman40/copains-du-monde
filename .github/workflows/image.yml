@@ -1,0 +1,49 @@
+name: image
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  packages: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node tests/test.mjs
+      - run: cmp docker-compose.yml Apps/CopainsDuMonde/docker-compose.yml
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Essai de l'image
+        run: |
+          docker build --build-arg BUILD_SHA=${{ github.sha }} -t essai .
+          docker run -d --name essai -p 8105:8105 -p 8106:8106 -e PUBLIC_HTTPS=8106 essai
+          sleep 4
+          curl -fsS http://127.0.0.1:8105/api/health
+          curl -fsSk https://127.0.0.1:8106/ | grep -q "Copains du Monde"
+          # l'oreille reconnaît-elle un mot du jeu, dit par une voix du jeu ?
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          ffmpeg -loglevel error -i app/public/a/fr/w_lapin.mp3 -ar 16000 -ac 1 mot.wav
+          node -e 'const w=require("fs").readFileSync("mot.wav").toString("base64");fetch("http://127.0.0.1:8105/api/ecoute",{method:"POST",body:JSON.stringify({l:"fr",wav:w,word:"le lapin",others:["le chat"]})}).then(r=>r.json()).then(r=>{console.log(r);process.exit(r.q>=2?0:1)})'
+          docker logs essai
+          docker image ls essai
+      - name: Tunnel Cloudflare et services de langue, pour de vrai
+        continue-on-error: true # une panne chez eux ne doit pas bloquer une mise à jour
+        run: node tests/reel.mjs; docker logs essai
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: ghcr.io/${{ github.repository_owner }}/copains-du-monde:latest
+          build-args: |
+            BUILD_SHA=${{ github.sha }}

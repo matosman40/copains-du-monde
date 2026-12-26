@@ -1,0 +1,44 @@
+name: voix
+on:
+  push:
+    branches: [main]
+    paths: [outils/ency2_a.txt, outils/ency2_b.txt, outils/ency2_plus.txt, outils/voyage2.txt, .github/workflows/voix.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  dire:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg espeak-ng
+          pip install -q numpy sherpa-onnx==2.0.4 kokoro-onnx==0.7.0 piper-tts
+          sudo mkdir -p /home/claude/work/dl /home/claude/work/app/public && sudo chown -R "$USER" /home/claude && cp -r app/public/a /home/claude/work/app/public/a
+          cd /home/claude/work/dl
+          B=https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models
+          for m in sherpa-onnx-supertonic-3-tts-int8-2026-05-11 vits-piper-es_ES-davefx-medium; do curl -fsSL --retry 5 $B/$m.tar.bz2 | tar xj; done
+          K=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -fsSLO --retry 5 $K/kokoro-v1.0.onnx; curl -fsSLO --retry 5 $K/voices-v1.0.bin; touch /tmp/avant
+      - run: cd outils && python ency.py ${{ matrix.part }} 14
+      - run: cd /home/claude/work/app/public && mkdir -p /tmp/neuf && find a -newer /tmp/avant -name '*.mp3' | cpio -pdm /tmp/neuf && find /tmp/neuf -name '*.mp3' | wc -l
+      - uses: actions/upload-artifact@v4
+        with: { name: "voix-${{ matrix.part }}", path: /tmp/neuf, if-no-files-found: ignore }
+  ranger:
+    needs: dire
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/tout, merge-multiple: true }
+      - run: |
+          cp -rn /tmp/tout/a app/public/
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/public/a; git diff --cached --quiet || (git commit -qm "Voix de la grande encyclopédie" && git pull -q --rebase && git push -q)

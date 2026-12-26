@@ -1,0 +1,9 @@
+name: cris
+on: { push: { branches: [cris] } }
+permissions: { contents: write }
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 cris.py
