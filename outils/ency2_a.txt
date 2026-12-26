@@ -1,0 +1,281 @@
+#animaux
+tigre|🐅|Tiger|le tigre|the tiger|harimau|el tigre|lion,ourspolaire,foret
+Le tigre est le plus grand des félins.|Chaque tigre a des rayures différentes.|Il adore l'eau et il nage très bien.
+The tiger is the biggest of the big cats.|Every tiger has different stripes.|It loves water and swims very well.
+Harimau adalah kucing besar yang paling besar.|Setiap harimau punya belang yang berbeda.|Harimau suka air dan pandai berenang.
+El tigre es el felino más grande.|Cada tigre tiene rayas diferentes.|Le encanta el agua y nada muy bien.
+loup|🐺|Wolf|le loup|the wolf|serigala|el lobo|renard,foret,lune
+Le loup vit en famille, dans une meute.|Il hurle pour appeler les autres loups.|Le chien est un cousin du loup.
+Wolves live in a family called a pack.|They howl to call the other wolves.|The dog is a cousin of the wolf.
+Serigala hidup dalam keluarga besar.|Serigala melolong untuk memanggil teman-temannya.|Anjing adalah sepupu serigala.
+El lobo vive en familia, en una manada.|Aúlla para llamar a los otros lobos.|El perro es primo del lobo.
+renard|🦊|Red fox|le renard|the fox|rubah|el zorro|loup,herisson,foret
+Le renard a une belle queue touffue.|Il entend une souris bouger sous la neige.|Ses petits naissent dans un terrier.
+The fox has a beautiful bushy tail.|It can hear a mouse moving under the snow.|Its babies are born in a den.
+Rubah punya ekor yang tebal dan indah.|Rubah bisa mendengar tikus bergerak di bawah salju.|Anaknya lahir di dalam liang.
+El zorro tiene una cola muy peluda.|Oye a un ratón moverse bajo la nieve.|Sus crías nacen en una madriguera.
+oursbrun|🐻|Brown bear|l'ours brun|the brown bear|beruang cokelat|el oso pardo|ourspolaire,miel,hiver
+L'ours mange des fruits, des poissons et même du miel.|Il passe l'hiver à dormir dans une grotte.|Debout, il est plus grand qu'un homme.
+Bears eat fruit, fish and even honey.|They spend the winter sleeping in a den.|Standing up, a bear is taller than a man.
+Beruang makan buah, ikan, dan juga madu.|Pada musim dingin beruang tidur di dalam gua.|Kalau berdiri, beruang lebih tinggi dari manusia.
+El oso come frutas, peces y hasta miel.|Pasa el invierno durmiendo en una cueva.|De pie, es más alto que un hombre.
+chauvesouris|🦇|Pipistrellus pipistrellus|la chauve-souris|the bat|kelelawar|el murciélago|hibou,moustique,oreille
+C'est un mammifère qui sait voler.|Elle dort la tête en bas.|Dans le noir, elle se guide avec ses oreilles.
+It is a mammal that can fly.|It sleeps upside down.|In the dark, it finds its way with its ears.
+Kelelawar adalah mamalia yang bisa terbang.|Kelelawar tidur dengan kepala di bawah.|Dalam gelap, kelelawar mencari jalan dengan telinganya.
+Es un mamífero que sabe volar.|Duerme cabeza abajo.|En la oscuridad se guía con las orejas.
+castor|🦫|Eurasian beaver|le castor|the beaver|berang-berang|el castor|arbre,dents,eau
+Le castor coupe des arbres avec ses dents.|Il construit des barrages sur les rivières.|Sa queue plate lui sert à nager.
+Beavers cut down trees with their teeth.|They build dams on rivers.|Their flat tail helps them to swim.
+Berang-berang memotong pohon dengan giginya.|Ia membuat bendungan di sungai.|Ekornya yang pipih membantunya berenang.
+El castor corta árboles con los dientes.|Construye presas en los ríos.|Su cola plana le sirve para nadar.
+ecureuil|🐿|Red squirrel|l'écureuil|the squirrel|tupai|la ardilla|gland,arbre,automne
+L'écureuil cache des noisettes pour l'hiver.|Il en oublie, et des arbres poussent !|Sa grande queue l'aide à garder l'équilibre.
+Squirrels hide nuts for the winter.|They forget some, and trees grow!|Their big tail helps them to balance.
+Tupai menyembunyikan kacang untuk musim dingin.|Ada yang terlupa, lalu tumbuh menjadi pohon!|Ekor besarnya membantu menjaga keseimbangan.
+La ardilla esconde avellanas para el invierno.|Olvida algunas, ¡y crecen árboles!|Su gran cola la ayuda a mantener el equilibrio.
+rhinoceros|🦏|Rhinoceros|le rhinocéros|the rhinoceros|badak|el rinoceronte|elephant,hippopotame
+Le rhinocéros porte une ou deux cornes sur le nez.|Il voit mal, mais il sent et entend très bien.|Il prend des bains de boue pour protéger sa peau.
+The rhinoceros has one or two horns on its nose.|It sees badly, but smells and hears very well.|It takes mud baths to protect its skin.
+Badak punya satu atau dua cula di hidungnya.|Penglihatannya lemah, tetapi penciuman dan pendengarannya tajam.|Badak mandi lumpur untuk melindungi kulitnya.
+El rinoceronte tiene uno o dos cuernos en la nariz.|Ve mal, pero huele y oye muy bien.|Se baña en el barro para proteger su piel.
+hippopotame|🦛|Hippopotamus|l'hippopotame|the hippopotamus|kuda nil|el hipopótamo|rhinoceros,crocodile,eau
+Il passe la journée dans l'eau pour rester au frais.|La nuit, il sort manger de l'herbe.|Sa bouche s'ouvre très, très grand.
+It spends the day in water to stay cool.|At night, it comes out to eat grass.|Its mouth opens very, very wide.
+Kuda nil berendam di air sepanjang hari agar sejuk.|Pada malam hari ia keluar untuk makan rumput.|Mulutnya bisa terbuka lebar sekali.
+Pasa el día en el agua para estar fresco.|Por la noche sale a comer hierba.|Su boca se abre muchísimo.
+zebre|🦓|Plains zebra|le zèbre|the zebra|zebra|la cebra|lion,cheval,girafe
+Le zèbre est un cousin du cheval.|Ses rayures sont uniques, comme nos empreintes.|Un bébé zèbre se lève très vite après sa naissance.
+The zebra is a cousin of the horse.|Its stripes are unique, like our fingerprints.|A baby zebra stands up very soon after birth.
+Zebra adalah sepupu kuda.|Belangnya unik, seperti sidik jari kita.|Bayi zebra cepat berdiri setelah lahir.
+La cebra es prima del caballo.|Sus rayas son únicas, como nuestras huellas.|La cría se pone de pie muy pronto al nacer.
+koala|🐨|Koala|le koala|the koala|koala|el koala|kangourou,arbre,sommeil
+Le koala vit dans les arbres, en Australie.|Il mange des feuilles d'eucalyptus.|Il dort presque toute la journée.
+Koalas live in trees in Australia.|They eat eucalyptus leaves.|They sleep for most of the day.
+Koala hidup di pohon, di Australia.|Koala makan daun eukaliptus.|Koala tidur hampir sepanjang hari.
+El koala vive en los árboles, en Australia.|Come hojas de eucalipto.|Duerme casi todo el día.
+crocodile|🐊|Nile crocodile|le crocodile|the crocodile|buaya|el cocodrilo|dents,hippopotame,trex
+Le crocodile est un reptile, comme le serpent.|Il a des dents pointues qui repoussent quand elles tombent.|La maman porte ses bébés dans sa gueule, tout doucement.
+The crocodile is a reptile, like the snake.|It has sharp teeth that grow back when they fall out.|The mother carries her babies in her mouth, very gently.
+Buaya adalah reptil, seperti ular.|Giginya yang tajam tumbuh lagi kalau lepas.|Induknya membawa anak-anaknya di dalam mulut dengan lembut.
+El cocodrilo es un reptil, como la serpiente.|Sus dientes afilados vuelven a crecer cuando se caen.|La madre lleva a sus crías en la boca con cuidado.
+serpent|🐍|Snake|le serpent|the snake|ular|la serpiente|crocodile,peau,oeuf
+Le serpent n'a pas de pattes : il rampe.|Il change de peau quand il grandit.|Il sent les odeurs avec sa langue.
+Snakes have no legs: they slither.|They shed their skin as they grow.|They smell with their tongue.
+Ular tidak punya kaki, jadi ia melata.|Ular berganti kulit saat tumbuh besar.|Ular mencium bau dengan lidahnya.
+La serpiente no tiene patas: se arrastra.|Cambia de piel cuando crece.|Huele con la lengua.
+grenouille|🐸|Common frog|la grenouille|the frog|katak|la rana|nenuphar,libellule,eau
+Au début, c'est un têtard qui nage dans l'eau.|Puis ses pattes poussent et sa queue disparaît.|Elle attrape les insectes avec sa langue collante.
+At first, it is a tadpole that swims in water.|Then its legs grow and its tail disappears.|It catches insects with its sticky tongue.
+Awalnya, katak adalah berudu yang berenang di air.|Lalu kakinya tumbuh dan ekornya hilang.|Katak menangkap serangga dengan lidahnya yang lengket.
+Al principio es un renacuajo que nada en el agua.|Luego le crecen las patas y desaparece la cola.|Atrapa insectos con su lengua pegajosa.
+dromadaire|🐪|Dromedary|le dromadaire|the dromedary|unta|el dromedario|cactus,soleil,eau
+Il vit dans le désert, où il fait très chaud.|Il a une seule bosse, remplie de graisse.|Il peut rester plusieurs jours sans boire.
+It lives in the desert, where it is very hot.|It has one hump, full of fat.|It can go several days without drinking.
+Unta hidup di gurun yang sangat panas.|Punuknya berisi lemak.|Unta bisa tidak minum selama beberapa hari.
+Vive en el desierto, donde hace mucho calor.|Tiene una sola joroba, llena de grasa.|Puede pasar varios días sin beber.
+#ferme
+vache|🐄|Cattle|la vache|the cow|sapi|la vaca|lait,fromage,tracteur
+La vache mange de l'herbe toute la journée.|Elle mâche deux fois ce qu'elle mange.|Son petit s'appelle le veau.
+Cows eat grass all day long.|They chew their food twice.|A baby cow is called a calf.
+Sapi makan rumput sepanjang hari.|Sapi mengunyah makanannya dua kali.|Anaknya disebut pedet.
+La vaca come hierba todo el día.|Mastica dos veces lo que come.|Su cría se llama ternero.
+lait|🥛|Milk|le lait|the milk|susu|la leche|vache,chevre,fromage
+Le lait vient des mamans : vaches, chèvres ou brebis.|Il aide les os à devenir solides.|Avec du lait, on fait du beurre, du yaourt et du fromage.
+Milk comes from mothers: cows, goats or sheep.|It helps bones to grow strong.|With milk, we make butter, yogurt and cheese.
+Susu berasal dari induk sapi, kambing, atau domba.|Susu membantu tulang menjadi kuat.|Dari susu, kita membuat mentega, yogurt, dan keju.
+La leche viene de las madres: vacas, cabras u ovejas.|Ayuda a que los huesos sean fuertes.|Con leche se hace mantequilla, yogur y queso.
+fromage|🧀|Cheese|le fromage|the cheese|keju|el queso|lait,vache,chevre
+On fait du fromage avec du lait qui devient solide.|Il y a des centaines de fromages en France.|Les trous du fromage sont faits par des bulles de gaz.
+Cheese is made from milk that turns solid.|There are hundreds of cheeses in France.|The holes in cheese are made by gas bubbles.
+Keju dibuat dari susu yang menjadi padat.|Di Prancis ada ratusan jenis keju.|Lubang pada keju dibuat oleh gelembung gas.
+El queso se hace con leche que se vuelve sólida.|En Francia hay cientos de quesos.|Los agujeros del queso los hacen burbujas de gas.
+mouton|🐑|Sheep|le mouton|the sheep|domba|la oveja|laine,chevre,lait
+Le mouton a un épais manteau de laine.|Il aime rester avec son troupeau.|La maman s'appelle la brebis, et le petit, l'agneau.
+Sheep have a thick coat of wool.|They like to stay with their flock.|The mother is a ewe, and the baby is a lamb.
+Domba punya bulu wol yang tebal.|Domba suka berkumpul dengan kawanannya.|Suaranya mbek, mbek!
+La oveja tiene un abrigo de lana muy espeso.|Le gusta estar con su rebaño.|El papá es el carnero, y la cría, el cordero.
+laine|🧶|Wool|la laine|the wool|wol|la lana|mouton,hiver
+La laine, ce sont les poils du mouton.|On le tond au printemps, sans lui faire mal.|On en fait du fil, puis des pulls bien chauds.
+Wool is the hair of the sheep.|We shear it in spring, without hurting it.|We make yarn, then nice warm jumpers.
+Wol adalah bulu domba.|Bulunya dicukur tanpa menyakitinya.|Wol dipintal menjadi benang, lalu menjadi baju hangat.
+La lana es el pelo de la oveja.|Se esquila en primavera, sin hacerle daño.|Se hace hilo y luego jerséis calentitos.
+poule|🐔|Chicken|la poule|the hen|ayam betina|la gallina|oeuf,nid,trex
+La poule pond des œufs.|Elle gratte la terre pour trouver des graines et des vers.|Comme tous les oiseaux, c'est une cousine des dinosaures !
+The hen lays eggs.|She scratches the ground to find seeds and worms.|Like all birds, she is a cousin of the dinosaurs!
+Ayam betina bertelur.|Ia mengais tanah untuk mencari biji dan cacing.|Seperti semua burung, ayam adalah kerabat dinosaurus!
+La gallina pone huevos.|Rasca la tierra para encontrar semillas y gusanos.|Como todas las aves, ¡es prima de los dinosaurios!
+oeuf|🥚|Egg as food\|Chicken egg|l'œuf|the egg|telur|el huevo|poule,nid,serpent
+Dedans, il y a du blanc et un jaune.|Si la poule le couve trois semaines, un poussin peut naître.|Les serpents et les tortues pondent aussi des œufs.
+Inside, there is a white and a yolk.|If the hen keeps it warm for three weeks, a chick can hatch.|Snakes and turtles lay eggs too.
+Di dalamnya ada putih telur dan kuning telur.|Kalau dierami tiga minggu, anak ayam bisa menetas.|Ular dan kura-kura juga bertelur.
+Dentro hay clara y yema.|Si la gallina lo incuba tres semanas, puede nacer un pollito.|Las serpientes y las tortugas también ponen huevos.
+cochon|🐖|Domestic pig|le cochon|the pig|babi|el cerdo|vache,champignon
+Le cochon est un animal très intelligent.|Il se roule dans la boue pour se rafraîchir.|Avec son groin, il fouille la terre.
+Pigs are very clever animals.|They roll in mud to cool down.|They dig in the ground with their snout.
+Babi adalah hewan yang sangat cerdas.|Babi berguling di lumpur agar sejuk.|Ia menggali tanah dengan moncongnya.
+El cerdo es un animal muy inteligente.|Se revuelca en el barro para refrescarse.|Con el hocico busca en la tierra.
+cheval|🐎|Horse|le cheval|the horse|kuda|el caballo|zebre,tracteur
+Le cheval peut courir très vite.|Il dort souvent debout.|Avant les voitures, il transportait les gens.
+Horses can run very fast.|They often sleep standing up.|Before cars, they carried people.
+Kuda bisa berlari sangat cepat.|Kuda sering tidur sambil berdiri.|Sebelum ada mobil, kuda mengangkut orang.
+El caballo puede correr muy rápido.|A menudo duerme de pie.|Antes de los coches, llevaba a la gente.
+chevre|🐐|Goat|la chèvre|the goat|kambing|la cabra|lait,fromage,mouton
+La chèvre grimpe partout, même sur les rochers.|Elle mange des feuilles, de l'herbe et des buissons.|Son petit s'appelle le chevreau.
+Goats climb everywhere, even on rocks.|They eat leaves, grass and bushes.|A baby goat is called a kid.
+Kambing bisa memanjat ke mana-mana, bahkan ke atas batu.|Kambing makan daun, rumput, dan semak.|Kambing juga memberi susu.
+La cabra trepa por todas partes, hasta por las rocas.|Come hojas, hierba y arbustos.|Su cría se llama cabrito.
+tracteur|🚜|Tractor|le tracteur|the tractor|traktor|el tractor|ble,vache,carotte
+Le tracteur aide le fermier dans les champs.|Ses grandes roues ne s'enfoncent pas dans la boue.|Il tire des machines qui sèment et qui récoltent.
+The tractor helps the farmer in the fields.|Its big wheels do not sink into the mud.|It pulls machines that sow and harvest.
+Traktor membantu petani di ladang.|Rodanya yang besar tidak tenggelam di lumpur.|Traktor menarik mesin untuk menanam dan memanen.
+El tractor ayuda al granjero en el campo.|Sus grandes ruedas no se hunden en el barro.|Tira de máquinas que siembran y cosechan.
+#betes
+miel|🍯|Honey|le miel|the honey|madu|la miel|abeille,ruche,pollen,oursbrun
+Les abeilles fabriquent le miel avec le nectar des fleurs.|Elles le gardent dans la ruche pour manger l'hiver.|Pour un petit pot, elles visitent des milliers et des milliers de fleurs.
+Bees make honey with the nectar of flowers.|They keep it in the hive to eat in winter.|For one small jar, they visit thousands and thousands of flowers.
+Lebah membuat madu dari nektar bunga.|Madu disimpan di sarang sebagai makanan.|Untuk satu botol kecil, lebah mengunjungi ribuan bunga.
+Las abejas hacen la miel con el néctar de las flores.|La guardan en la colmena para comer en invierno.|Para un tarro pequeño visitan miles y miles de flores.
+ruche|🐝|Beehive|la ruche|the beehive|sarang lebah|la colmena|abeille,miel,pollen
+La ruche est la maison des abeilles.|Des milliers d'abeilles y vivent avec une seule reine.|Dedans, elles construisent des petites cases de cire à six côtés.
+The hive is the home of the bees.|Thousands of bees live there with only one queen.|Inside, they build little wax cells with six sides.
+Sarang lebah adalah rumah para lebah.|Ribuan lebah tinggal di sana bersama satu ratu.|Di dalamnya ada kotak-kotak lilin bersisi enam.
+La colmena es la casa de las abejas.|Miles de abejas viven allí con una sola reina.|Dentro construyen celdillas de cera de seis lados.
+pollen|🌼|Pollen|le pollen|the pollen|serbuk sari|el polen|abeille,graine,pomme,rose
+Le pollen est une poudre jaune faite par les fleurs.|Il colle aux poils des abeilles, qui le portent d'une fleur à l'autre.|Grâce à lui, la fleur devient un fruit.
+Pollen is a yellow powder made by flowers.|It sticks to the hairs of bees, which carry it from flower to flower.|Thanks to pollen, the flower becomes a fruit.
+Serbuk sari adalah bubuk kuning dari bunga.|Serbuk itu menempel di bulu lebah dan dibawa ke bunga lain.|Berkat serbuk sari, bunga menjadi buah.
+El polen es un polvo amarillo que hacen las flores.|Se pega a los pelos de las abejas, que lo llevan de flor en flor.|Gracias a él, la flor se convierte en fruto.
+chenille|🐛|Caterpillar|la chenille|the caterpillar|ulat|la oruga|papillon,feuille,nid
+La chenille mange des feuilles et grandit très vite.|Elle s'enferme ensuite dans une chrysalide.|Quand elle en sort, c'est un papillon !
+The caterpillar eats leaves and grows very fast.|Then it closes itself inside a chrysalis.|When it comes out, it is a butterfly!
+Ulat makan daun dan cepat tumbuh besar.|Lalu ulat masuk ke dalam kepompong.|Saat keluar, ulat sudah menjadi kupu-kupu!
+La oruga come hojas y crece muy rápido.|Luego se encierra en una crisálida.|Cuando sale, ¡es una mariposa!
+libellule|🪰|Dragonfly|la libellule|the dragonfly|capung|la libélula|grenouille,moustique,nenuphar
+La libellule a quatre ailes transparentes.|Elle peut voler en arrière et rester sur place.|Elle vit près de l'eau et mange des moustiques.
+The dragonfly has four see-through wings.|It can fly backwards and stay still in the air.|It lives near water and eats mosquitoes.
+Capung punya empat sayap bening.|Capung bisa terbang mundur dan diam di udara.|Capung hidup di dekat air dan makan nyamuk.
+La libélula tiene cuatro alas transparentes.|Puede volar hacia atrás y quedarse quieta en el aire.|Vive cerca del agua y come mosquitos.
+moustique|🦟|Mosquito|le moustique|the mosquito|nyamuk|el mosquito|libellule,chauvesouris,sang
+Seules les femelles piquent.|Elles ont besoin de sang pour faire leurs œufs.|Le bruit qu'on entend, ce sont ses ailes.
+Only the females bite.|They need blood to make their eggs.|The buzzing sound comes from its wings.
+Hanya nyamuk betina yang menggigit.|Nyamuk betina butuh darah untuk membuat telur.|Bunyi yang kita dengar adalah suara sayapnya.
+Solo pican las hembras.|Necesitan sangre para hacer sus huevos.|El ruido que oímos son sus alas.
+verdeterre|🪱|Earthworm|le ver de terre|the earthworm|cacing tanah|la lombriz|racine,poule,carotte
+Le ver de terre n'a ni yeux ni oreilles.|Il creuse des tunnels qui laissent passer l'air et l'eau.|C'est l'ami du jardinier !
+The earthworm has no eyes and no ears.|It digs tunnels that let air and water in.|It is the gardener's friend!
+Cacing tanah tidak punya mata dan telinga.|Cacing membuat terowongan agar udara dan air bisa masuk.|Cacing adalah sahabat tukang kebun!
+La lombriz no tiene ojos ni orejas.|Hace túneles que dejan pasar el aire y el agua.|¡Es la amiga del jardinero!
+luciole|✨|Firefly|la luciole|the firefly|kunang-kunang|la luciérnaga|coccinelle,etoile,hibou
+La luciole fait de la lumière avec son ventre.|Elle brille pour trouver un amoureux.|On la voit les soirs d'été, loin des lampes.
+Fireflies make light with their belly.|They glow to find a partner.|We see them on summer evenings, far from lamps.
+Kunang-kunang menyalakan cahaya di perutnya.|Cahayanya dipakai untuk mencari pasangan.|Kunang-kunang terlihat pada malam hari, jauh dari lampu.
+La luciérnaga hace luz con la barriga.|Brilla para encontrar pareja.|Se ve en las noches de verano, lejos de las farolas.
+#oiseaux
+aigle|🦅|Golden eagle|l'aigle|the eagle|elang|el águila|nid,montagne,oeil
+L'aigle voit un lapin de très, très loin.|Il plane longtemps sans battre des ailes.|Son nid est énorme et il le garde des années.
+Eagles can see a rabbit from very far away.|They glide for a long time without flapping.|Their nest is huge and they keep it for years.
+Elang bisa melihat kelinci dari jauh sekali.|Elang melayang lama tanpa mengepakkan sayap.|Sarangnya sangat besar dan dipakai bertahun-tahun.
+El águila ve un conejo desde muy lejos.|Planea mucho tiempo sin mover las alas.|Su nido es enorme y lo usa durante años.
+hirondelle|🐦|Barn swallow|l'hirondelle|the swallow|burung layang-layang|la golondrina|nid,printemps,moustique
+L'hirondelle passe l'hiver en Afrique.|Elle revient en Europe au printemps.|Elle construit son nid avec de la boue.
+Swallows spend the winter in Africa.|They come back to Europe in spring.|They build their nest with mud.
+Burung layang-layang pindah ke tempat hangat saat musim dingin.|Ia kembali pada musim semi.|Sarangnya dibuat dari lumpur.
+La golondrina pasa el invierno en África.|Vuelve a Europa en primavera.|Construye su nido con barro.
+cigogne|🪽|White stork|la cigogne|the stork|burung bangau|la cigüeña|nid,grenouille,hirondelle
+La cigogne a un long bec et de longues pattes rouges.|Elle fait son nid tout en haut des toits.|Elle claque du bec pour parler.
+The stork has a long beak and long red legs.|It builds its nest high on rooftops.|It claps its beak to talk.
+Bangau punya paruh dan kaki yang panjang.|Bangau membuat sarang di atap rumah.|Bangau mengatupkan paruhnya untuk berbicara.
+La cigüeña tiene el pico largo y las patas rojas.|Hace su nido en lo alto de los tejados.|Hace ruido con el pico para hablar.
+picvert|🪵|Great spotted woodpecker|le pic|the woodpecker|burung pelatuk|el pájaro carpintero|arbre,fourmi,nid
+Il tape sur les arbres avec son bec : toc, toc, toc !|Il cherche des insectes sous l'écorce.|Il creuse un trou dans le tronc pour y faire son nid.
+It taps on trees with its beak: knock, knock, knock!|It looks for insects under the bark.|It digs a hole in the trunk to make its nest.
+Ia mematuk pohon dengan paruhnya: tok, tok, tok!|Ia mencari serangga di bawah kulit pohon.|Ia membuat lubang di batang pohon untuk sarangnya.
+Golpea los árboles con el pico: ¡toc, toc, toc!|Busca insectos bajo la corteza.|Hace un agujero en el tronco para su nido.
+nid|🪺|Bird nest|le nid|the nest|sarang burung|el nido|oeuf,hirondelle,cigogne,plume
+Le nid protège les œufs et les bébés oiseaux.|Il est fait de brindilles, d'herbe, de plumes ou de boue.|On ne touche jamais un nid : les parents reviennent.
+A nest protects the eggs and baby birds.|It is made of twigs, grass, feathers or mud.|We never touch a nest: the parents come back.
+Sarang melindungi telur dan anak burung.|Sarang dibuat dari ranting, rumput, bulu, atau lumpur.|Jangan menyentuh sarang, induknya akan kembali.
+El nido protege los huevos y a los pajaritos.|Está hecho de ramitas, hierba, plumas o barro.|Nunca se toca un nido: los padres vuelven.
+plume|🪶|Flight feather\|Down feather|la plume|the feather|bulu burung|la pluma|paon,manchot,nid
+Seuls les oiseaux d'aujourd'hui ont des plumes.|Elles servent à voler et à garder la chaleur.|Autrefois, on écrivait avec une plume et de l'encre.
+Today, only birds have feathers.|Feathers help them to fly and to stay warm.|Long ago, people wrote with a feather and ink.
+Sekarang hanya burung yang punya bulu seperti ini.|Bulu dipakai untuk terbang dan menjaga kehangatan.|Dulu orang menulis dengan bulu dan tinta.
+Hoy solo las aves tienen plumas.|Sirven para volar y guardar el calor.|Antiguamente se escribía con una pluma y tinta.
+#dinos
+brachiosaure|🦕|Brachiosaurus|le brachiosaure|the brachiosaurus|brachiosaurus|el braquiosaurio|diplodocus,girafe
+Ses pattes avant étaient plus longues que ses pattes arrière.|Son grand cou lui servait à manger les feuilles tout en haut.|Il pesait plus lourd que plusieurs éléphants.
+Its front legs were longer than its back legs.|Its long neck helped it to eat leaves high up.|It was heavier than several elephants.
+Kaki depannya lebih panjang dari kaki belakangnya.|Leher panjangnya dipakai untuk makan daun yang tinggi.|Beratnya lebih dari beberapa ekor gajah.
+Sus patas delanteras eran más largas que las traseras.|Con su cuello largo comía las hojas más altas.|Pesaba más que varios elefantes.
+spinosaure|🐊|Spinosaurus|le spinosaure|the spinosaurus|spinosaurus|el espinosaurio|trex,crocodile
+Il avait une grande voile sur le dos.|Il aimait l'eau et mangeait des poissons.|Son museau ressemblait à celui d'un crocodile.
+It had a big sail on its back.|It liked water and ate fish.|Its snout looked like a crocodile's.
+Di punggungnya ada layar besar.|Ia suka air dan makan ikan.|Moncongnya mirip moncong buaya.
+Tenía una gran vela en la espalda.|Le gustaba el agua y comía peces.|Su hocico se parecía al de un cocodrilo.
+mammouth|🦣|Woolly mammoth|le mammouth|the mammoth|mamut|el mamut|elephant,hiver,fossile
+Ce n'est pas un dinosaure : c'est un cousin de l'éléphant.|Il avait de longs poils contre le froid.|Des hommes préhistoriques l'ont dessiné dans des grottes.
+It is not a dinosaur: it is a cousin of the elephant.|It had long hair against the cold.|Prehistoric people drew it in caves.
+Mamut bukan dinosaurus, tetapi kerabat gajah.|Bulunya panjang untuk melawan dingin.|Manusia purba menggambarnya di dinding gua.
+No es un dinosaurio: es primo del elefante.|Tenía el pelo largo contra el frío.|Los hombres prehistóricos lo dibujaron en cuevas.
+oeufdino|🥚|Dinosaur egg|l'œuf de dinosaure|the dinosaur egg|telur dinosaurus|el huevo de dinosaurio|oeuf,fossile,poule
+Les dinosaures pondaient des œufs, comme les poules.|On en a retrouvé, transformés en pierre.|Certains étaient ronds, d'autres tout allongés.
+Dinosaurs laid eggs, like hens.|People have found some, turned to stone.|Some were round, others were long.
+Dinosaurus bertelur, seperti ayam.|Telurnya ditemukan sudah menjadi batu.|Ada yang bulat, ada yang lonjong.
+Los dinosaurios ponían huevos, como las gallinas.|Se han encontrado algunos convertidos en piedra.|Unos eran redondos y otros alargados.
+meteorite|☄|Meteorite|la météorite|the meteorite|meteorit|el meteorito|comete,trex,fossile
+C'est un morceau de roche tombé de l'espace.|Une très grosse météorite est tombée il y a 66 millions d'années.|Après elle, les grands dinosaures ont disparu.
+It is a piece of rock that fell from space.|A huge one fell 66 million years ago.|After that, the big dinosaurs disappeared.
+Meteorit adalah batu yang jatuh dari angkasa.|Yang sangat besar jatuh 66 juta tahun lalu.|Setelah itu, dinosaurus besar punah.
+Es un trozo de roca caído del espacio.|Uno enorme cayó hace 66 millones de años.|Después, los grandes dinosaurios desaparecieron.
+#mer
+dauphin|🐬|Common bottlenose dolphin|le dauphin|the dolphin|lumba-lumba|el delfín|orque,baleine,vague
+Le dauphin n'est pas un poisson : il respire de l'air.|Il parle avec des clics et des sifflements.|Il vit et joue avec ses amis.
+The dolphin is not a fish: it breathes air.|It talks with clicks and whistles.|It lives and plays with its friends.
+Lumba-lumba bukan ikan, ia menghirup udara.|Ia berbicara dengan bunyi klik dan siulan.|Lumba-lumba hidup dan bermain bersama teman-temannya.
+El delfín no es un pez: respira aire.|Habla con clics y silbidos.|Vive y juega con sus amigos.
+meduse|🪼|Jellyfish|la méduse|the jellyfish|ubur-ubur|la medusa|tortuemer,corail
+La méduse n'a ni cerveau, ni cœur, ni os.|Son corps est presque tout en eau.|Elle peut piquer : on ne la touche pas !
+Jellyfish have no brain, no heart and no bones.|Their body is nearly all water.|They can sting: do not touch them!
+Ubur-ubur tidak punya otak, jantung, dan tulang.|Tubuhnya hampir semuanya air.|Ubur-ubur bisa menyengat, jangan disentuh!
+La medusa no tiene cerebro, ni corazón, ni huesos.|Su cuerpo es casi todo agua.|Puede picar: ¡no se toca!
+crabe|🦀|Crab|le crabe|the crab|kepiting|el cangrejo|etoilemer,maree
+Beaucoup de crabes marchent sur le côté.|Il a dix pattes, dont deux pinces.|Quand il grandit, il change de carapace.
+Many crabs walk sideways.|A crab has ten legs, and two are claws.|When it grows, it changes its shell.
+Banyak kepiting berjalan menyamping.|Kepiting punya sepuluh kaki, dua di antaranya capit.|Saat tumbuh, kepiting berganti cangkang.
+Muchos cangrejos caminan de lado.|Tiene diez patas, y dos son pinzas.|Cuando crece, cambia de caparazón.
+etoilemer|⭐|Starfish|l'étoile de mer|the starfish|bintang laut|la estrella de mar|crabe,maree,corail
+L'étoile de mer a souvent cinq bras.|Si elle perd un bras, il peut repousser.|Elle avance avec des centaines de tout petits pieds.
+A starfish often has five arms.|If it loses an arm, it can grow back.|It moves with hundreds of tiny feet.
+Bintang laut biasanya punya lima lengan.|Kalau lengannya putus, bisa tumbuh lagi.|Ia bergerak dengan ratusan kaki kecil.
+La estrella de mar suele tener cinco brazos.|Si pierde un brazo, puede volver a crecer.|Avanza con cientos de pies muy pequeños.
+corail|🪸|Coral|le corail|the coral|karang|el coral|poissonclown,tortuemer,meduse
+Le corail est un animal, pas une plante.|Des milliers de poissons vivent autour de lui.|Il y en a beaucoup en Indonésie. Il faut le protéger.
+Coral is an animal, not a plant.|Thousands of fish live around it.|There is a lot in Indonesia. We must protect it.
+Karang adalah hewan, bukan tumbuhan.|Ribuan ikan hidup di sekitarnya.|Di Indonesia ada banyak karang. Kita harus menjaganya.
+El coral es un animal, no una planta.|Miles de peces viven a su alrededor.|Hay mucho en Indonesia. Hay que protegerlo.
+phoque|🦭|Harbor seal|le phoque|the seal|anjing laut|la foca|ourspolaire,orque,manchot
+Le phoque nage très bien, mais il rampe sur le sable.|Une couche de graisse le protège du froid.|Il peut rester longtemps sous l'eau sans respirer.
+Seals swim very well, but they crawl on sand.|A layer of fat protects them from the cold.|They can stay under water for a long time.
+Anjing laut pandai berenang, tetapi merayap di pasir.|Lapisan lemak melindunginya dari dingin.|Ia bisa lama di bawah air tanpa bernapas.
+La foca nada muy bien, pero se arrastra por la arena.|Una capa de grasa la protege del frío.|Puede estar mucho tiempo bajo el agua sin respirar.
+orque|🐳|Orca|l'orque|the orca|paus pembunuh|la orca|dauphin,phoque,baleine
+L'orque est le plus grand des dauphins.|Elle est noire et blanche.|Elle vit toute sa vie avec sa famille.
+The orca is the biggest of the dolphins.|It is black and white.|Many orcas stay with their family all their life.
+Orca adalah lumba-lumba yang paling besar.|Warnanya hitam dan putih.|Orca hidup bersama keluarganya.
+La orca es el delfín más grande.|Es negra y blanca.|Muchas orcas viven siempre con su familia.
+maree|🏖|Tide pool\|Intertidal zone|la marée|the tide|pasang surut|la marea|lune,crabe,vague
+La mer monte et descend chaque jour.|C'est surtout la Lune qui attire l'eau.|À marée basse, on trouve des coquillages et des crabes.
+The sea goes up and down every day.|It is mostly the Moon that pulls the water.|At low tide, we find shells and crabs.
+Air laut naik dan turun setiap hari.|Terutama Bulan yang menarik air laut.|Saat surut, kita bisa menemukan kerang dan kepiting.
+El mar sube y baja cada día.|Sobre todo es la Luna la que atrae el agua.|Con la marea baja encontramos conchas y cangrejos.
+vague|🌊|Wind wave|la vague|the wave|ombak|la ola|vent,maree,bateau
+C'est le vent qui fait les vagues.|Plus il souffle fort, plus elles sont hautes.|Les surfeurs glissent dessus avec une planche.
+The wind makes the waves.|The harder it blows, the higher they are.|Surfers ride them on a board.
+Ombak dibuat oleh angin.|Makin kencang anginnya, makin tinggi ombaknya.|Peselancar meluncur di atas ombak dengan papan.
+El viento hace las olas.|Cuanto más sopla, más altas son.|Los surfistas se deslizan sobre ellas con una tabla.
+phare|🗼|Lighthouse|le phare|the lighthouse|mercusuar|el faro|bateau,vague,maree
+Le phare est une tour avec une grosse lumière.|La nuit, il montre le chemin aux bateaux.|Chaque phare a son propre rythme de lumière.
+A lighthouse is a tower with a big light.|At night, it shows boats the way.|Each lighthouse has its own light pattern.
+Mercusuar adalah menara dengan lampu besar.|Pada malam hari ia menunjukkan jalan bagi kapal.|Setiap mercusuar punya irama cahaya sendiri.
+El faro es una torre con una gran luz.|Por la noche enseña el camino a los barcos.|Cada faro tiene su propio ritmo de luz.

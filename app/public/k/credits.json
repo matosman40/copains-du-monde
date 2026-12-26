@@ -1,0 +1,1010 @@
+{
+ "lion": {
+  "w": "Lion",
+  "f": "020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg",
+  "a": "Giles Laurent",
+  "l": "CC BY-SA 4.0"
+ },
+ "elephant": {
+  "w": "African bush elephant",
+  "f": "178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg",
+  "a": "Giles Laurent",
+  "l": "CC BY-SA 4.0"
+ },
+ "girafe": {
+  "w": "Giraffe",
+  "f": "Giraffe Mikumi National Park.jpg",
+  "a": "Muhammad Mahdi Karim Facebook The making of this document was supported by Wikim",
+  "l": "GFDL 1.2"
+ },
+ "orangoutan": {
+  "w": "Orangutan",
+  "f": "Orang Utan, Semenggok Forest Reserve, Sarawak, Borneo, Malaysia.JPG",
+  "a": "Eleifert",
+  "l": "CC BY-SA 3.0"
+ },
+ "panda": {
+  "w": "Giant panda",
+  "f": "Grosser Panda.JPG",
+  "a": "J. Patrick Fischer",
+  "l": "CC BY-SA 3.0"
+ },
+ "kangourou": {
+  "w": "Kangaroo",
+  "f": "Forester kangaroo (Macropus giganteus tasmaniensis) juvenile hopping Esk Valley.jpg",
+  "a": "Charles J. Sharp",
+  "l": "CC BY-SA 4.0"
+ },
+ "ourspolaire": {
+  "w": "Polar bear",
+  "f": "Polar Bear - Alaska (cropped).jpg",
+  "a": "Alan Wilson",
+  "l": "CC BY-SA 3.0"
+ },
+ "herisson": {
+  "w": "European hedgehog",
+  "f": "Erinaceus europaeus LC0119.jpg",
+  "a": "Jörg Hempel",
+  "l": "CC BY-SA 2.0 de"
+ },
+ "manchot": {
+  "w": "Emperor penguin",
+  "f": "Aptenodytes forsteri -Snow Hill Island, Antarctica -adults and juvenile-8.jpg",
+  "a": "Ian Duffy from UK",
+  "l": "CC BY 2.0"
+ },
+ "hibou": {
+  "w": "Eurasian eagle-owl",
+  "f": "Bubo bubo 3 (Martin Mecnarowski).jpg",
+  "a": "Martin Mecnarowski (http://www.photomecan.eu/)",
+  "l": "CC BY-SA 3.0"
+ },
+ "flamant": {
+  "w": "American flamingo",
+  "f": "American Flamingo JG.jpg",
+  "a": "JeffreyGammon",
+  "l": "CC BY 4.0"
+ },
+ "paon": {
+  "w": "Indian peafowl",
+  "f": "Peacock on tree (52077240794).jpg",
+  "a": "Kandukuru Nagarjun from Bangalore, India",
+  "l": "CC BY 2.0"
+ },
+ "autruche": {
+  "w": "Common ostrich",
+  "f": "Struthio camelus - Etosha 2014 (3).jpg",
+  "a": "Yathin S Krishnappa",
+  "l": "CC BY-SA 4.0"
+ },
+ "perroquet": {
+  "w": "Scarlet macaw",
+  "f": "Scarlet macaw (Ara macao cyanopterus) Copan.jpg",
+  "a": "Charles J. Sharp",
+  "l": "CC BY-SA 4.0"
+ },
+ "colibri": {
+  "w": "Ruby-throated hummingbird",
+  "f": "Archilochus colubris -flying -male-8.jpg",
+  "a": "jeffreyw",
+  "l": "CC BY 2.0"
+ },
+ "canard": {
+  "w": "Mallard",
+  "f": "Anas platyrhynchos male female quadrat.jpg",
+  "a": "This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 ",
+  "l": "CC BY-SA 2.5"
+ },
+ "trex": {
+  "w": "Tyrannosaurus",
+  "f": "Tyrannosaurus Rex Holotype.jpg",
+  "a": "ScottRobertAnselmo",
+  "l": "CC BY-SA 3.0"
+ },
+ "triceratops": {
+  "w": "Triceratops",
+  "f": "Triceratops herd AM.jpg",
+  "a": "IJReid",
+  "l": "CC BY 4.0"
+ },
+ "diplodocus": {
+  "w": "Diplodocus",
+  "f": "CM Diplodocus.jpg",
+  "a": "ScottRobertAnselmo",
+  "l": "CC BY-SA 3.0"
+ },
+ "stegosaure": {
+  "w": "Stegosaurus",
+  "f": "Journal.pone.0138352.g001A.jpg",
+  "a": "Susannah Maidment et al. & Natural History Museum, London",
+  "l": "CC BY 4.0"
+ },
+ "velociraptor": {
+  "w": "Velociraptor",
+  "f": "Velociraptor skeleton white background.jpg",
+  "a": "Eduard Solà Vázquez",
+  "l": "CC BY 3.0"
+ },
+ "ankylosaure": {
+  "w": "Ankylosaurus",
+  "f": "Ankylosaur head - cast - Custer County Montana - Museum of the Rockies - 2013-07-08.jpg",
+  "a": "Tim Evanson",
+  "l": "CC BY-SA 2.0"
+ },
+ "pteranodon": {
+  "w": "Pteranodon",
+  "f": "Pteranodon amnh martyniuk.jpg",
+  "a": "Matt Martyniuk",
+  "l": "CC BY 3.0"
+ },
+ "fossile": {
+  "w": "Fossil",
+  "f": "Fossil Diversity.png",
+  "a": "PaleoNeolitic (montage creator)",
+  "l": "CC BY 4.0"
+ },
+ "tournesol": {
+  "w": "Common sunflower",
+  "f": "Sunflower sky backdrop.jpg",
+  "a": "Fir0002",
+  "l": "GFDL 1.2"
+ },
+ "cactus": {
+  "w": "Saguaro",
+  "f": "Carnegiea gigantea in Saguaro National Park near Tucson, Arizona during November (58).jpg",
+  "a": "WClarke",
+  "l": "CC BY-SA 3.0"
+ },
+ "arbre": {
+  "w": "Oak",
+  "f": "Quercus robur.jpg",
+  "a": "",
+  "l": "CC BY-SA 3.0"
+ },
+ "rafflesia": {
+  "w": "Rafflesia arnoldii",
+  "f": "Rafflesia arnoldii, Sumatra.jpg",
+  "a": "LukeTriton",
+  "l": "CC BY-SA 4.0"
+ },
+ "dionee": {
+  "w": "Venus flytrap",
+  "f": "Venus Flytrap showing trigger hairs.jpg",
+  "a": "Noah Elhardt",
+  "l": "CC BY-SA 2.5"
+ },
+ "graine": {
+  "w": "Seed",
+  "f": "Разнообразие семян.jpg",
+  "a": "Alexander Klepnev",
+  "l": "CC BY 4.0"
+ },
+ "bambou": {
+  "w": "Bamboo",
+  "f": "Bamboo forest.jpg",
+  "a": "Kamakura",
+  "l": "CC BY-SA 3.0"
+ },
+ "champignon": {
+  "w": "Fly agaric",
+  "f": "Amanita muscaria Aberystwyth 2023.jpg",
+  "a": "Kieran Roy Powell",
+  "l": "CC BY 4.0"
+ },
+ "baleine": {
+  "w": "Blue whale",
+  "f": "Anim1754 - Flickr - NOAA Photo Library.jpg",
+  "a": "NOAA Photo Library",
+  "l": "Public domain"
+ },
+ "requin": {
+  "w": "Great white shark",
+  "f": "White shark.jpg",
+  "a": "Pterantula (Terry Goss) at en.wikipedia",
+  "l": "CC BY 2.5"
+ },
+ "pieuvre": {
+  "w": "Common octopus",
+  "f": "Octopus2.jpg",
+  "a": "albert kok",
+  "l": "CC BY-SA 3.0"
+ },
+ "tortuemer": {
+  "w": "Green sea turtle",
+  "f": "Green sea turtle (Chelonia mydas) Moorea.jpg",
+  "a": "Charles J. Sharp",
+  "l": "CC BY-SA 4.0"
+ },
+ "poissonclown": {
+  "w": "Ocellaris clownfish",
+  "f": "Clown fish in the Andaman Coral Reef.jpg",
+  "a": "Ritiks",
+  "l": "CC BY-SA 3.0"
+ },
+ "hippocampe": {
+  "w": "Seahorse",
+  "f": "Hippocampus hippocampus (on Ascophyllum nodosum).jpg",
+  "a": "Hans Hillewaert",
+  "l": "CC BY-SA 4.0"
+ },
+ "papillon": {
+  "w": "Monarch butterfly",
+  "f": "Monarch Butterfly Danaus plexippus Male 2664px.jpg",
+  "a": "Photo by and (c)2007 Derek Ramsey (Ram-Man)",
+  "l": "GFDL 1.2"
+ },
+ "abeille": {
+  "w": "Western honey bee",
+  "f": "Apis mellifera Western honey bee.jpg",
+  "a": "Andreas Trepte",
+  "l": "CC BY-SA 2.5"
+ },
+ "coccinelle": {
+  "w": "Coccinella septempunctata",
+  "f": "7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg",
+  "a": "Photographer: Dominik Stodulski Graphic Processing: User:MathKnight",
+  "l": "CC BY-SA 3.0"
+ },
+ "fourmi": {
+  "w": "Ant",
+  "f": "Red Ant - March 2025.jpg",
+  "a": "Samantha Henneke from Seagrove, North Carolina, USA",
+  "l": "CC BY 2.0"
+ },
+ "araignee": {
+  "w": "Araneus diadematus",
+  "f": "Araneus diadematus MHNT Femelle Fronton.jpg",
+  "a": "Didier Descouens",
+  "l": "CC BY-SA 3.0"
+ },
+ "escargot": {
+  "w": "Helix pomatia",
+  "f": "Helix pomatia 89a.jpg",
+  "a": "Waugsberg",
+  "l": "CC BY-SA 3.0"
+ },
+ "soleil": {
+  "w": "Sun",
+  "f": "The Sun in white light.jpg",
+  "a": "Matúš Motlo",
+  "l": "CC BY-SA 4.0"
+ },
+ "lune": {
+  "w": "Moon",
+  "f": "FullMoon2010.jpg",
+  "a": "Gregory H. Revera",
+  "l": "CC BY-SA 3.0"
+ },
+ "saturne": {
+  "w": "Saturn",
+  "f": "Saturn global view from Cassini, rings open Better Colour.png",
+  "a": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+  "l": "Public domain"
+ },
+ "volcan": {
+  "w": "Volcano",
+  "f": "Augustine volcano Jan 24 2006 - Cyrus Read.jpg",
+  "a": "Cyrus Read Geophysicist USGS, Alaska Volcano Observatory cread@usgs.gov",
+  "l": "Public domain"
+ },
+ "arcenciel": {
+  "w": "Rainbow",
+  "f": "Double-alaskan-rainbow.jpg",
+  "a": "Eric Rolph at English Wikipedia",
+  "l": "CC BY-SA 2.5"
+ },
+ "terre": {
+  "w": "File:The Earth seen from Apollo 17.jpg",
+  "f": "The Earth seen from Apollo 17.jpg",
+  "a": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+  "l": "Public domain"
+ },
+ "tigre": {
+  "w": "Tiger",
+  "f": "Bengal tiger (Panthera tigris tigris) female 3 crop.jpg",
+  "a": "Charles J. Sharp",
+  "l": "CC BY-SA 4.0"
+ },
+ "loup": {
+  "w": "Wolf",
+  "f": "Eurasian wolf 2.jpg",
+  "a": "User:Mas3cf",
+  "l": "CC BY-SA 4.0"
+ },
+ "renard": {
+  "w": "Red fox",
+  "f": "Portrait of a red fox in Rautas fjällurskog (4×3).jpg",
+  "a": "ClaudiaTen",
+  "l": "CC BY-SA 4.0"
+ },
+ "oursbrun": {
+  "w": "Brown bear",
+  "f": "2010-kodiak-bear-1.jpg",
+  "a": "Yathin S Krishnappa",
+  "l": "CC BY-SA 3.0"
+ },
+ "chauvesouris": {
+  "w": "Pipistrellus pipistrellus",
+  "f": "Pipistrellus female-1.jpg",
+  "a": "Drahkrub",
+  "l": "CC BY-SA 4.0"
+ },
+ "castor": {
+  "w": "Eurasian beaver",
+  "f": "Beaver pho34.jpg",
+  "a": "Per Harald Olsen",
+  "l": "CC BY-SA 3.0"
+ },
+ "ecureuil": {
+  "w": "Red squirrel",
+  "f": "Squirrel posing.jpg",
+  "a": "Peter Trimming",
+  "l": "CC BY 2.0"
+ },
+ "rhinoceros": {
+  "w": "Rhinoceros",
+  "f": "081 White rhinoceros (male) in the Kalahari Desert of Namibia Photo by Giles Laurent.jpg",
+  "a": "Giles Laurent",
+  "l": "CC BY-SA 4.0"
+ },
+ "hippopotame": {
+  "w": "Hippopotamus",
+  "f": "Portrait Hippopotamus in the water.jpg",
+  "a": "Muhammad Mahdi Karim",
+  "l": "CC BY-SA 4.0"
+ },
+ "zebre": {
+  "w": "Plains zebra",
+  "f": "Equus quagga burchellii - Etosha, 2014.jpg",
+  "a": "Yathin S Krishnappa",
+  "l": "CC BY-SA 3.0"
+ },
+ "koala": {
+  "w": "Koala",
+  "f": "Koala climbing tree.jpg",
+  "a": "Diliff",
+  "l": "CC BY-SA 3.0"
+ },
+ "crocodile": {
+  "w": "Nile crocodile",
+  "f": "NileCrocodile.jpg",
+  "a": "Dewet",
+  "l": "CC BY-SA 2.0"
+ },
+ "serpent": {
+  "w": "Snake",
+  "f": "Trimeresurus sabahi fucatus, Banded pit viper - Takua Pa District, Phang-nga Province (46710893582).jpg",
+  "a": "Rushenb",
+  "l": "CC BY-SA 2.0"
+ },
+ "grenouille": {
+  "w": "Common frog",
+  "f": "European Common Frog Rana temporaria.jpg",
+  "a": "Richard Bartz, Munich aka Makro Freak Image:MFB.jpg",
+  "l": "CC BY-SA 2.5"
+ },
+ "dromadaire": {
+  "w": "Dromedary",
+  "f": "Camelus dromedarius in Nuweiba.jpg",
+  "a": "Florian Prischl",
+  "l": "CC BY-SA 3.0"
+ },
+ "vache": {
+  "w": "Cattle",
+  "f": "Cow (Fleckvieh breed) Oeschinensee Slaunger 2009-07-07.jpg",
+  "a": "Kim Hansen",
+  "l": "CC BY-SA 3.0"
+ },
+ "lait": {
+  "w": "Milk",
+  "f": "Glass of Milk (33657535532).jpg",
+  "a": "NIAID",
+  "l": "CC BY 2.0"
+ },
+ "fromage": {
+  "w": "Cheese",
+  "f": "International cheese platters.jpg",
+  "a": "Tim Reckmann",
+  "l": "CC BY 2.0"
+ },
+ "mouton": {
+  "w": "Sheep",
+  "f": "Flock of sheep.jpg",
+  "a": "Keith Weller",
+  "l": "Public domain"
+ },
+ "laine": {
+  "w": "Wool",
+  "f": "Royal Winter Fair Wool 2.jpg",
+  "a": "Rob",
+  "l": "CC BY 2.0"
+ },
+ "poule": {
+  "w": "Chicken",
+  "f": "Male and female chicken sitting together.jpg",
+  "a": "Andrei Niemimäki from Turku, Finland",
+  "l": "CC BY-SA 2.0"
+ },
+ "oeuf": {
+  "w": "Egg as food|Chicken egg",
+  "f": "Huevo frito.jpg",
+  "a": "Horacio Cambeiro",
+  "l": "CC BY-SA 4.0"
+ },
+ "cochon": {
+  "w": "Domestic pig",
+  "f": "Pig farm Vampula 1.jpg",
+  "a": "kallerna",
+  "l": "CC BY-SA 4.0"
+ },
+ "cheval": {
+  "w": "Horse",
+  "f": "Nokota Horses cropped.jpg",
+  "a": "Nokota_Horses.jpg: François Marchal derivative work: Dana boomer (talk)",
+  "l": "CC BY-SA 3.0"
+ },
+ "chevre": {
+  "w": "Goat",
+  "f": "Hausziege 04.jpg",
+  "a": "Kuebi = Armin Kübelbeck",
+  "l": "CC BY-SA 3.0"
+ },
+ "tracteur": {
+  "w": "Tractor",
+  "f": "Ford 8N.jpg",
+  "a": "Mulad",
+  "l": "CC BY 2.0"
+ },
+ "miel": {
+  "w": "Honey",
+  "f": "Runny hunny.jpg",
+  "a": "Scott Bauer, USDA ARS",
+  "l": "Public domain"
+ },
+ "ruche": {
+  "w": "Beehive",
+  "f": "Beehives in Butte County (2025)-104A8312.jpg",
+  "a": "Frank Schulenburg",
+  "l": "CC BY-SA 4.0"
+ },
+ "pollen": {
+  "w": "Pollen",
+  "f": "Misc pollen.jpg",
+  "a": "Dartmouth College Electron Microscope Facility",
+  "l": "Public domain"
+ },
+ "chenille": {
+  "w": "Caterpillar",
+  "f": "Chenille de Grand porte queue (macaon).jpg",
+  "a": "Didier Descouens",
+  "l": "CC BY-SA 4.0"
+ },
+ "libellule": {
+  "w": "Dragonfly",
+  "f": "Red grasshawk (Neurothemis fluctuans) male Phuket 2.jpg",
+  "a": "Charles J. Sharp",
+  "l": "CC BY-SA 4.0"
+ },
+ "moustique": {
+  "w": "Mosquito",
+  "f": "Aedes aegypti.jpg",
+  "a": "Muhammad Mahdi Karim",
+  "l": "GFDL 1.2"
+ },
+ "verdeterre": {
+  "w": "Earthworm",
+  "f": "Eisenia foetida R.H. (8).JPG",
+  "a": "Rob Hille",
+  "l": "CC BY-SA 3.0"
+ },
+ "luciole": {
+  "w": "Firefly",
+  "f": "Photuris lucicrescens.jpg",
+  "a": "Bruce Marlin",
+  "l": "CC BY-SA 2.5"
+ },
+ "aigle": {
+  "w": "Golden eagle",
+  "f": "015 Wild Golden Eagle in flight at Pfyn-Finges (Switzerland) Photo by Giles Laurent.jpg",
+  "a": "Giles Laurent",
+  "l": "CC BY-SA 4.0"
+ },
+ "hirondelle": {
+  "w": "Barn swallow",
+  "f": "Rauchschwalbe Hirundo rustica.jpg",
+  "a": "Andreas Trepte",
+  "l": "CC BY-SA 2.5"
+ },
+ "cigogne": {
+  "w": "White stork",
+  "f": "White stork (Ciconia ciconia) Białowieza.jpg",
+  "a": "Charles J. Sharp",
+  "l": "CC BY-SA 4.0"
+ },
+ "picvert": {
+  "w": "Great spotted woodpecker",
+  "f": "Great spotted woodpecker (Dendrocopos major) male Drenthe.jpg",
+  "a": "Charles J. Sharp",
+  "l": "CC BY-SA 4.0"
+ },
+ "nid": {
+  "w": "Bird nest",
+  "f": "Acrocephalus arundinaceus nest (cropped).jpg",
+  "a": "",
+  "l": "CC BY-SA 3.0"
+ },
+ "plume": {
+  "w": "Flight feather|Down feather",
+  "f": "Milvus milvus R(ThKraft).jpg",
+  "a": "Thomas Kraft (ThKraft)",
+  "l": "CC BY-SA 2.5"
+ },
+ "brachiosaure": {
+  "w": "Brachiosaurus",
+  "f": "Brachiosaurus mount.jpg",
+  "a": "Matt Wedel",
+  "l": "CC BY 3.0"
+ },
+ "spinosaure": {
+  "w": "Spinosaurus",
+  "f": "FSAC-KK-11888.jpg",
+  "a": "3blindMies",
+  "l": "CC BY-SA 4.0"
+ },
+ "mammouth": {
+  "w": "Woolly mammoth",
+  "f": "Siegsdorfer Mammut.jpg",
+  "a": "Lou.gruber",
+  "l": "Public domain"
+ },
+ "oeufdino": {
+  "w": "Dinosaur egg",
+  "f": "Indroda eggs.JPG",
+  "a": "Sballal",
+  "l": "CC BY-SA 3.0"
+ },
+ "meteorite": {
+  "w": "Meteorite",
+  "f": "Namibie Hoba Meteorite 05.JPG",
+  "a": "No machine-readable author provided. Calips assumed (based on copyright claims).",
+  "l": "CC BY 2.5"
+ },
+ "dauphin": {
+  "w": "Common bottlenose dolphin",
+  "f": "Tursiops truncatus 01-cropped.jpg",
+  "a": "NASA",
+  "l": "Public domain"
+ },
+ "meduse": {
+  "w": "Jellyfish",
+  "f": "Jelly cc11.jpg",
+  "a": "Dan90266",
+  "l": "CC BY-SA 2.0"
+ },
+ "crabe": {
+  "w": "Crab",
+  "f": "Cancer pagurus.jpg",
+  "a": "Hans Hillewaert",
+  "l": "CC BY-SA 4.0"
+ },
+ "etoilemer": {
+  "w": "Starfish",
+  "f": "Starfish montage.png",
+  "a": "Top left: Klaus Rassinger (Museum Wiesbaden) Top right: Katie Ahlfeld Bottom rig",
+  "l": "CC BY-SA 4.0"
+ },
+ "corail": {
+  "w": "Coral",
+  "f": "Coral Outcrop Flynn Reef.jpg",
+  "a": "Toby Hudson",
+  "l": "CC BY-SA 3.0"
+ },
+ "phoque": {
+  "w": "Harbor seal",
+  "f": "Common seal (Phoca vitulina) 2.jpg",
+  "a": "Charles J. Sharp",
+  "l": "CC BY-SA 4.0"
+ },
+ "orque": {
+  "w": "Orca",
+  "f": "Killerwhales jumping.jpg",
+  "a": "Robert Pittman",
+  "l": "Public domain"
+ },
+ "maree": {
+  "w": "Tide pool|Intertidal zone",
+  "f": "Porto Covo February 2009-2.jpg",
+  "a": "Alvesgaspar",
+  "l": "CC BY-SA 3.0"
+ },
+ "vague": {
+  "w": "Wind wave",
+  "f": "Porto Covo Outubro 2014-3.jpg",
+  "a": "Alvesgaspar",
+  "l": "CC BY-SA 4.0"
+ },
+ "phare": {
+  "w": "Lighthouse",
+  "f": "Aerial photograph 60D 2012 05 13 8760 DxO retusche.jpg",
+  "a": "Walter Rademacher, derivative work Lämpel",
+  "l": "CC BY-SA 3.0"
+ },
+ "rose": {
+  "w": "Rose",
+  "f": "Rosa rubiginosa 1.jpg",
+  "a": "Stan Shebs",
+  "l": "CC BY-SA 3.0"
+ },
+ "gland": {
+  "w": "Acorn",
+  "f": "Quercus robur acorn - Keila.jpg",
+  "a": "Ivar Leidus",
+  "l": "CC BY-SA 4.0"
+ },
+ "feuille": {
+  "w": "Leaf",
+  "f": "Lisc lipy.jpg",
+  "a": "Krzysztof P. Jasiutowicz",
+  "l": "CC BY-SA 3.0"
+ },
+ "racine": {
+  "w": "Root",
+  "f": "Primary and secondary cotton roots.jpg",
+  "a": "",
+  "l": "Public domain"
+ },
+ "nenuphar": {
+  "w": "Nymphaeaceae",
+  "f": "Nymphaea nouchali5.JPG",
+  "a": "TC Tao",
+  "l": "CC BY 3.0"
+ },
+ "cocotier": {
+  "w": "Coconut",
+  "f": "Cocos nucifera - Köhler–s Medizinal-Pflanzen-187.jpg",
+  "a": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+  "l": "Public domain"
+ },
+ "foret": {
+  "w": "Forest",
+  "f": "Aerial view of the Amazon Rainforest.jpg",
+  "a": "lubasi",
+  "l": "CC BY-SA 2.0"
+ },
+ "pain": {
+  "w": "Bread",
+  "f": "Korb mit Brötchen.JPG",
+  "a": "3268zauber",
+  "l": "CC BY-SA 3.0"
+ },
+ "ble": {
+  "w": "Wheat",
+  "f": "Vehnäpelto 6.jpg",
+  "a": "kallerna",
+  "l": "CC BY-SA 4.0"
+ },
+ "chocolat": {
+  "w": "Chocolate",
+  "f": "Three Bars (1).jpg",
+  "a": "Lynnereal",
+  "l": "CC BY-SA 4.0"
+ },
+ "cacao": {
+  "w": "Theobroma cacao",
+  "f": "Matadecacao.jpg",
+  "a": "Luisovalles",
+  "l": "CC BY 3.0"
+ },
+ "riz": {
+  "w": "Rice",
+  "f": "20201102.Hengnan.Hybrid rice Sanyou-1.6.jpg",
+  "a": "China News Service",
+  "l": "CC BY 3.0"
+ },
+ "banane": {
+  "w": "Banana",
+  "f": "Bananavarieties.jpg",
+  "a": "TimothyPilgrim",
+  "l": "CC BY-SA 3.0"
+ },
+ "pomme": {
+  "w": "Apple",
+  "f": "Pink lady and cross section.jpg",
+  "a": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Sigma 150mm f/2.8",
+  "l": "GFDL 1.2"
+ },
+ "fraise": {
+  "w": "Strawberry",
+  "f": "Garden strawberry (Fragaria × ananassa) single2.jpg",
+  "a": "Ivar Leidus",
+  "l": "CC BY-SA 4.0"
+ },
+ "carotte": {
+  "w": "Carrot",
+  "f": "Vegetable-Carrot-Bundle-wStalks.jpg",
+  "a": "Evan-Amos",
+  "l": "Public domain"
+ },
+ "tomate": {
+  "w": "Tomato",
+  "f": "Tomato je.jpg",
+  "a": "Softeis",
+  "l": "CC BY-SA 3.0"
+ },
+ "pommedeterre": {
+  "w": "Potato",
+  "f": "Patates.jpg",
+  "a": "Scott Bauer, USDA ARS",
+  "l": "Public domain"
+ },
+ "sel": {
+  "w": "Salt",
+  "f": "Rock salt (halitite) (Billianwala Salt Member, Salt Range Formation, Ediacaran to Lower Cambrian; Khewra Salt Mine, Salt Range, Pakistan) 14.jpg",
+  "a": "James St. John",
+  "l": "CC BY 2.0"
+ },
+ "sucre": {
+  "w": "Sugar",
+  "f": "Sucre blanc cassonade complet rapadura.jpg",
+  "a": "Romain Behar",
+  "l": "Public domain"
+ },
+ "coeur": {
+  "w": "Heart",
+  "f": "Heart anterior exterior view.png",
+  "a": "Jerm",
+  "l": "CC BY 2.5"
+ },
+ "sang": {
+  "w": "Red blood cell",
+  "f": "Blausen 0761 RedBloodCells.png",
+  "a": "BruceBlaus. When using this image in external sources it can be cited as: Blause",
+  "l": "CC BY 3.0"
+ },
+ "poumons": {
+  "w": "Lung",
+  "f": "Lungs diagram detailed.svg",
+  "a": "Patrick J. Lynch, medical illustrator",
+  "l": "CC BY 2.5"
+ },
+ "cerveau": {
+  "w": "Human brain",
+  "f": "Brain autopsy lateral view.jpg",
+  "a": "Jensflorian",
+  "l": "CC BY-SA 4.0"
+ },
+ "dents": {
+  "w": "Human tooth",
+  "f": "06-10-06smile.jpg",
+  "a": "dozenist",
+  "l": "CC BY-SA 3.0"
+ },
+ "squelette": {
+  "w": "Human skeleton",
+  "f": "Human-Skeleton.jpg",
+  "a": "Sklmsta",
+  "l": "CC0"
+ },
+ "oeil": {
+  "w": "Human eye",
+  "f": "Human eye with blood vessels.jpg",
+  "a": "ROTFLOLEB",
+  "l": "CC BY-SA 3.0"
+ },
+ "oreille": {
+  "w": "Ear",
+  "f": "Human right ear (cropped).jpg",
+  "a": "Genusfotografen (Tomas Gunnarsson) / Wikimedia Sverige",
+  "l": "CC BY-SA 4.0"
+ },
+ "peau": {
+  "w": "Human skin",
+  "f": "Human skin structure.jpg",
+  "a": "",
+  "l": "CC BY-SA 3.0"
+ },
+ "microbe": {
+  "w": "Bacteria",
+  "f": "E. coli Bacteria (7316101966).jpg",
+  "a": "NIAID",
+  "l": "Public domain"
+ },
+ "sommeil": {
+  "w": "Nap|Cat behavior",
+  "f": "Hammock nap on patio.jpg",
+  "a": "Michael Nutt from New York, US",
+  "l": "CC BY-SA 2.0"
+ },
+ "eau": {
+  "w": "Drop (liquid)|Splash (fluid mechanics)",
+  "f": "Water drop light art vijayanrajapuram 01.jpg",
+  "a": "Vijayanrajapuram",
+  "l": "CC BY-SA 4.0"
+ },
+ "nuage": {
+  "w": "Cumulus cloud|Cumulus",
+  "f": "GoldenMedows.jpg",
+  "a": "PiccoloNamek",
+  "l": "CC BY-SA 3.0"
+ },
+ "pluie": {
+  "w": "Umbrella|Drizzle",
+  "f": "M0354 000727-005 1.jpg",
+  "a": "MONNIN Jacques",
+  "l": "CC BY-SA 3.0"
+ },
+ "riviere": {
+  "w": "River",
+  "f": "Pirogue running on the Mekong at golden hour between Don Det and Don Khon Laos.jpg",
+  "a": "Basile Morin",
+  "l": "CC BY-SA 4.0"
+ },
+ "neige": {
+  "w": "Snowflake",
+  "f": "Snowflake (lumehelves).jpg",
+  "a": "Janek Lass",
+  "l": "CC BY 4.0"
+ },
+ "orage": {
+  "w": "Lightning",
+  "f": "Port and lighthouse overnight storm with lightning in Port-la-Nouvelle.jpg",
+  "a": "Maxime Raynal from France",
+  "l": "CC BY 2.0"
+ },
+ "vent": {
+  "w": "Wind",
+  "f": "Cherry tree moving in the wind 1.gif",
+  "a": "W.carter",
+  "l": "CC0"
+ },
+ "printemps": {
+  "w": "Spring (season)",
+  "f": "Arboretum Robert Lenoir - Jardin des méllifères.jpg",
+  "a": "JackyM59",
+  "l": "CC BY-SA 4.0"
+ },
+ "ete": {
+  "w": "Summer",
+  "f": "Field Hamois Belgium Luc Viatour.jpg",
+  "a": "Luc Viatour",
+  "l": "CC BY-SA 3.0"
+ },
+ "automne": {
+  "w": "Autumn",
+  "f": "Dülmen, Wildpark -- 2014 -- 3808 color balanced.jpg",
+  "a": "Original: Dietmar Rabich (Derivative work: Sting)",
+  "l": "CC BY-SA 4.0"
+ },
+ "hiver": {
+  "w": "Winter",
+  "f": "Winter forest silver.jpg",
+  "a": "Ernst Vikne",
+  "l": "CC BY-SA 2.0"
+ },
+ "etoile": {
+  "w": "Pleiades",
+  "f": "The Pleiades Epsilon-180ED extender 1.5x ASI2600MC Pro.png",
+  "a": "Yaumgui24",
+  "l": "CC BY 4.0"
+ },
+ "mars": {
+  "w": "Mars",
+  "f": "Mars - August 30 2021 - Flickr - Kevin M. Gill.png",
+  "a": "Kevin Gill from Los Angeles, CA, United States",
+  "l": "CC BY 2.0"
+ },
+ "jupiter": {
+  "w": "Jupiter",
+  "f": "Jupiter OPAL 2024.png",
+  "a": "NASA/STSCI (S.T.A.R.S)",
+  "l": "Public domain"
+ },
+ "astronaute": {
+  "w": "File:Bruce McCandless II during EVA in 1984.jpg|Astronaut",
+  "f": "Bruce McCandless II during EVA in 1984.jpg",
+  "a": "NASA",
+  "l": "Public domain"
+ },
+ "fusee": {
+  "w": "Ariane 5",
+  "f": "Ariane 5 with James Webb Space Telescope Prelaunch (51773093465).jpg",
+  "a": "Chris Gunn",
+  "l": "Public domain"
+ },
+ "station": {
+  "w": "International Space Station",
+  "f": "The station pictured from the SpaceX Crew Dragon 5.jpg",
+  "a": "NASA",
+  "l": "Public domain"
+ },
+ "comete": {
+  "w": "Comet",
+  "f": "Comet Hale-Bopp 1995O1.jpg",
+  "a": "E. Kolmhofer, H. Raab; Johannes-Kepler-Observatory, Linz, Austria (https://stern",
+  "l": "CC BY-SA 3.0"
+ },
+ "montagne": {
+  "w": "Matterhorn",
+  "f": "Matterhorn from Domhütte - 2.jpg",
+  "a": "Photo: chil, on Camptocamp.org Derivative work:Zacharie Grossen",
+  "l": "CC BY-SA 3.0"
+ },
+ "train": {
+  "w": "TGV Duplex|TGV M",
+  "f": "Gare du Vert de Maisons DSC 1168 (49644441936).jpg",
+  "a": "Cheng-en Cheng from Taichung City, Taiwan",
+  "l": "CC BY-SA 2.0"
+ },
+ "avion": {
+  "w": "Airbus A320 family",
+  "f": "Airbus A320-214, Airbus Industrie JP7617615.jpg",
+  "a": "Pedro Aragão",
+  "l": "CC BY-SA 3.0"
+ },
+ "helicoptere": {
+  "w": "Eurocopter EC145",
+  "f": "Stanford EC145.jpg",
+  "a": "Greg Kramer",
+  "l": "CC BY-SA 2.0"
+ },
+ "montgolfiere": {
+  "w": "Hot air balloon",
+  "f": "2006 Ojiya balloon festival 011.jpg",
+  "a": "Kropsoq",
+  "l": "CC BY-SA 3.0"
+ },
+ "bateau": {
+  "w": "Sailing ship",
+  "f": "John C. Munro off Hong Kong.jpg",
+  "a": "AnonymousUnknown author",
+  "l": "Public domain"
+ },
+ "sousmarin": {
+  "w": "Submarine",
+  "f": "US Navy 040730-N-1234E-002 PCU Virginia (SSN 774) returns to the General Dynamics Electric Boat shipyard.jpg",
+  "a": "U.S. Navy photo by General Dynamics Electric Boat",
+  "l": "Public domain"
+ },
+ "velo": {
+  "w": "Bicycle",
+  "f": "Left side of Flying Pigeon.jpg",
+  "a": "齐健 from Peking, People's Republic of China",
+  "l": "CC BY 2.0"
+ },
+ "camion": {
+  "w": "Fire engine",
+  "f": "Dublin Fire Brigade Pump Ladder D32.jpg",
+  "a": "William Murphy",
+  "l": "CC BY-SA 2.0"
+ },
+ "electricite": {
+  "w": "Incandescent light bulb",
+  "f": "Gluehlampe 01 KMJ.png",
+  "a": "KMJ, alpha masking by Edokter",
+  "l": "CC BY-SA 3.0"
+ },
+ "eolienne": {
+  "w": "Wind turbine",
+  "f": "Windmills D1-D4 (Thornton Bank).jpg",
+  "a": "Hans Hillewaert",
+  "l": "CC BY-SA 4.0"
+ },
+ "parfum": {
+  "w": "Eau de Cologne|Perfumer|Lavender oil",
+  "f": "Perfume Organ, Grasse.jpg",
+  "a": "Taco Ekkel",
+  "l": "CC BY-SA 2.0"
+ },
+ "muscle": {
+  "w": "Biceps|Bodybuilding",
+  "f": "1120 Muscles that Move the Forearm Humerus Flex Sin.png",
+  "a": "CFCF",
+  "l": "CC BY-SA 4.0"
+ },
+ "pont": {
+  "w": "Viaduct|Pont du Gard",
+  "f": "Laighmilton1.JPG",
+  "a": "Rosser1954 at English Wikipedia",
+  "l": "Public domain"
+ }
+}

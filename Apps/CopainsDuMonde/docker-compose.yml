@@ -1,0 +1,47 @@
+# Les Copains du Monde — à installer dans CasaOS : App Store → « Installer une application personnalisée » → Importer ce fichier.
+# 8105 : adresse simple sur le réseau de la maison (tout sauf le micro)
+# 8106 : la même en https, pour que l'iPad autorise le micro (avertissement de sécurité à accepter une fois)
+# Le jeu ouvre lui-même un tunnel Cloudflare gratuit, sans compte ni domaine : micro et caméra marchent partout.
+# Le lien et son QR code s'affichent dans le jeu : ⚙ → Tablette et micro. Pour s'en passer : TUNNEL: "off"
+name: copains-du-monde
+services:
+  copains:
+    container_name: copains
+    image: ghcr.io/matosman40/copains-du-monde:latest
+    restart: unless-stopped
+    networks:
+      - copains
+    ports:
+      - "8105:8105"
+      - "8106:8106"
+    environment:
+      TZ: Europe/Paris
+      PUBLIC_HTTP: "8105"
+      PUBLIC_HTTPS: "8106"
+      TUNNEL: "on"
+    volumes:
+      - /DATA/AppData/copains-du-monde:/data
+networks:
+  copains:
+    name: copains
+x-casaos:
+  architectures:
+    - amd64
+    - arm64
+  main: copains
+  author: matosman40
+  developer: matosman40
+  category: Games
+  icon: https://raw.githubusercontent.com/matosman40/copains-du-monde/main/Apps/CopainsDuMonde/icon.png
+  index: /
+  port_map: "8105"
+  scheme: http
+  title:
+    en_us: Les Copains du Monde
+    fr_fr: Les Copains du Monde
+  tagline:
+    en_us: Words, letters and numbers in four languages, from age 4
+    fr_fr: Les mots, les lettres et les nombres en quatre langues, dès 4 ans
+  description:
+    en_us: Educational game for tablets with stylus support. French, English, Indonesian and Spanish vocabulary, letter and number tracing, handwriting recognition, additions, speaking, music, drawing, camera games and family messages.
+    fr_fr: Jeu éducatif pour tablette, au doigt ou à l'Apple Pencil. Vocabulaire en français, anglais, indonésien et espagnol, tracé des lettres et des chiffres, lecture de l'écriture, additions, expression orale, musique, dessin, jeux avec la caméra et messagerie de la famille.

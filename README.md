@@ -1,0 +1,109 @@
+# Les Copains du Monde
+
+Un jeu pour apprendre les mots, les lettres et les nombres en **français, anglais, indonésien et espagnol**, dès 4 ans et jusqu'aux adultes. Il se joue dans un navigateur, au doigt ou à l'Apple Pencil, et tourne dans un petit conteneur Docker à la maison.
+
+![La carte des îles](docs/carte.png)
+![Le village et ses copains](docs/village.png)
+
+## J'apprends à faire
+
+22 petits ateliers en 3D, à faire du doigt : gratter, brosser, visser, verser, trier, attendre. Chaque geste est expliqué par une voix, en quatre langues.
+
+- **Les métiers** : fouille de dinosaures, soin du cheval, apiculteur, boulanger, vétérinaire, dentiste, volcan, pompier, mécanicien vélo, fusée, chocolatier, fromager, recyclage, batik.
+- **Mon corps** : digestion, caries, mains propres, sport et cœur, sommeil.
+- **Je grandis** : patience, politesse, bien parler.
+
+Une copie des progrès est faite chaque jour dans `/data/sauvegardes` et gardée quatorze jours.
+
+## Installer dans CasaOS
+
+1. App Store → « Installer une application personnalisée » → **Importer**.
+2. Coller le contenu de [`docker-compose.yml`](docker-compose.yml) et valider.
+3. Ouvrir `http://IP-DU-SERVEUR:8105`.
+
+Sans CasaOS : `docker compose up -d` dans un dossier qui contient ce fichier.
+
+Mettre à jour : `cd /var/lib/casaos/apps/copains-du-monde && docker compose pull && docker compose up -d`
+
+## Sur l'iPad
+
+Le conteneur ouvre lui-même un tunnel Cloudflare gratuit, sans compte ni nom de domaine. Micro et caméra demandent cette adresse en https.
+
+| Adresse | Micro et caméra | Remarque |
+|---|---|---|
+| Lien Cloudflare | oui | dans le jeu : ⚙ → Tablette et micro, avec un QR code. Marche partout |
+| `http://IP:8105/lien` | oui | adresse fixe à la maison, qui mène toujours au lien Cloudflare du moment |
+| `https://IP:8106` | oui | sans Internet ; accepter une fois l'avertissement du navigateur |
+| `http://IP:8105` | non | la plus simple |
+
+Le lien contient une clé familiale ; sans elle, le serveur refuse l'accès. Il change quand le conteneur redémarre. S'il ne répond plus, le jeu en ouvre un autre tout seul. Pour s'en passer : `TUNNEL: "off"`.
+
+Ces liens gratuits sont prévus par Cloudflare pour des essais, sans garantie de service. Deux façons d'avoir une adresse qui ne change pas :
+
+- **Gratuite** : dans GitHub, Settings → Pages → branche `main`, dossier `/docs`. Puis dans le jeu, ⚙ → Classe → « Adresse fixe ». Le serveur dépose l'adresse du moment, signée, sur ntfy.sh, et la page y conduit.
+- **Nom de domaine** géré par Cloudflare : créer un tunnel vers `http://localhost:8105` et renseigner `TUNNEL_TOKEN` et `PUBLIC_HOST`.
+
+Depuis la version 2.1, l'ancien conteneur `copains-tunnel` ne sert plus : il peut être supprimé.
+
+## Les îles
+
+- **Les mots** : 122 mots en 11 thèmes, avec les quatre langues côte à côte, écoute, memory et cris d'animaux.
+- **Les lettres** : tracé, bulles, première lettre, majuscule et minuscule, puis syllabes, lecture de mots et de phrases, dictée, le ou la.
+- **J'écris** : 17 chemins de graphisme, capitales, chiffres, minuscules en attaché, mots entiers.
+- **Les nombres** : compter, comparer, ajouter, enlever, puis nombre caché, rangement, dizaines, heure. La réponse s'écrit à la main et le jeu la lit.
+- **Les puzzles** : puzzle, ombres, labyrinthe, gratte-gratte, points à relier, suites, lettres mélangées.
+- **Le robot** : 17 niveaux de programmation sans lire, avec des blocs à glisser (flèches, boucle, si… sinon).
+- **Le village** : cinq copains et quinze histoires. Mathieu enseigne le français ; Shabila, Fira, Nena et Doudou parlent indonésien.
+- **Je parle** : écouter, répéter, s'entendre, et recevoir des étoiles selon la prononciation.
+- **La musique** : sept instruments et dix airs guidés.
+- **En voyage** : 22 lieux de France, d'Indonésie, d'Espagne, d'Angleterre et des États-Unis, avec des informations sur chaque lieu et chaque pays, et des liens vers l'encyclopédie.
+- **Je dessine** : atelier complet, 42 coloriages, coloriage magique, autocollants, galerie.
+- **Mon jardin** : cinq mondes en 3D (ferme, forêt, lagon, dinosaures, neige) qui s'ouvrent avec les étoiles, 31 animaux animés à appeler, nourrir et photographier, un potager qui pousse, de jour comme de nuit.
+- **La fête** : quatre jeux et une boutique de chapeaux, payés avec les pièces gagnées.
+- **Les photos** : déguisements qui suivent le visage, miroir magique, smileys à imiter, voix rigolotes. Une photo devient un puzzle, un coloriage ou un message.
+- **La famille** : une image à découvrir ensemble chaque semaine, l'avancement de chacun, une messagerie (images, mots parlés, voix, photos, texte), une fresque commune et un livre de mots que tout le monde complète.
+- **Je découvre** : une encyclopédie parlée pour ceux qui ne lisent pas encore. 168 fiches en 12 thèmes (animaux, ferme, dinosaures, plantes, mer, ce qu'on mange, mon corps, météo, machines…), une photo et trois à sept faits par fiche, dans les quatre langues. Les fiches se suivent : l'abeille mène au miel, le miel à la ruche. L'enfant peut poser sa question au micro ; si la fiche n'existe pas, le jeu cherche dans Vikidia.
+- **Les jeux** : morpion, quatre à la suite, memory, dames et échecs. Contre un copain du jeu, à deux sur la tablette, ou à distance, en direct ou un coup par jour.
+- **Jeux de tête** : calcul mental, mots en 60 secondes, dictée, phrase à remettre en ordre, mot caché. À partir de 7 ans.
+- **Les langues**, pour un profil adulte : traducteur à dicter, dialogues à répéter, dictionnaire, correcteur et cartes à revoir.
+- **L'aventure** : neuf étapes courtes choisies selon ce que l'enfant sait déjà.
+
+## Les âges
+
+À la création du profil, on choisit 3–4, 5–6, 7–10 ans ou adulte. Un adulte a son propre accueil : langues, jeux de tête, échecs, encyclopédie, messagerie.
+
+## Inviter la classe
+
+⚙ → Classe donne un lien à envoyer aux parents (40 familles au plus). Chaque famille reçoit un espace séparé : elle ne voit ni les prénoms, ni les photos, ni les messages des autres. Elle partage seulement une image à découvrir ensemble et, si les deux familles l'ont accepté, des parties à deux sans texte ni voix. Chaque famille peut effacer son espace.
+
+La page `/ecole` présente le jeu à une enseignante ou un enseignant et s'imprime. Un usage en classe avec des données d'élèves doit être validé par l'école.
+
+## Étoiles et niveau
+
+Chaque exercice rapporte une à trois étoiles, et autant de pièces. Pour une lettre, le jeu regarde la forme, le sens du tracé et le nombre de gestes. Il devient plus exigeant à mesure des réussites. Le niveau (petite section à CP) monte tout seul ; un parent peut le fixer dans ⚙ → Réglages.
+
+## Le micro
+
+La reconnaissance de la parole (Whisper) tourne dans le conteneur, sur le serveur de la maison. Elle prend environ 400 Mo de mémoire quand elle sert et s'arrête après dix minutes. Elle s'éteint dans ⚙ → Tablette et micro. Le navigateur n'autorise le micro qu'en https : utiliser l'adresse `https://IP:8106` ou le lien Cloudflare.
+
+## Voix de la famille
+
+Dans ⚙ → Voix, un parent peut enregistrer n'importe quel mot. Sa voix remplace celle de l'ordinateur.
+
+## Espace admin
+
+⚙ ouvre l'espace admin, derrière un petit calcul. L'onglet Profils montre qui a joué, combien de temps et ce qui a été fait ; on y ajoute, modifie, remet à zéro, sauvegarde ou supprime un ou plusieurs profils.
+
+## Vie privée
+
+Pas de compte, pas de publicité, pas de mesure d'audience. Les prénoms, progrès et dessins restent dans `/DATA/AppData/copains-du-monde`. La voix de l'enfant est écoutée sur le serveur de la maison, puis oubliée. Les photos et les messages, vocaux compris, y sont gardés et se suppriment dans ⚙. Le visage est suivi sur la tablette : aucune image ne part tant que l'enfant ne prend pas de photo.
+
+Avec le lien Cloudflare, tout traverse le réseau de Cloudflare, qui déchiffre le trafic au passage. Pour rester entièrement à la maison, utiliser `https://IP:8106`.
+
+« Les langues » et « Le livre » envoient le texte à traduire, chercher ou corriger à MyMemory, Wiktionary, Tatoeba et LanguageTool. La question posée à l'encyclopédie part vers Vikidia quand le jeu n'a pas la réponse (Wikipédia en indonésien, pour les adultes seulement). Cela s'éteint dans ⚙ → Réglages.
+
+## Développement
+
+`npm install --prefix app`, puis `node app/server.mjs` avec `DATA_DIR=./data` lance le jeu, `node tests/test.mjs` le contrôle. Le vocabulaire est dans `outils/voc.py`, les histoires dans `outils/scen.py` ; les scripts d'`outils/` ont servi à produire les voix, les tracés et le réseau qui lit les chiffres.
+
+Crédits et licences : [CREDITS.md](CREDITS.md).

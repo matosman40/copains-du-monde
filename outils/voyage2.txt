@@ -1,0 +1,135 @@
+eiffel|pont
+Elle a été construite par l'équipe de Gustave Eiffel en 1889.|Elle est toute en fer et tenue par des millions de rivets.|La nuit, elle scintille de milliers de lumières.
+Gustave Eiffel's team built it in 1889.|It is made of iron and held by millions of rivets.|At night, it sparkles with thousands of lights.
+Menara ini dibangun tim Gustave Eiffel pada tahun 1889.|Menara ini dari besi dan disatukan jutaan paku keling.|Pada malam hari ribuan lampunya berkelap-kelip.
+La construyó el equipo de Gustave Eiffel en 1889.|Es de hierro y la sujetan millones de remaches.|Por la noche brilla con miles de luces.
+stmichel|maree,mouton
+À marée haute, le mont devient presque une île.|Tout en haut, il y a une abbaye vieille de mille ans.|Des moutons broutent l'herbe salée autour.
+At high tide, the mount almost becomes an island.|At the top, there is an abbey a thousand years old.|Sheep eat the salty grass around it.
+Saat air pasang, bukit ini hampir menjadi pulau.|Di puncaknya ada biara berumur seribu tahun.|Domba makan rumput asin di sekitarnya.
+Con la marea alta, el monte casi es una isla.|Arriba hay una abadía de mil años.|Las ovejas comen la hierba salada de alrededor.
+chambord|foret,cheval
+Le roi François premier l'a fait construire pour la chasse.|Il a plus de 400 pièces et près de 300 cheminées.|Dans son grand escalier, deux personnes peuvent monter sans se croiser.
+King Francis the First had it built for hunting.|It has more than 400 rooms and nearly 300 fireplaces.|On its great staircase, two people can climb without meeting.
+Raja Prancis membangunnya untuk berburu.|Ada lebih dari 400 ruangan dan hampir 300 perapian.|Di tangga besarnya, dua orang bisa naik tanpa bertemu.
+El rey Francisco primero lo mandó construir para cazar.|Tiene más de 400 salas y casi 300 chimeneas.|En su gran escalera, dos personas suben sin cruzarse.
+lavande|abeille,miel,parfum
+La lavande fleurit en été, en Provence.|Les abeilles en font un miel délicieux.|On en fait du parfum et du savon.
+Lavender blooms in summer, in Provence.|Bees make delicious honey from it.|It is used for perfume and soap.
+Lavender mekar pada musim panas di Provence.|Lebah membuat madu lezat dari bunganya.|Lavender dipakai untuk parfum dan sabun.
+La lavanda florece en verano, en Provenza.|Las abejas hacen con ella una miel deliciosa.|Se usa para hacer perfume y jabón.
+montblanc|montagne,neige
+C'est la plus haute montagne des Alpes.|Il mesure plus de 4 800 mètres.|En haut, il y a de la neige même en été.
+It is the highest mountain in the Alps.|It is more than 4,800 metres high.|There is snow at the top, even in summer.
+Ini gunung tertinggi di Pegunungan Alpen.|Tingginya lebih dari 4.800 meter.|Di puncaknya ada salju, bahkan pada musim panas.
+Es la montaña más alta de los Alpes.|Mide más de 4800 metros.|Arriba hay nieve incluso en verano.
+borobudur|volcan,riz
+C'est le plus grand temple bouddhiste du monde.|Il a plus de mille ans.|Ses cloches de pierre cachent des statues de Bouddha.
+It is the biggest Buddhist temple in the world.|It is more than a thousand years old.|Its stone bells hide statues of Buddha.
+Borobudur adalah candi Buddha terbesar di dunia.|Umurnya lebih dari seribu tahun.|Di dalam stupanya ada patung Buddha.
+Es el templo budista más grande del mundo.|Tiene más de mil años.|Sus campanas de piedra esconden estatuas de Buda.
+rizieres|riz,eau,grenouille
+Les rizières sont comme de grands escaliers.|L'eau descend doucement d'un étage à l'autre.|Les canards y mangent les insectes et aident les fermiers.
+Rice terraces look like giant stairs.|Water flows gently from one step to the next.|Ducks eat the insects there and help the farmers.
+Sawah ini seperti tangga raksasa.|Airnya mengalir perlahan dari atas ke bawah.|Bebek makan serangga di sana dan membantu petani.
+Los arrozales son como grandes escaleras.|El agua baja despacio de un escalón a otro.|Los patos comen los insectos y ayudan a los granjeros.
+bromo|volcan,cheval
+Le Bromo fume encore aujourd'hui.|Autour de lui, il y a une mer de sable gris.|On peut s'approcher à cheval, au lever du soleil.
+Bromo still smokes today.|Around it, there is a sea of grey sand.|You can get close on horseback at sunrise.
+Gunung Bromo masih berasap sampai sekarang.|Di sekitarnya ada lautan pasir abu-abu.|Kita bisa mendekat dengan kuda saat matahari terbit.
+El Bromo todavía echa humo.|A su alrededor hay un mar de arena gris.|Se puede ir a caballo al amanecer.
+komodo|crocodile,serpent
+C'est le plus grand lézard du monde.|Il peut mesurer trois mètres de long.|Il sent les odeurs avec sa langue, comme le serpent.
+It is the biggest lizard in the world.|It can be three metres long.|It smells with its tongue, like a snake.
+Komodo adalah kadal terbesar di dunia.|Panjangnya bisa tiga meter.|Komodo mencium bau dengan lidahnya, seperti ular.
+Es el lagarto más grande del mundo.|Puede medir tres metros.|Huele con la lengua, como la serpiente.
+ampat|corail,poissonclown,tortuemer
+Il y a des centaines de petites îles vertes.|Sous l'eau, on trouve plus de mille sortes de poissons.|C'est un des plus beaux récifs de corail du monde.
+There are hundreds of small green islands.|Under water, there are more than a thousand kinds of fish.|It is one of the most beautiful coral reefs in the world.
+Ada ratusan pulau kecil yang hijau.|Di bawah airnya ada lebih dari seribu jenis ikan.|Ini salah satu terumbu karang terindah di dunia.
+Hay cientos de islitas verdes.|Bajo el agua hay más de mil clases de peces.|Es uno de los arrecifes de coral más bonitos del mundo.
+sagrada|arbre
+L'architecte Antoni Gaudí l'a imaginée.|On la construit depuis plus de cent quarante ans.|Dedans, les colonnes ressemblent à des arbres.
+The architect Antoni Gaudí imagined it.|People have been building it for more than one hundred and forty years.|Inside, the columns look like trees.
+Arsitek Antoni Gaudí yang merancangnya.|Pembangunannya sudah lebih dari seratus empat puluh tahun.|Tiang di dalamnya mirip pohon.
+La imaginó el arquitecto Antoni Gaudí.|Se construye desde hace más de ciento cuarenta años.|Dentro, las columnas parecen árboles.
+alhambra|eau,lion
+Des rois y vivaient il y a plus de six cents ans.|Une fontaine y est portée par douze lions de pierre.|L'eau coule partout dans ses jardins.
+Kings lived there more than six hundred years ago.|It has a fountain held by twelve stone lions.|Water flows all through its gardens.
+Raja-raja tinggal di sini lebih dari enam ratus tahun lalu.|Ada air mancur dengan dua belas singa batu.|Air mengalir di seluruh tamannya.
+Allí vivían reyes hace más de seiscientos años.|Tiene una fuente con doce leones de piedra.|El agua corre por todos sus jardines.
+moulins|vent,ble,eolienne
+Le vent faisait tourner leurs ailes.|Dedans, de grosses pierres écrasaient le blé.|Dans un livre célèbre, Don Quichotte les prend pour des géants !
+The wind turned their sails.|Inside, big stones crushed the wheat.|In a famous book, Don Quixote thinks they are giants!
+Angin memutar baling-balingnya.|Di dalamnya, batu besar menggiling gandum.|Dalam buku terkenal, Don Quixote mengira kincir ini raksasa!
+El viento movía sus aspas.|Dentro, unas piedras grandes molían el trigo.|En un libro famoso, ¡don Quijote cree que son gigantes!
+sevilla|bateau
+Elle a la forme d'un demi-cercle.|Un petit canal la traverse et on y fait de la barque.|Des bancs en carreaux colorés racontent les régions d'Espagne.
+It is shaped like a half circle.|A small canal runs through it, with rowing boats.|Benches with coloured tiles show the regions of Spain.
+Bentuknya setengah lingkaran.|Ada kanal kecil untuk naik perahu.|Bangku keramiknya bercerita tentang daerah-daerah Spanyol.
+Tiene forma de medio círculo.|La cruza un pequeño canal con barcas.|Sus bancos de azulejos cuentan las provincias de España.
+bigben|oreille
+Big Ben est en fait le nom de la grosse cloche.|Elle pèse plus de treize tonnes, comme deux éléphants.|La grande aiguille mesure plus de quatre mètres.
+Big Ben is really the name of the big bell.|It weighs more than thirteen tonnes, like two elephants.|The minute hand is more than four metres long.
+Big Ben sebenarnya nama loncengnya.|Beratnya lebih dari tiga belas ton, seperti dua gajah.|Jarum panjangnya lebih dari empat meter.
+Big Ben es en realidad el nombre de la campana.|Pesa más de trece toneladas, como dos elefantes.|La aguja grande mide más de cuatro metros.
+towerbridge|pont,bateau
+Le milieu du pont se lève en quelques minutes.|Il s'ouvre des centaines de fois par an.|Tout en haut, on marche sur un sol en verre.
+The middle of the bridge lifts in a few minutes.|It opens hundreds of times a year.|At the top, you can walk on a glass floor.
+Bagian tengah jembatan terangkat dalam beberapa menit.|Jembatan ini dibuka ratusan kali setahun.|Di atasnya ada lantai kaca.
+La parte central se levanta en pocos minutos.|Se abre cientos de veces al año.|Arriba se camina sobre un suelo de cristal.
+bus|train,velo
+En haut, on voit toute la ville.|En Angleterre, on roule à gauche.|Les premiers bus de Londres étaient tirés par des chevaux.
+From the top, you can see the whole city.|In England, people drive on the left.|The first London buses were pulled by horses.
+Dari lantai atas, kita bisa melihat kota.|Di Inggris, kendaraan berjalan di kiri, seperti di Indonesia.|Bus pertama di London ditarik kuda.
+Desde arriba se ve toda la ciudad.|En Inglaterra se conduce por la izquierda.|Los primeros autobuses de Londres los tiraban caballos.
+stonehenge|soleil,mammouth
+Ces pierres sont là depuis plus de quatre mille ans.|Les plus grosses pèsent plus lourd que quatre éléphants.|Le premier jour de l'été, le soleil se lève juste en face.
+These stones have been there for more than four thousand years.|The biggest weigh more than four elephants.|On the first day of summer, the sun rises right in line with them.
+Batu ini sudah ada lebih dari empat ribu tahun.|Yang terbesar lebih berat dari empat gajah.|Pada hari pertama musim panas, matahari terbit tepat di depannya.
+Estas piedras llevan allí más de cuatro mil años.|Las más grandes pesan más que cuatro elefantes.|El primer día del verano, el sol sale justo enfrente.
+liberty|bateau,eiffel
+C'est un cadeau de la France aux États-Unis.|Elle est arrivée en bateau, en 350 morceaux.|Elle est verte parce que son cuivre a changé de couleur.
+It was a gift from France to the United States.|It arrived by boat, in 350 pieces.|It is green because its copper changed colour.
+Patung ini hadiah dari Prancis untuk Amerika Serikat.|Patung ini datang dengan kapal dalam 350 potong.|Warnanya hijau karena tembaganya berubah warna.
+Es un regalo de Francia a los Estados Unidos.|Llegó en barco, en 350 piezas.|Es verde porque su cobre cambió de color.
+canyon|riviere,aigle
+C'est une rivière, le Colorado, qui l'a creusé.|Elle a mis des millions d'années.|Il est si profond qu'on pourrait y cacher cinq tours Eiffel l'une sur l'autre.
+A river, the Colorado, carved it.|It took millions of years.|It is so deep that five Eiffel Towers could stand on top of each other in it.
+Sungai Colorado yang mengukirnya.|Butuh jutaan tahun.|Dalamnya cukup untuk lima Menara Eiffel yang ditumpuk.
+Lo excavó un río, el Colorado.|Tardó millones de años.|Es tan profundo que cabrían cinco torres Eiffel una sobre otra.
+goldengate|pont,nuage
+Il est orange pour qu'on le voie dans le brouillard.|De gros câbles d'acier le tiennent.|On met presque une heure pour le traverser à pied.
+It is orange so that people can see it in the fog.|Big steel cables hold it up.|It takes almost an hour to walk across.
+Warnanya oranye agar terlihat dalam kabut.|Kabel baja besar menahannya.|Butuh hampir satu jam untuk menyeberang dengan berjalan kaki.
+Es naranja para que se vea en la niebla.|Lo sujetan grandes cables de acero.|Se tarda casi una hora en cruzarlo a pie.
+yellowstone|volcan,microbe,loup
+L'eau est chaude parce qu'il y a un volcan dessous.|Ses couleurs viennent de microbes minuscules.|Dans ce parc vivent des ours, des loups et des bisons.
+The water is hot because there is a volcano below.|Its colours come from tiny microbes.|Bears, wolves and bison live in this park.
+Airnya panas karena ada gunung berapi di bawahnya.|Warnanya berasal dari mikroba kecil.|Beruang, serigala, dan bison hidup di taman ini.
+El agua está caliente porque debajo hay un volcán.|Sus colores vienen de microbios diminutos.|En este parque viven osos, lobos y bisontes.
+@fr|fromage,pain,train
+La capitale de la France est Paris.|On y mange du pain, du fromage et des crêpes.|Le coq est son animal.|Pour dire merci, on dit : merci !
+The capital of France is Paris.|People eat bread, cheese and pancakes there.|The rooster is its animal.|To say thank you, people say: merci!
+Ibu kota Prancis adalah Paris.|Orang Prancis makan roti, keju, dan krep.|Hewan lambangnya adalah ayam jantan.|Terima kasih dalam bahasa Prancis adalah merci!
+La capital de Francia es París.|Allí se come pan, queso y crepes.|El gallo es su animal.|Para dar las gracias se dice: merci.
+@id|riz,volcan,orangoutan
+L'Indonésie a plus de dix-sept mille îles.|Sa plus grande ville est Jakarta.|On y mange du riz, comme le nasi goreng.|Pour dire merci, on dit : terima kasih !
+Indonesia has more than seventeen thousand islands.|Its biggest city is Jakarta.|People eat rice there, like nasi goreng.|To say thank you, people say: terima kasih!
+Indonesia punya lebih dari tujuh belas ribu pulau.|Kota terbesarnya adalah Jakarta.|Makanan kita antara lain nasi goreng.|Kita mengucapkan: terima kasih!
+Indonesia tiene más de diecisiete mil islas.|Su ciudad más grande es Yakarta.|Allí se come arroz, como el nasi goreng.|Para dar las gracias se dice: terima kasih.
+@es|tomate,soleil
+La capitale de l'Espagne est Madrid.|On y mange de la paella et des churros.|On y danse le flamenco.|Pour dire merci, on dit : gracias !
+The capital of Spain is Madrid.|People eat paella and churros there.|They dance the flamenco.|To say thank you, people say: gracias!
+Ibu kota Spanyol adalah Madrid.|Di sana orang makan paella dan churros.|Tarian terkenalnya adalah flamenco.|Terima kasih dalam bahasa Spanyol adalah gracias!
+La capital de España es Madrid.|Allí se come paella y churros.|Se baila flamenco.|Para dar las gracias decimos: ¡gracias!
+@gb|pluie,mouton
+La capitale de l'Angleterre est Londres.|On y boit beaucoup de thé avec du lait.|Le roi habite au palais de Buckingham, à Londres.|Pour dire merci, on dit : thank you !
+The capital of England is London.|People drink lots of tea with milk.|Buckingham Palace, in London, is the home of the king.|To say thank you, we say: thank you!
+Ibu kota Inggris adalah London.|Orang Inggris suka minum teh dengan susu.|Istana Buckingham di London adalah istana raja.|Terima kasih dalam bahasa Inggris adalah thank you!
+La capital de Inglaterra es Londres.|Allí se bebe mucho té con leche.|El palacio de Buckingham, en Londres, es el palacio del rey.|Para dar las gracias se dice: thank you.
+@us|fusee,aigle
+La capitale des États-Unis est Washington.|Le pays est immense : il a cinquante États.|Son oiseau est un aigle à tête blanche.|Des fusées y décollent pour l'espace.
+The capital of the United States is Washington.|The country is huge: it has fifty states.|Its bird is an eagle with a white head.|Rockets take off from there into space.
+Ibu kota Amerika Serikat adalah Washington.|Negaranya sangat luas dan punya lima puluh negara bagian.|Burung lambangnya adalah elang kepala putih.|Dari sana roket terbang ke angkasa.
+La capital de los Estados Unidos es Washington.|El país es enorme: tiene cincuenta estados.|Su ave es un águila de cabeza blanca.|Desde allí despegan cohetes al espacio.

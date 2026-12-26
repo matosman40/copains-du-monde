@@ -1,0 +1,50 @@
+lion|El león vive en familia con las leonas y las crías.|Las leonas cazan juntas.|Su rugido se oye desde muy lejos.
+elephant|Es el animal más grande de la tierra firme.|Bebe y se ducha con la trompa.|Sus grandes orejas le ayudan a refrescarse.
+girafe|Es el animal más alto del mundo.|Come las hojas de lo más alto de los árboles.|Su lengua es muy larga y casi negra.
+orangoutan|Vive en los árboles, en Indonesia y en Malasia.|Su nombre quiere decir hombre del bosque.|Cada noche se hace una cama nueva de hojas.
+panda|El panda vive en China, en las montañas.|Come bambú casi todo el día.|Al nacer, la cría es pequeñita y rosa.
+kangourou|El canguro vive en Australia.|Se mueve dando grandes saltos.|La cría crece en la bolsa de su mamá.
+ourspolaire|El oso polar vive en el frío, sobre el hielo.|Su pelo parece blanco, pero su piel es negra.|Nada muy bien.
+herisson|El erizo tiene miles de púas en la espalda.|Si tiene miedo, se hace una bola.|En invierno duerme durante meses.
+manchot|Es un ave, pero no vuela.|Nada muy rápido bajo el agua.|El papá calienta el huevo sobre sus patas.
+hibou|El búho se despierta cuando es de noche.|Puede girar la cabeza casi hasta atrás.|Vuela sin hacer ruido.
+flamant|Es rosa gracias a lo que come.|A menudo duerme sobre una sola pata.|La cría del flamenco es gris.
+paon|El pavo real macho tiene una cola de plumas muy larga.|La abre como un abanico para gustar a la hembra.|Las manchas de sus plumas parecen ojos.
+autruche|Es el ave más grande del mundo.|No vuela, pero corre muy rápido.|Pone los huevos más grandes de todas las aves.
+perroquet|El loro tiene plumas de muchos colores.|Puede imitar palabras.|Su pico fuerte rompe las semillas duras.
+colibri|El colibrí es un ave diminuta.|Puede volar sin moverse del sitio, como un helicóptero.|Bebe el néctar de las flores.
+canard|Sus plumas no se mojan en el agua.|Sus patas le ayudan a nadar.|Los patitos siguen a su mamá en fila.
+trex|El tiranosaurio comía carne.|Tenía dientes grandes y brazos muy pequeños.|Caminaba sobre dos patas.
+triceratops|El triceratops tenía tres cuernos en la cabeza.|Comía plantas.|Un gran escudo de hueso protegía su cuello.
+diplodocus|Su cuello y su cola eran enormes.|Era más largo que dos autobuses.|Comía hojas sin masticarlas.
+stegosaure|Tenía grandes placas en la espalda.|Su cola tenía pinchos para defenderse.|Comía plantas.
+velociraptor|El velociraptor tenía plumas.|Era más o menos del tamaño de un pavo.|Tenía una garra curva en cada pie.
+ankylosaure|Su espalda estaba cubierta con una armadura de hueso.|Al final de la cola tenía una gran maza.|Comía plantas.
+pteranodon|Volaba en la época de los dinosaurios.|No era un dinosaurio, sino un primo.|Atrapaba peces con su largo pico.
+fossile|Un fósil es la huella de un ser vivo muy antiguo.|Un hueso enterrado puede volverse duro como la piedra.|Gracias a los fósiles conocemos a los dinosaurios.
+tournesol|Cuando es joven, se gira hacia el sol.|En el centro hay cientos de semillas.|Puede ser más alto que una persona mayor.
+cactus|El cactus vive en el desierto, donde llueve muy poco.|Guarda agua en su tallo.|Sus pinchos lo protegen de los animales.
+arbre|Sus raíces beben el agua de la tierra.|Sus hojas usan la luz del sol.|Es la casa de muchos animales.
+rafflesia|Es la flor más grande del mundo.|Crece en los bosques de Indonesia.|Huele muy mal, y eso atrae a las moscas.
+dionee|Es una planta que come insectos.|Cuando una mosca se posa, la trampa se cierra.|Se cierra al tocar sus pelitos.
+graine|Una semilla pequeña guarda una futura planta.|Con agua y un poco de calor, germina.|La raíz sale primero.
+bambou|El bambú crece muy, muy rápido.|Es una hierba gigante, no un árbol.|Con él se hacen casas e instrumentos de música.
+champignon|La seta no es una planta ni un animal.|Le gustan los lugares húmedos, como el bosque.|Algunas son venenosas: no las toques sin un adulto.
+baleine|Es el animal más grande del mundo.|Come camarones diminutos.|Sube a la superficie para respirar.
+requin|El tiburón es un pez.|Cuando pierde un diente, le sale otro.|Huele las cosas desde muy lejos.
+pieuvre|El pulpo tiene ocho brazos y tres corazones.|Cambia de color para esconderse.|Es muy listo.
+tortuemer|Nada con patas en forma de remos.|Pone sus huevos en la arena de la playa.|Las crías corren rápido hacia el mar.
+poissonclown|Vive en una anémona, un animal que pica.|La anémona lo protege.|Vive en mares cálidos, como en Indonesia.
+hippocampe|El caballito de mar es un pez pequeñito.|Se agarra a las algas con la cola.|Es el papá quien lleva a las crías en la barriga.
+papillon|Antes de ser mariposa, era una oruga.|La oruga se transforma en su crisálida.|Prueba las flores con las patas.
+abeille|La abeja hace la miel.|Va de flor en flor y ayuda a crecer a las frutas.|Baila para enseñar dónde están las flores.
+coccinelle|La mariquita come los pulgones de las plantas.|Sus alas están escondidas bajo el caparazón rojo.|Sus puntos no dicen su edad.
+fourmi|Muchísimas hormigas viven juntas, con una reina.|Una hormiga lleva cosas más pesadas que ella.|Dejan un olor para encontrar el camino.
+araignee|La araña tiene ocho patas: no es un insecto.|Muchas arañas tejen una tela.|La tela atrapa mosquitos.
+escargot|El caracol lleva su casa en la espalda.|Sus ojos están en la punta de sus largos cuernos.|Se desliza sobre su baba.
+soleil|El Sol es una estrella.|Es mucho más grande que la Tierra.|Nos da luz y calor. Nunca lo mires de frente.
+lune|La Luna gira alrededor de la Tierra.|Brilla porque el Sol la ilumina.|Unos astronautas caminaron sobre ella.
+terre|La Tierra es el planeta donde vivimos.|Es redonda como una pelota.|El mar cubre la mayor parte de la Tierra.
+saturne|Saturno es un planeta gigante.|Tiene grandes anillos de hielo y roca.|Muchas lunas giran a su alrededor.
+volcan|Un volcán es una montaña de la que puede salir lava.|La lava es roca fundida, muy caliente.|Hay muchos volcanes en Indonesia.
+arcenciel|Aparece cuando hay sol y lluvia.|Las gotas de agua separan la luz en colores.|Para verlo, el sol tiene que estar detrás de ti.

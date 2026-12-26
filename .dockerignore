@@ -1,0 +1,6 @@
+.git
+docs
+outils
+tests
+Apps
+**/node_modules
