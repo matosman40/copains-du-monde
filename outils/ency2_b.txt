@@ -24,7 +24,7 @@ Ses feuilles flottent sur l'eau.|Ses racines sont dans la vase, tout au fond.|Ce
 Its leaves float on the water.|Its roots are in the mud, at the bottom.|Some giant water lilies can carry a small child.
 Daunnya mengapung di atas air.|Akarnya ada di lumpur, di dasar kolam.|Daun teratai raksasa bisa menahan anak kecil.
 Sus hojas flotan en el agua.|Sus raíces están en el barro del fondo.|Algunos nenúfares gigantes pueden sostener a un niño pequeño.
-cocotier|🌴|Coconut|le cocotier|the coconut tree|pohon kelapa|el cocotero|vague,graine,riz
+cocotier|🌴|Arecaceae\|Coconut production in Kerala|le cocotier|the coconut tree|pohon kelapa|el cocotero|vague,graine,riz
 Le cocotier pousse au bord des mers chaudes.|La noix de coco flotte et voyage sur la mer.|En Indonésie, on cuisine avec son lait.
 The coconut tree grows near warm seas.|A coconut floats and travels on the sea.|In Indonesia, people cook with its milk.
 Pohon kelapa tumbuh di tepi laut yang hangat.|Kelapa bisa mengapung dan terbawa laut.|Di Indonesia, kita memasak dengan santannya.
@@ -34,7 +34,7 @@ La forêt est la maison de beaucoup d'animaux.|Ses arbres gardent l'air plus fra
 The forest is home to many animals.|Its trees keep the air cooler.|We walk softly there and leave nothing behind.
 Hutan adalah rumah bagi banyak hewan.|Pohon-pohonnya membuat udara lebih sejuk.|Berjalanlah pelan dan jangan membuang sampah.
 El bosque es la casa de muchos animales.|Sus árboles mantienen el aire más fresco.|Caminamos despacio y no dejamos nada en el suelo.
-parfum|🧴|Perfume|le parfum|the perfume|parfum|el perfume|rose,abeille
+parfum|🧴|Eau de Cologne\|Perfumer\|Lavender oil|le parfum|the perfume|parfum|el perfume|rose,abeille
 Le parfum sent bon grâce aux fleurs, aux fruits ou au bois.|On fait chauffer des fleurs pour en garder l'odeur.|Notre nez peut reconnaître des milliers d'odeurs.
 Perfume smells nice thanks to flowers, fruit or wood.|Flowers are heated to keep their smell.|Our nose can recognise thousands of smells.
 Parfum harum berkat bunga, buah, atau kayu.|Bunga dipanaskan untuk diambil wanginya.|Hidung kita bisa mengenali ribuan bau.
@@ -136,7 +136,7 @@ Un adulte a 206 os.|Les os tiennent ton corps debout et le protègent.|Un os cas
 An adult has 206 bones.|Bones hold your body up and protect it.|A broken bone can heal, with a cast and some time.
 Orang dewasa punya 206 tulang.|Tulang menegakkan dan melindungi tubuhmu.|Tulang yang patah bisa sembuh dengan gips dan waktu.
 Un adulto tiene 206 huesos.|Los huesos sostienen tu cuerpo y lo protegen.|Un hueso roto puede curarse con una escayola y tiempo.
-muscle|💪|Muscle|le muscle|the muscle|otot|el músculo|squelette,coeur
+muscle|💪|Biceps\|Bodybuilding|le muscle|the muscle|otot|el músculo|squelette,coeur
 Tes muscles tirent sur les os pour te faire bouger.|Tu en as plus de six cents.|Même pour sourire, tu utilises des muscles.
 Your muscles pull on your bones to make you move.|You have more than six hundred.|Even to smile, you use muscles.
 Ototmu menarik tulang agar kamu bisa bergerak.|Kamu punya lebih dari enam ratus otot.|Untuk tersenyum pun kamu memakai otot.
@@ -161,23 +161,23 @@ Les microbes sont si petits qu'on ne les voit pas.|Certains rendent malade, d'au
 Microbes are so small that we cannot see them.|Some make us ill, others are useful.|Washing our hands with soap removes many of them.
 Mikroba sangat kecil sampai tidak terlihat.|Ada yang membuat sakit, ada juga yang berguna.|Mencuci tangan dengan sabun menghilangkan banyak mikroba.
 Los microbios son tan pequeños que no se ven.|Algunos nos ponen enfermos y otros son útiles.|Lavarse las manos con jabón quita muchos.
-sommeil|😴|Sleep|le sommeil|the sleep|tidur|el sueño|lune,cerveau,koala
+sommeil|😴|Nap\|Cat behavior|le sommeil|the sleep|tidur|el sueño|lune,cerveau,koala
 Quand tu dors, ton corps grandit et se repose.|Ton cerveau range tout ce que tu as appris.|Les enfants ont besoin de plus de sommeil que les adultes.
 When you sleep, your body grows and rests.|Your brain sorts what you have learned.|Children need more sleep than adults.
 Saat kamu tidur, tubuhmu tumbuh dan beristirahat.|Otakmu merapikan semua yang kamu pelajari.|Anak-anak butuh tidur lebih lama dari orang dewasa.
 Cuando duermes, tu cuerpo crece y descansa.|Tu cerebro ordena lo que has aprendido.|Los niños necesitan dormir más que los adultos.
 #temps
-eau|💧|Water|l'eau|the water|air|el agua|pluie,nuage,neige,riviere
+eau|💧|Drop (liquid)\|Splash (fluid mechanics)|l'eau|the water|air|el agua|pluie,nuage,neige,riviere
 L'eau peut être liquide, en glace ou en vapeur.|Elle monte dans le ciel, devient nuage, puis retombe en pluie.|Tous les êtres vivants en ont besoin.
 Water can be liquid, ice or vapour.|It rises into the sky, becomes a cloud, then falls as rain.|All living things need it.
 Air bisa cair, menjadi es, atau uap.|Air naik ke langit, menjadi awan, lalu turun sebagai hujan.|Semua makhluk hidup membutuhkannya.
 El agua puede ser líquida, hielo o vapor.|Sube al cielo, se hace nube y vuelve a caer como lluvia.|Todos los seres vivos la necesitan.
-nuage|☁|Cloud|le nuage|the cloud|awan|la nube|pluie,eau,orage
+nuage|☁|Cumulus cloud\|Cumulus|le nuage|the cloud|awan|la nube|pluie,eau,orage
 Un nuage est fait de toutes petites gouttes d'eau.|Quand elles deviennent trop lourdes, il pleut.|Le brouillard est un nuage posé par terre.
 A cloud is made of tiny drops of water.|When they get too heavy, it rains.|Fog is a cloud that sits on the ground.
 Awan terbuat dari tetes air yang sangat kecil.|Kalau terlalu berat, turunlah hujan.|Kabut adalah awan yang ada di dekat tanah.
 Una nube está hecha de gotitas de agua.|Cuando pesan demasiado, llueve.|La niebla es una nube a ras de suelo.
-pluie|🌧|Rain|la pluie|the rain|hujan|la lluvia|nuage,arcenciel,riviere,graine
+pluie|🌧|Umbrella\|Drizzle|la pluie|the rain|hujan|la lluvia|nuage,arcenciel,riviere,graine
 La pluie tombe des nuages.|Elle arrose les plantes et remplit les rivières.|Après la pluie, cherche les escargots !
 Rain falls from the clouds.|It waters the plants and fills the rivers.|After the rain, look for snails!
 Hujan turun dari awan.|Hujan menyiram tanaman dan mengisi sungai.|Setelah hujan, carilah siput!
@@ -264,7 +264,7 @@ A mountain takes millions of years to grow.|At the top, it is colder and there i
 Gunung tumbuh selama jutaan tahun.|Di puncaknya lebih dingin, kadang bersalju.|Yang tertinggi di dunia bernama Everest.
 Una montaña tarda millones de años en crecer.|Arriba hace más frío y hay nieve.|La más alta del mundo se llama Everest.
 #engins
-train|🚄|TGV|le train|the train|kereta api|el tren|pont,electricite,avion
+train|🚄|TGV Duplex\|TGV M|le train|the train|kereta api|el tren|pont,electricite,avion
 Le train roule sur des rails.|Les premiers avançaient grâce à la vapeur.|Le TGV français roule à 300 kilomètres à l'heure, parfois plus.
 Trains run on rails.|The first ones were powered by steam.|The French TGV runs at 300 kilometres an hour, sometimes more.
 Kereta api berjalan di atas rel.|Kereta pertama digerakkan oleh uap.|TGV di Prancis melaju 300 kilometer per jam, bahkan lebih.
@@ -304,7 +304,7 @@ Il transporte de l'eau, des tuyaux et une grande échelle.|Sa sirène dit : lais
 It carries water, hoses and a long ladder.|Its siren says: let me through!|In Europe, you call 112 for help.
 Mobil ini membawa air, selang, dan tangga panjang.|Sirenenya berkata: beri jalan!|Di Indonesia, nomor pemadam kebakaran adalah 113.
 Lleva agua, mangueras y una escalera larga.|Su sirena dice: ¡dejadme pasar!|En Europa, para pedir ayuda, se llama al 112.
-pont|🌉|Millau Viaduct|le pont|the bridge|jembatan|el puente|train,riviere
+pont|🌉|Viaduct\|Pont du Gard|le pont|the bridge|jembatan|el puente|train,riviere
 Le pont permet de passer au-dessus d'une rivière ou d'une route.|Celui de Millau, en France, est plus haut que la tour Eiffel.|Certains ponts s'ouvrent pour les bateaux.
 A bridge lets us cross over a river or a road.|The one in Millau, France, is taller than the Eiffel Tower.|Some bridges open for boats.
 Jembatan membantu kita menyeberangi sungai atau jalan.|Jembatan Millau di Prancis lebih tinggi dari Menara Eiffel.|Ada jembatan yang bisa terbuka untuk kapal.

@@ -105,7 +105,7 @@ La poule pond des œufs.|Elle gratte la terre pour trouver des graines et des ve
 The hen lays eggs.|She scratches the ground to find seeds and worms.|Like all birds, she is a cousin of the dinosaurs!
 Ayam betina bertelur.|Ia mengais tanah untuk mencari biji dan cacing.|Seperti semua burung, ayam adalah kerabat dinosaurus!
 La gallina pone huevos.|Rasca la tierra para encontrar semillas y gusanos.|Como todas las aves, ¡es prima de los dinosaurios!
-oeuf|🥚|Egg|l'œuf|the egg|telur|el huevo|poule,nid,serpent
+oeuf|🥚|Egg as food\|Chicken egg|l'œuf|the egg|telur|el huevo|poule,nid,serpent
 Dedans, il y a du blanc et un jaune.|Si la poule le couve trois semaines, un poussin peut naître.|Les serpents et les tortues pondent aussi des œufs.
 Inside, there is a white and a yolk.|If the hen keeps it warm for three weeks, a chick can hatch.|Snakes and turtles lay eggs too.
 Di dalamnya ada putih telur dan kuning telur.|Kalau dierami tiga minggu, anak ayam bisa menetas.|Ular dan kura-kura juga bertelur.
@@ -197,7 +197,7 @@ Le nid protège les œufs et les bébés oiseaux.|Il est fait de brindilles, d'h
 A nest protects the eggs and baby birds.|It is made of twigs, grass, feathers or mud.|We never touch a nest: the parents come back.
 Sarang melindungi telur dan anak burung.|Sarang dibuat dari ranting, rumput, bulu, atau lumpur.|Jangan menyentuh sarang, induknya akan kembali.
 El nido protege los huevos y a los pajaritos.|Está hecho de ramitas, hierba, plumas o barro.|Nunca se toca un nido: los padres vuelven.
-plume|🪶|Feather|la plume|the feather|bulu burung|la pluma|paon,manchot,nid
+plume|🪶|Flight feather\|Down feather|la plume|the feather|bulu burung|la pluma|paon,manchot,nid
 Seuls les oiseaux d'aujourd'hui ont des plumes.|Elles servent à voler et à garder la chaleur.|Autrefois, on écrivait avec une plume et de l'encre.
 Today, only birds have feathers.|Feathers help them to fly and to stay warm.|Long ago, people wrote with a feather and ink.
 Sekarang hanya burung yang punya bulu seperti ini.|Bulu dipakai untuk terbang dan menjaga kehangatan.|Dulu orang menulis dengan bulu dan tinta.
@@ -264,7 +264,7 @@ L'orque est le plus grand des dauphins.|Elle est noire et blanche.|Elle vit tout
 The orca is the biggest of the dolphins.|It is black and white.|Many orcas stay with their family all their life.
 Orca adalah lumba-lumba yang paling besar.|Warnanya hitam dan putih.|Orca hidup bersama keluarganya.
 La orca es el delfín más grande.|Es negra y blanca.|Muchas orcas viven siempre con su familia.
-maree|🏖|Tide|la marée|the tide|pasang surut|la marea|lune,crabe,vague
+maree|🏖|Tide pool\|Intertidal zone|la marée|the tide|pasang surut|la marea|lune,crabe,vague
 La mer monte et descend chaque jour.|C'est surtout la Lune qui attire l'eau.|À marée basse, on trouve des coquillages et des crabes.
 The sea goes up and down every day.|It is mostly the Moon that pulls the water.|At low tide, we find shells and crabs.
 Air laut naik dan turun setiap hari.|Terutama Bulan yang menarik air laut.|Saat surut, kita bisa menemukan kerang dan kepiting.
