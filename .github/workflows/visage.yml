@@ -1,0 +1,22 @@
+# Récupère une fois le modèle de suivi du visage (MediaPipe, Google, Apache 2.0) pour qu'il soit servi par la maison
+name: visage
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visage.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  modele:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p app/public/x
+          curl -fsSL --retry 5 -o app/public/x/visage.task https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+          ls -la app/public/x
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/public/x
+          git diff --cached --quiet || (git commit -m "Modèle de suivi du visage (MediaPipe)" && git pull --rebase && git push)
