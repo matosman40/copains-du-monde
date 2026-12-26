@@ -255,4 +255,6 @@ if __name__=='__main__':
         if not os.path.exists(p): es=es or eng('es'); a,sr=say(es,x['es']+'.',.86); save(a,sr,p)
         lire(f"k_{x['i']}",x['f'])
         print(x['i'],flush=True)
+    if PART:
+        for k,v in list(VOY.items())[PART[0]::PART[1]]: lire('y_'+k.replace('@','pays_'),v['f'])
     print('FINI')
