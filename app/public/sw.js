@@ -1,10 +1,10 @@
 // Cache : le jeu reste jouable sans réseau après une première visite
 const V = 'copains-__VERSION__';
-self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(['./', 'style.css', 'js/main.js', 'js/core.js', 'js/data.js', 'js/net.js', 'js/games.js', 'js/trace.js', 'js/digits.js', 'js/scene.js', 'js/parents.js']).catch(() => { }))); });
+self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(['./', 'style.css', 'js/main.js', 'js/core.js', 'js/data.js', 'js/net.js', 'js/games.js', 'js/trace.js', 'js/digits.js', 'js/scene.js', 'js/parents.js', 'js/story.js', 'js/puzzles.js', 'js/plus.js', 'js/code.js', 'js/voyage.js', 'js/fete.js', 'js/garden.js', 'js/studio.js']).catch(() => { }))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin || u.pathname.includes('/api/') || e.request.headers.has('range')) return;
-  const fixed = /\/(a|s|e|f)\//.test(u.pathname);
+  const fixed = /\/(a|s|e|f|p|v)\//.test(u.pathname);
   const net = () => fetch(e.request).then(r => { if (r.ok && r.status === 200) { const c = r.clone(); caches.open(V).then(x => x.put(u.pathname, c)); } return r; });
   e.respondWith(fixed ? caches.match(u.pathname).then(r => r || net()) : net().catch(() => caches.match(u.pathname).then(r => r || caches.match('./'))));
 });

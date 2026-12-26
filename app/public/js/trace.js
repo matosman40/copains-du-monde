@@ -1,5 +1,5 @@
 // Tracé guidé des lettres, chiffres et formes + case d'écriture libre
-import { h, D, setg, snd, burst, em, calm, eurl } from './core.js';
+import { dpr as ratio, h, D, setg, niv, P, snd, burst, em, calm, eurl } from './core.js';
 import { readDigit } from './digits.js';
 let penAt = 0; // dernier contact d'un stylet : la paume et les doigts sont alors ignorés
 export const accept = e => { if (e.pointerType === 'pen') { penAt = Date.now(); return true; } return !(setg('pen') && Date.now() - penAt < 45000 && e.pointerType === 'touch'); };
@@ -25,7 +25,7 @@ export function unlike(ink, model) {
 }
 function board(ctx, host, cls) {
   const cv = h('canvas.pad' + (cls ? '.' + cls : '')), g = cv.getContext('2d'); host.append(cv);
-  const o = { cv, g, W: 0, H: 0, onsize: null }; const fit = () => { const r = Math.min(2, devicePixelRatio || 1); o.W = cv.clientWidth; o.H = cv.clientHeight; if (!o.W) return; cv.width = o.W * r; cv.height = o.H * r; g.setTransform(r, 0, 0, r, 0, 0); g.lineCap = g.lineJoin = 'round'; o.onsize?.(); };
+  const o = { cv, g, W: 0, H: 0, onsize: null }; const fit = () => { const r = ratio(); o.W = cv.clientWidth; o.H = cv.clientHeight; if (!o.W) return; cv.width = o.W * r; cv.height = o.H * r; g.setTransform(r, 0, 0, r, 0, 0); g.lineCap = g.lineJoin = 'round'; o.onsize?.(); };
   const ro = new ResizeObserver(fit); ro.observe(cv); ctx.clean.push(() => ro.disconnect()); o.fit = fit; return o;
 }
 function pointers(cv, { down, move, up }) {
@@ -47,7 +47,9 @@ export function tracePad(ctx, host, name, mode = 1, { cursive = false, shape = f
   const lines = shape ? [] : cursive ? [50, 100] : [0, 100];
   B.onsize = () => { const pad = cursive ? 20 : 24; k = Math.min(B.W / (x1 - x0 + pad * 2.2), B.H / (y1 - y0 + pad * 2)); ox = B.W / 2 - (x0 + x1) / 2 * k; oy = B.H / 2 - (y0 + y1) / 2 * k; B.cv._m = { k, ox, oy, S: raw, mode, get si() { return si; } }; };
   const X = p => [p[0] * k + ox, p[1] * k + oy, p[2]], U = p => [(p[0] - ox) / k, (p[1] - oy) / k, p[2]];
-  const TH = cursive ? 13 : 19, tol = (mode === 1 ? 17 : 13) * (cursive ? .85 : 1);
+  // plus la lettre est connue, plus le chemin devient étroit et le jugement précis
+  const known = P()?.glyphs?.[(shape ? 'forme' : cursive ? 'min' : /^\d$/.test(name) ? 'num' : 'maj') + name]?.ok || 0, strict = Math.min(4, Math.floor(known / 3) + niv()); let offN = 0, onN = 0;
+  const TH = (cursive ? 13 : 19) * (1 - strict * .07), tol = (mode === 1 ? 17 : 13) * (cursive ? .85 : 1) * (1 - strict * .08);
   let done; const finished = new Promise(r => done = r);
   const path = (P, a = 0, b = P.length) => { g.beginPath(); for (let i = a; i < b; i++) { const q = X(P[i]); i === a ? g.moveTo(q[0], q[1]) : g.lineTo(q[0], q[1]); } g.stroke(); };
   function rainbow(P, n) { g.lineWidth = TH * k * .72; for (let i = 1; i <= n && i < P.length; i++) { g.strokeStyle = hue(i / P.length); path(P, i - 1, i + 1); } }
@@ -77,9 +79,9 @@ export function tracePad(ctx, host, name, mode = 1, { cursive = false, shape = f
   }
   const pencil = new Image(); pencil.src = eurl('✏') + ''; 
   const step = q => { // avance sur le chemin tant que le doigt en reste proche
-    if (si >= S.length) return; const P = S[si]; let m = -1; for (let j = pi; j <= Math.min(P.length - 1, pi + 8); j++) if (dist(q, P[j]) < tol) m = j;
+    if (si >= S.length) return; const P = S[si]; { let d = 1e9; for (let j = Math.max(0, pi - 3); j <= Math.min(P.length - 1, pi + 8); j++) d = Math.min(d, dist(q, P[j])); d < tol * .62 ? onN++ : offN++; } let m = -1; for (let j = pi; j <= Math.min(P.length - 1, pi + 8); j++) if (dist(q, P[j]) < tol) m = j;
     if (m > pi || (m >= 0 && P.length <= 4)) { pi = P.length <= 4 ? P.length - 1 : m; last = Date.now(); const s = X(P[pi]), r = B.cv.getBoundingClientRect(); if (Math.random() < .35) burst(r.left + s[0], r.top + s[1], 1, 'star', { v: 3, s: 8, d: .6 }); if (pi % 6 === 0) snd.tick(pi % 40); }
-    if (pi >= P.length - 2) { const s = X(P[P.length - 1]), r = B.cv.getBoundingClientRect(); burst(r.left + s[0], r.top + s[1], 10, 'dot'); snd.up(); si++; pi = 0; cur = null; last = Date.now(); if (si >= S.length) { over = true; setTimeout(() => done({ ok: true }), 350); } }
+    if (pi >= P.length - 2) { const s = X(P[P.length - 1]), r = B.cv.getBoundingClientRect(); burst(r.left + s[0], r.top + s[1], 10, 'dot'); snd.up(); si++; pi = 0; cur = null; last = Date.now(); if (si >= S.length) { over = true; { const r = onN / Math.max(1, onN + offN); setTimeout(() => done({ ok: true, q: r > .8 ? 3 : r > .55 ? 2 : 1 }), 350); } } }
   };
   pointers(B.cv, {
     down(p) { if (over) return; if (demo) { demo.stop = true; demo = null; } clearTimeout(idle); const u = U(p); if (mode === 3) { ink.push([u]); cur = u; } else { cur = u; step(u); } },
@@ -93,9 +95,9 @@ export function tracePad(ctx, host, name, mode = 1, { cursive = false, shape = f
   function judge() {
     if (!ctx.alive || !ink.length) return; const size = Math.max(...ink.flat().map(p => p[1])) - Math.min(...ink.flat().map(p => p[1])), wid = Math.max(...ink.flat().map(p => p[0])) - Math.min(...ink.flat().map(p => p[0]));
     if (Math.max(size, wid) < 18) { ink = []; return; }
-    const ok = looksLike(ink, name, shape);
-    if (ok) { over = true; flash = 1; snd.good(); setTimeout(() => done({ ok: tries === 0, tries }), 700); }
-    else { tries++; snd.no(); o.onfail?.(tries); setTimeout(() => { ink = []; if (tries >= 1) ghost = true; if (tries >= 3) { over = true; done({ ok: false, tries }); } }, 700); }
+    const ok = looksLike(ink, name, shape, strict), q = ok ? quality(ink, name, strict) : 0;
+    if (ok) { over = true; flash = 1; snd.good(); setTimeout(() => done({ ok: tries === 0, tries, q: Math.max(1, q - Math.min(1, tries)), sens: q.sens }), 700); }
+    else { tries++; snd.no(); o.onfail?.(tries); setTimeout(() => { ink = []; if (tries >= 1) ghost = true; if (tries >= 3) { over = true; done({ ok: false, tries, q: 1 }); } }, 700); }
   }
   const o = {
     finished, el: B.cv, onfail: null, lastMove: () => last,
@@ -104,18 +106,25 @@ export function tracePad(ctx, host, name, mode = 1, { cursive = false, shape = f
       for (let i = 0; i < S.length; i++) { const P = S[i]; me.i = i; for (me.p = 0; me.p < P.length; me.p += cursive ? 1.6 : 1.5) { me.p = Math.floor(me.p); await new Promise(r => setTimeout(r, 22)); if (me.stop || !ctx.alive) return; me.p += .5; } await new Promise(r => setTimeout(r, 240)); if (me.stop) return; }
       await new Promise(r => setTimeout(r, 350)); if (demo === me) demo = null; last = Date.now();
     },
-    clear() { ink = []; clearTimeout(idle); },
+    clear() { ink = []; clearTimeout(idle); }, check() { clearTimeout(idle); if (mode === 3 && !over) judge(); }, hasInk: () => mode === 3 && ink.length > 0,
   };
   B.fit(); requestAnimationFrame(draw); return o;
 }
 export const LIMIT = 9;
 /** l'écriture ressemble-t-elle au modèle, et à ce modèle plutôt qu'à une autre lettre ? */
-export function looksLike(ink, name, shape) {
+export function looksLike(ink, name, shape, strict = 0) {
+  const LIM = LIMIT - strict * .75;
   if (/^\d$/.test(name)) { const r = readDigit(ink); return r.d === +name || r.p[+name] > .3; }
-  const u = unlike(ink, glyph(name)); if (u > LIMIT) return false; if (shape) return true;
+  const u = unlike(ink, glyph(name)); if (u > LIM) return false; if (shape) return true;
   const set = name >= 'a' ? 'abcdefghijklmnopqrstuvwxyz' : 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'; let best = u, closer = 0;
   for (const c of set) if (c !== name) { const v = unlike(ink, D.G[c]); if (v < u) closer++; if (v < best) best = v; }
-  return closer === 0 || (closer === 1 && u < best * 1.3);
+  return closer === 0 || (strict < 2 && closer === 1 && u < best * 1.3);
+}
+/** 1 à 3 étoiles : forme, sens du tracé et nombre de traits */
+export function quality(ink, name, strict = 0) {
+  const M = glyph(name), u = unlike(ink, M), big = ink.filter(s => s.length > 3), box = S => { const p = S.flat(); return [Math.min(...p.map(q => q[0])), Math.min(...p.map(q => q[1])), Math.max(...p.map(q => q[0])), Math.max(...p.map(q => q[1]))]; }, nz = S => { const [a, b, c, d] = box(S), k = 100 / Math.max(c - a, d - b, 1); return S.map(s => s.map(p => [(p[0] - a) * k, (p[1] - b) * k])); }, A = nz(ink), B = nz(M);
+  let good = 0, tot = 0; for (const m of B) { const s = m[0], e = m[m.length - 1]; if (dist(s, e) < 18) continue; let best = null, bd = 1e9; for (const a of A) { const p = a[0], z = a[a.length - 1], f = dist(p, s) + dist(z, e), r = dist(p, e) + dist(z, s); if (Math.min(f, r) < bd) { bd = Math.min(f, r); best = f <= r; } } if (bd < 70) { tot++; if (best) good++; } }
+  const sens = !tot || good / tot > .6, q = (u < LIMIT * (.55 - strict * .04) ? 3 : u < LIMIT * .8 ? 2 : 1); return sens && big.length <= M.length + 1 ? q : Math.min(q, 2);
 }
 
 /** cases d'écriture libre pour les nombres ; renvoie ce qui a été lu */
@@ -125,7 +134,7 @@ export function numberBoxes(ctx, host, n) {
     const cell = h('div.nbox'); row.append(cell); const B = board(ctx, cell, 'num'), b = { ink: [], B, cell }; boxes.push(b);
     const redraw = () => { const g = B.g; g.clearRect(0, 0, B.W, B.H); g.strokeStyle = '#23344d'; g.fillStyle = '#23344d'; for (const s of b.ink) { if (s.length === 1) { g.beginPath(); g.arc(s[0][0], s[0][1], 6, 0, 7); g.fill(); } for (let j = 1; j < s.length; j++) inkLine(g, s[j - 1], s[j], Math.max(9, B.W * .055)); } };
     B.onsize = redraw; b.redraw = redraw;
-    pointers(B.cv, { down(p) { if (lock) return; clearTimeout(idle); b.ink.push([p]); cell.classList.add('wet'); redraw(); }, move(p) { if (lock || !b.ink.length) return; const s = b.ink[b.ink.length - 1]; if (dist(s[s.length - 1], p) > 1.5) { s.push(p); inkLine(Object.assign(B.g, { strokeStyle: '#23344d' }), s[s.length - 2], p, Math.max(9, B.W * .055)); } }, up() { if (lock) return; clearTimeout(idle); idle = setTimeout(check, 1150); } });
+    pointers(B.cv, { down(p) { if (lock) return; clearTimeout(idle); b.ink.push([p]); cell.classList.add('wet'); o.ongo?.(true); redraw(); }, move(p) { if (lock || !b.ink.length) return; const s = b.ink[b.ink.length - 1]; if (dist(s[s.length - 1], p) > 1.5) { s.push(p); inkLine(Object.assign(B.g, { strokeStyle: '#23344d' }), s[s.length - 2], p, Math.max(9, B.W * .055)); } }, up() { if (lock) return; clearTimeout(idle); idle = setTimeout(check, 1150); } });
     B.fit();
   }
   function check() {
@@ -134,8 +143,8 @@ export function numberBoxes(ctx, host, n) {
     lock = true; const r = resolve; resolve = null; r(boxes.map(b => readDigit(b.ink)));
   }
   const o = {
-    el: row, read: () => new Promise(r => { resolve = r; lock = false; }),
-    clear() { clearTimeout(idle); for (const b of boxes) { b.ink = []; b.redraw(); b.cell.classList.remove('wet'); } },
+    ongo: null, check, el: row, read: () => new Promise(r => { resolve = r; lock = false; }),
+    clear() { o.ongo?.(false); clearTimeout(idle); for (const b of boxes) { b.ink = []; b.redraw(); b.cell.classList.remove('wet'); } },
     show(v, cls) { String(v).padStart(n, ' ').split('').forEach((c, i) => { boxes[i].cell.append(h('b.typed' + (cls ? '.' + cls : ''), null, c)); boxes[i].B.cv.style.opacity = .12; }); },
     unshow() { row.querySelectorAll('.typed').forEach(e => e.remove()); boxes.forEach(b => b.B.cv.style.opacity = 1); },
   };

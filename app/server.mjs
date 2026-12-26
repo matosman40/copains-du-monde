@@ -1,5 +1,5 @@
 // Les Copains du Monde — petit serveur sans dépendance : fichiers du jeu, progrès des enfants, dessins, accès
-import http from 'node:http'; import https from 'node:https'; import fs from 'node:fs'; import fsp from 'node:fs/promises'; import path from 'node:path'; import { randomBytes, timingSafeEqual } from 'node:crypto'; import { execFileSync } from 'node:child_process'; import { fileURLToPath } from 'node:url';
+import http from 'node:http'; import https from 'node:https'; import fs from 'node:fs'; import fsp from 'node:fs/promises'; import path from 'node:path'; import { randomBytes, timingSafeEqual } from 'node:crypto'; import { execFileSync, fork } from 'node:child_process'; import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url)), PUB = path.join(HERE, 'public'), DATA = process.env.DATA_DIR || '/data', PORT = +(process.env.PORT || 8105), TLS = +(process.env.HTTPS_PORT || 8106);
 const OUT_HTTP = process.env.PUBLIC_HTTP || String(PORT), OUT_HTTPS = process.env.PUBLIC_HTTPS || '', METRICS = process.env.TUNNEL_METRICS || '', VERSION = process.env.BUILD_SHA?.slice(0, 12) || 'dev' + Date.now();
 const DES = path.join(DATA, 'dessins'), FILE = path.join(DATA, 'copains.json'), VOX = path.join(DATA, 'voix'); fs.mkdirSync(DES, { recursive: true }); fs.mkdirSync(VOX, { recursive: true });
@@ -20,6 +20,12 @@ const same = k => { const a = Buffer.from(String(k || '')), b = Buffer.from(S.ke
 async function tunnel() {
   if (!METRICS) return {}; try { const h = (await (await fetch(METRICS + '/quicktunnel', { signal: AbortSignal.timeout(3000) })).json()).hostname; if (/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(h)) return { tunnel: `https://${h}/?k=${S.key}` }; return { tunnelError: 'Le lien sécurisé démarre : réessaie dans une minute.' }; } catch { return { tunnelError: 'Lien sécurisé indisponible : vérifie que le conteneur copains-tunnel tourne.' }; }
 }
+/* L'oreille tourne à part et s'arrête après dix minutes sans parole, pour libérer la mémoire */
+const EAR = process.env.OREILLE_DIR || '/srv/oreille', hasEar = fs.existsSync(path.join(EAR, 'base-encoder.int8.onnx')); let ear = null, earT, seqE = 0; const wait = new Map();
+function hearIt(m) {
+  if (!ear) { ear = fork(path.join(HERE, 'oreille.mjs'), { stdio: ['ignore', 'ignore', 'ignore', 'ipc'], env: { ...process.env, OREILLE_DIR: EAR } }); ear.on('message', a => { wait.get(a.id)?.(a); wait.delete(a.id); }); ear.on('exit', () => { ear = null; for (const f of wait.values()) f({ error: 'arrêt' }); wait.clear(); }); }
+  clearTimeout(earT); earT = setTimeout(() => ear?.kill(), 6e5); const id = ++seqE; return new Promise(ok => { const t = setTimeout(() => { wait.delete(id); ok({ error: 'trop long' }); }, 15000); wait.set(id, a => { clearTimeout(t); ok(a); }); ear.send({ ...m, id }); });
+}
 async function handle(q, r) {
   const u = new URL(q.url, 'http://x'), p = decodeURIComponent(u.pathname), far = !!(q.headers['cf-connecting-ip'] || q.headers['cf-ray']);
   r.setHeader('x-content-type-options', 'nosniff'); r.setHeader('referrer-policy', 'no-referrer');
@@ -35,6 +41,8 @@ async function handle(q, r) {
     if (p === '/api/state' && q.method === 'GET') return json(r, 200, { profiles: S.profiles, set: S.set, deleted: S.deleted });
     if (p === '/api/state' && q.method === 'PUT') { const b = await body(q, 4e6); if (isObj(b.profiles)) for (const [id, v] of Object.entries(b.profiles).slice(0, 30)) if (ID.test(id) && isObj(v) && !S.deleted.includes(id)) S.profiles[id] = merge(S.profiles[id], { ...v, id, name: String(v.name || '').slice(0, 14) }); if (isObj(b.set) && (b.set.t || 0) > (S.set.t || 0)) S.set = b.set; persist(); return json(r, 200, { ok: true }); }
     let m; if ((m = /^\/api\/profile\/(p[a-z0-9]+)$/.exec(p)) && q.method === 'DELETE') { delete S.profiles[m[1]]; S.deleted = [...new Set([...S.deleted, m[1]])].slice(-200); persist(); return json(r, 200, { ok: true }); }
+    if (p === '/api/ecoute' && q.method === 'GET') return json(r, 200, { ok: hasEar });
+    if (p === '/api/ecoute' && q.method === 'POST') { if (!hasEar) return json(r, 501, { error: 'oreille absente' }); const b = await body(q, 9e5); if (!/^(fr|en|id|es)$/.test(b.l) || typeof b.wav !== 'string' || b.wav.length < 300 || wait.size > 4) return json(r, 400, { error: 'son' }); const a = await hearIt({ l: b.l, wav: b.wav, word: String(b.word || '').slice(0, 60), others: (Array.isArray(b.others) ? b.others : []).slice(0, 60).map(x => String(x).slice(0, 60)) }); return json(r, a.error ? 500 : 200, a); }
     if (p === '/api/access') return json(r, 200, { http: OUT_HTTP, https: tlsOn ? OUT_HTTPS : '', ...(await tunnel()) });
     if (p === '/api/dessins' && q.method === 'GET') { const l = (await fsp.readdir(DES)).filter(f => /^\d+-.*\.jpg$/.test(f)).sort().reverse().slice(0, 200); return json(r, 200, l.map(f => ({ name: f, url: 'api/dessins/' + encodeURIComponent(f), t: +f.split('-')[0], who: f.replace(/^\d+-|\.jpg$/g, '') }))); }
     if (p === '/api/dessins' && q.method === 'POST') { const b = await body(q, 3e6), d = /^data:image\/jpeg;base64,([A-Za-z0-9+/=]+)$/.exec(b.img || ''); if (!d) return json(r, 400, { error: 'image' }); const who = String(b.who || 'dessin').normalize('NFC').replace(/[^\p{L}\p{N} ]/gu, '').slice(0, 14) || 'dessin'; await fsp.writeFile(path.join(DES, `${Date.now()}-${who}.jpg`), Buffer.from(d[1], 'base64')); const all = (await fsp.readdir(DES)).sort(); for (const f of all.slice(0, Math.max(0, all.length - 200))) await fsp.unlink(path.join(DES, f)); return json(r, 200, { ok: true }); }
@@ -51,7 +59,7 @@ async function handle(q, r) {
   if (q.method !== 'GET' && q.method !== 'HEAD') return json(r, 405, { error: 'méthode' });
   const f = path.normalize(path.join(PUB, p === '/' ? 'index.html' : p)); if (!f.startsWith(PUB + path.sep)) return json(r, 404, { error: 'inconnu' });
   if (p === '/sw.js') { r.writeHead(200, { 'content-type': MIME.js, 'cache-control': 'no-store' }); return r.end((await fsp.readFile(f, 'utf8')).replace('__VERSION__', VERSION)); }
-  return file(q, r, f, /^\/(a|e|f|m|s)\//.test(p) ? 'public, max-age=604800' : 'no-cache');
+  return file(q, r, f, /^\/(a|e|f|m|s|p|v)\//.test(p) ? 'public, max-age=604800' : 'no-cache');
 }
 async function file(q, r, f, cc) {
   let st; try { st = await fsp.stat(f); } catch { } if (!st?.isFile()) return json(r, 404, { error: 'introuvable' });

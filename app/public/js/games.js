@@ -1,5 +1,5 @@
 // Toutes les petites activités : chacune renvoie vrai si l'enfant réussit du premier coup
-import { h, $, $$, D, BUDDY, LANGS, itemById, allItems, em, picOf, tap, btn, pick, shuffle, rnd, clamp, say, tell, txt, snd, burstOn, burst, praise, cheerUp, seq, skill, score, markWord, pickWords, wstat, setg, fx, av, voice, preload, musicQuiet, unlock, au, load, P, save, eurl, calm } from './core.js';
+import { toWav, starRow, capN, niv, showHand, palPic, pal, h, $, $$, D, BUDDY, LANGS, itemById, allItems, em, picOf, tap, btn, pick, shuffle, rnd, clamp, say, tell, txt, snd, burstOn, burst, praise, cheerUp, seq, skill, score, markWord, pickWords, wstat, setg, fx, confetti, av, voice, preload, musicQuiet, unlock, au, load, P, save, eurl, calm } from './core.js';
 import { tracePad, numberBoxes, accepts } from './trace.js';
 export const theme = id => D.themes.find(t => t.i === id);
 const NOISY = Object.keys(D.cri).filter(k => itemById[k]);
@@ -25,7 +25,7 @@ export async function listen(g, { themeId, first }) {
   const ear = h('button.ear', { type: 'button', 'aria-label': 'Réécouter' }, em('🔊')); g.stage.prepend(ear);
   const again = () => { ear.classList.remove('ring'); void ear.offsetWidth; ear.classList.add('ring'); return ctx.live(say(l, 'w_' + target.i)); };
   tap(ear, again); g.b.again = again; lead(g, 'trouve', first, again);
-  let miss = 0;
+  g.demo = () => ({ a: cards[opts.indexOf(target)] }); let miss = 0;
   return new Promise(res => cards.forEach((c, i) => tap(c, async () => {
     if (c.classList.contains('off') || grid.dataset.end) return;
     if (opts[i] === target) {
@@ -48,7 +48,7 @@ export async function memory(g, { themeId, first }) {
   const seen = new Set(); lead(g, 'memory', first);
   return new Promise(res => {
     const cs = deck.map(it => {
-      const c = h('button.flip', { type: 'button' }, h('span.in', null, h('span.bk', null, em(BUDDY[l].e)), h('span.ft', null, picOf(it)))); grid.append(c);
+      const c = h('button.flip', { type: 'button' }, h('span.in', null, h('span.bk', null, palPic(pal())), h('span.ft', null, picOf(it)))); grid.append(c);
       c.addEventListener('pointerdown', async () => {
         if (busy || c.classList.contains('up')) return; snd.flip(); c.classList.add('up'); open.push([c, it]); const talk = say(l, 'w_' + it.i);
         if (open.length < 2) return; const [[a, x], [b, y]] = open; open = []; busy = true;
@@ -122,17 +122,18 @@ const mark = (key, ok) => { const s = (P().glyphs[key] ||= { n: 0, ok: 0 }); s.n
 export async function trace(g, { name, kind = 'maj', mode = 1, first = true, quick = false }) {
   const { ctx, l } = g, cursive = kind === 'min', shape = kind === 'forme', up = name.toUpperCase(), paper = h('div.paper'); g.stage.replaceChildren(paper);
   const nameIt = () => shape ? Promise.resolve() : ctx.live(say(l, kind === 'num' ? 'n_' + name : 'l_' + up)), t = tracePad(ctx, paper, name, mode, { cursive, shape });
-  const replay = h('div.tools', null, btn('round', em('👀'), () => t.demo(), 'Montre-moi'), btn('round', em('🧽'), () => t.clear(), 'Effacer')); if (mode === 3) replay.firstChild.remove(); else replay.lastChild.remove(); paper.append(replay);
+  const replay = h('div.tools', null, btn('round', em('👀'), () => t.demo(), 'Montre-moi'), btn('round', em('🧽'), () => t.clear(), 'Effacer')); if (mode === 3) replay.firstChild.remove(); else replay.lastChild.remove(); if (mode === 3) { const okb = btn('round.okb', em('✔'), () => t.check(), 'Valider'); replay.append(okb); const iv2 = setInterval(() => { if (!paper.isConnected) return clearInterval(iv2); okb.style.visibility = t.hasInk() ? 'visible' : 'hidden'; }, 250); } paper.append(replay);
   g.b.again = async () => { await nameIt(); t.demo(); };
   if (!quick) { const key = ['', 'trace', 'trace2', 'trace3'][mode]; nameIt().then(async () => { if (first) await g.b.say(key); else g.b.text(txt(key)); }); if (mode < 3) t.demo(); }
   else g.b.text(txt('trace'));
   let nag = Date.now(); const iv = setInterval(() => { if (!ctx.alive) return clearInterval(iv); if (mode < 3 && Date.now() - Math.max(t.lastMove(), nag) > 11000) { nag = Date.now(); g.b.say('depart'); t.demo(); } }, 1000);
-  t.onfail = () => cheerUp(); const r = await ctx.live(t.finished); clearInterval(iv); g.b.jump(); paper.classList.add('done'); burstOn(paper, quick ? 12 : 26); mark(kind + name, r.ok); return r.ok;
+  t.onfail = () => cheerUp(); const r = await ctx.live(t.finished); clearInterval(iv); g.b.jump(); paper.classList.add('done'); burstOn(paper, quick ? 12 : 26); if (!shape || mode < 3) mark(kind + name, r.ok); g.q = r.q || 1; g.qs?.push(g.q); if (!quick) { paper.append(starRow(g.q, '.onp')); if (g.q === 3) confetti(); await ctx.wait(650); } return r.ok;
 }
+const strictOf = k => Math.min(4, Math.floor((P().glyphs[k]?.ok || 0) / 3) + niv());
 /** une lettre complète : chemin, pointillés, puis sans modèle */
 export async function lesson(g, { name, kind = 'maj', first }) {
-  const { ctx, l } = g, done = P().glyphs[kind + name]?.ok || 0; let ok = true;
-  for (const m of kind === 'forme' ? [1, 2] : done > 5 ? [2, 3] : [1, 2, 3]) { ok = await trace(g, { name, kind, mode: m, first: first || m === 3 }) && ok; if (m < 3) { snd.good(); await ctx.wait(350); } }
+  const { ctx, l } = g, done = P().glyphs[kind + name]?.ok || 0; let ok = true; g.qs = [];
+  for (const m of kind === 'forme' ? [1, 2] : done > 5 ? [2, 3] : [1, 2, 3]) { ok = await trace(g, { name, kind, mode: m, first: first || m === 3 }) && ok; snd.good(); if (m < 3) { await ctx.live(praise()); await ctx.wait(150); } else { await ctx.live(g.q === 3 ? tell('trois') : tell('sens')); if (g.q < 3 && (strictOf(kind + name) > 0) && !g.again3) { g.again3 = 1; g.qs.pop(); ok = await trace(g, { name, kind, mode: 3, first: false }); await ctx.live(praise()); } g.again3 = 0; } } g.q = Math.round(g.qs.reduce((a, b) => a + b, 0) / g.qs.length);
   if (kind === 'num') await countShow(g, +name); else if (kind !== 'forme') await letterShow(g, name.toUpperCase());
   await ctx.live(praise()); return ok;
 }
@@ -154,10 +155,10 @@ export async function writeWord(g, { first, item }) {
 
 /* ---------- Nombres ---------- */
 const FRUIT = ['🍓', '🍎', '🍌', '🍊', '🐠', '🦋', '🐞', '🐥', '⭐', '🌸', '🐢', '🎈'];
-const cap = () => +setg('maxnum');
-async function answer(g, val, { sk, key, first, host, after }) { // écrire le nombre au crayon, ou choisir une étiquette
+const cap = () => Math.min(20, capN());
+export async function answer(g, val, { sk, key, first, host, after }) { // écrire le nombre au crayon, ou choisir une étiquette
   const { ctx, l } = g, n = String(val).length, box = numberBoxes(ctx, host, n); let miss = 0, tiles = null; g.b.again = () => ctx.live(tell(key));
-  const tools = h('div.tools', null, btn('round', em('🧽'), () => box.clear(), 'Effacer'), btn('round', em('🔢'), () => labels(), 'Choisir une étiquette')); host.append(tools);
+  const tools = h('div.tools', null, btn('round', em('🧽'), () => box.clear(), 'Effacer'), btn('round', em('🔢'), () => labels(), 'Choisir une étiquette')), okb = btn('round.okb', em('✔'), () => box.check(), 'Valider'); tools.append(okb); okb.style.visibility = 'hidden'; box.ongo = v => okb.style.visibility = v ? 'visible' : 'hidden'; host.append(tools); g.demo = () => tiles ? { a: [...tiles.children].find(x => +x.textContent === val) } : { a: box.el, write: 1 };
   let finish; const over = new Promise(r => finish = r);
   function labels() { if (tiles) return; box.el.remove(); tools.remove(); const near = new Set([val]); while (near.size < 3) near.add(clamp(val + pick([-3, -2, -1, 1, 2, 3]), 0, 20)); tiles = h('div.tiles', null, ...shuffle([...near]).map(v => { const b = h('button.tile.sel', { type: 'button' }, v); tap(b, async () => { if (tiles.dataset.end) return; if (v === val) { tiles.dataset.end = 1; b.classList.add('yes'); burstOn(b); finish(); } else { miss++; b.classList.add('off'); snd.no(); await ctx.live(say(l, 'n_' + v)); if (miss > 1) after?.hint?.(); } }); return b; })); host.append(tiles); appear([...tiles.children]); }
   (async () => {
@@ -170,7 +171,7 @@ async function answer(g, val, { sk, key, first, host, after }) { // écrire le n
       const v = +r.map(x => x.d).join(''); bad++; miss++; box.show(v, 'ko'); snd.no(); await ctx.live(v <= 20 ? say(l, 'n_' + v) : cheerUp()); await ctx.wait(300); box.unshow(); box.clear(); if (bad === 1) await ctx.live(cheerUp()); if (bad >= 2) after?.hint?.(); if (bad >= 3) labels();
     }
   })();
-  await ctx.live(over); snd.good(); burstOn(host, 22); g.b.jump(); score(sk, !miss); await ctx.live(say(l, 'n_' + val)); return !miss;
+  await ctx.live(over); snd.good(); burstOn(host, 22); g.b.jump(); score(sk, !miss); g.q = miss ? miss > 1 ? 1 : 2 : 3; await ctx.live(say(l, 'n_' + val)); return !miss;
 }
 const spread = n => { const cols = n <= 4 ? 2 : n <= 9 ? 3 : 5, o = []; for (let i = 0; i < n; i++) o.push(`--x:${(Math.random() - .5) * 14}%;--r:${(Math.random() - .5) * 16}deg`); return [cols, o]; };
 const things = (n, e, cls = '') => { const [c, o] = spread(n); return h('div.things' + cls, { style: `--cols:${c}` }, ...o.map(s => h('button.thing', { type: 'button', style: s }, em(e)))); };
@@ -203,7 +204,7 @@ export async function compare(g, { first }) {
   return new Promise(res => box.forEach((x, i) => tap(x, async () => { if (g.stage.dataset.end) return; const n = [a, b][i]; if (n === want) { g.stage.dataset.end = 1; x.classList.add('yes'); snd.good(); burstOn(x); g.b.jump(); score('comparer', !miss); await ctx.live(say(g.l, 'n_' + n)); await ctx.live(praise()); delete g.stage.dataset.end; res(!miss); } else { miss++; snd.no(); x.classList.add('off'); cheerUp(); } })));
 }
 export async function hearNumber(g, { first }) {
-  const { ctx, l } = g, lv = skill('nombre:' + l).lv, max = Math.min(cap(), [5, 8, 10, 15, 20][lv]), opts = shuffle(Array.from({ length: max }, (_, i) => i + 1)).slice(0, 4), v = pick(opts), row = h('div.tiles.big'); const ear = h('button.ear', { type: 'button', 'aria-label': 'Réécouter' }, em('🔊')); g.stage.replaceChildren(ear, row);
+  const { ctx, l } = g, lv = skill('nombre:' + l).lv, max = Math.min(capN(), [5, 10, 20, 50, 100][lv]), opts = shuffle(Array.from({ length: max }, (_, i) => i + 1)).slice(0, 4), v = pick(opts), row = h('div.tiles.big'); const ear = h('button.ear', { type: 'button', 'aria-label': 'Réécouter' }, em('🔊')); g.stage.replaceChildren(ear, row);
   const again = () => ctx.live(say(l, 'n_' + v)); tap(ear, again); g.b.again = again; lead(g, 'nombre', first, again); let miss = 0;
   return new Promise(res => { const t = opts.map(n => { const b = h('button.tile.sel', { type: 'button' }, n); row.append(b); tap(b, async () => { if (row.dataset.end) return; if (n === v) { row.dataset.end = 1; b.classList.add('yes'); snd.good(); burstOn(b); g.b.jump(); score('nombre:' + l, !miss); await again(); await ctx.live(praise()); res(!miss); } else { miss++; b.classList.add('off'); snd.no(); await ctx.live(say(l, 'n_' + n)); if (miss > 1) t[opts.indexOf(v)].classList.add('hint'); again(); } }); return b; }); appear(t); });
 }
@@ -215,14 +216,14 @@ const norm = s => plain(s).replace(/[^A-Z]/g, '');
 const lev = (a, b) => { let p = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = c; } return p[b.length]; };
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition, TAG = { fr: 'fr-FR', en: 'en-GB', id: 'id-ID', es: 'es-ES' };
 export async function speak(g, { first, themeId }) {
-  const { ctx, l } = g, pool = (themeId ? theme(themeId).items : [...theme('mots').items, ...theme('animaux').items, ...theme('famille').items, ...theme('fruits').items]).filter(i => !g.used.has('s' + i.i)), it = pickWords(l, pool, 3)[rnd(3)] || pick(allItems); g.used.add('s' + it.i);
+  const { ctx, l } = g, pool = (themeId ? theme(themeId).items : [...theme('mots').items, ...theme('animaux').items, ...theme('famille').items, ...theme('fruits').items]).filter(i => !g.used.has('s' + i.i)), it = g.same || pickWords(l, pool, 3)[rnd(3)] || pick(allItems); if (!g.same) g.tryS = 0; g.same = null; g.used.add('s' + it.i);
   musicQuiet(true); ctx.clean.push(closeMic); const ring = h('i.lvl'), mic = h('button.mic', { type: 'button', 'aria-label': 'Parler' }, ring, em('🎤')), face = h('div.present.talky', null, picOf(it, 'huge'), h('span.lbl.sel', null, it[l])), foot = h('div.microw'); g.stage.replaceChildren(h('div.split', null, face, foot));
   const model = () => ctx.live(say(l, 'w_' + it.i)); tap(face, model); g.b.again = model; if (first) await g.b.say('repete'); else g.b.text(txt('repete')); await model();
   const okay = async good => { markWord(l, it.i, true); snd.good(); g.b.jump(); burstOn(face, 22); score('parler', good, 1); await ctx.live(praise()); return true; };
   if (!micOK() || micDenied) { g.b.text(txt('sans_micro')); if (first) await ctx.live(tell('sans_micro')); const yes = btn('go', em('👍'), () => { }, "C'est dit"); foot.replaceChildren(btn('round', em('🔊'), model, 'Réécouter'), yes); await new Promise(r => yes.addEventListener('click', r, { once: true })); return okay(true); }
   foot.append(mic); mic.classList.add('wait'); if (first) await g.b.say('parle'); else g.b.text(txt('parle'));
   await new Promise(r => tap(mic, r)); mic.classList.remove('wait'); mic.dataset.busy = 1;
-  if (setg('reco') && SR) { // reconnaissance vocale de la tablette (facultatif)
+  if (false) { // reconnaissance vocale de la tablette (facultatif)
     const heard = await ctx.live(new Promise(r => { const s = new SR(); s.lang = TAG[l]; s.maxAlternatives = 5; let v = []; s.onresult = e => { v = [...e.results[0]].map(a => a.transcript); }; s.onend = () => r(v); s.onerror = () => r(v); mic.classList.add('rec'); try { s.start(); } catch { r([]); } setTimeout(() => { try { s.stop(); } catch { } }, 5000); })); mic.classList.remove('rec');
     const w = norm(bare(it, l)), good = heard.some(t => { const x = norm(t); return x.includes(w) || lev(x, w) <= Math.max(1, w.length * .45); }); if (good) return okay(true); await ctx.live(cheerUp()); await model(); return okay(false);
   }
@@ -235,7 +236,14 @@ export async function speak(g, { first, themeId }) {
   await ctx.live(new Promise(r => { const f = () => { if (!ctx.alive) { try { rec.stop(); } catch { } return; } an.getFloatTimeDomainData(buf); let s = 0; for (const v of buf) s += v * v; s = Math.sqrt(s / 1024); const t = performance.now() - t0; if (t < 200) base = Math.max(base, s * 1.6); ring.style.transform = `scale(${1 + Math.min(.9, s * 7)})`; if (s > base + .02) { loud++; quietAt = t; } if ((loud > 5 && t - quietAt > 850 && t > 1100) || t > 4200) return r(); requestAnimationFrame(f); }; f(); }));
   src.disconnect(); mic.classList.remove('rec'); ring.style.transform = ''; const blob = await ctx.live(new Promise(r => { rec.onstop = () => r(new Blob(chunks, { type: rec.mimeType })); rec.stop(); }));
   if (loud < 4) { await ctx.live(cheerUp()); mic.dataset.busy = ''; delete mic.dataset.busy; return speakAgain(g, it, okay, first, themeId); }
-  g.b.text(txt('ecoute_toi')); if (first) await ctx.live(tell('ecoute_toi'));
-  const url = URL.createObjectURL(blob); face.classList.add('wob'); await ctx.live(voice(url)); g.b.jump(); await ctx.live(voice(url, 1.55)); face.classList.remove('wob'); URL.revokeObjectURL(url); await model(); return okay(true);
+  const heardP = setg('ecoute') ? judgeVoice(blob, l, it) : Promise.resolve(null); g.b.text(txt('ecoute_toi')); if (first) await ctx.live(tell('ecoute_toi'));
+  const url = URL.createObjectURL(blob); face.classList.add('wob'); await ctx.live(voice(url)); g.b.jump(); if (first) await ctx.live(voice(url, 1.55)); face.classList.remove('wob'); URL.revokeObjectURL(url);
+  mic.classList.add('think'); const r = await ctx.live(heardP); mic.classList.remove('think'); if (!r) { g.q = 2; await model(); return okay(true); }
+  foot.append(starRow(r.q)); g.q = r.q; if (r.q === 3) { confetti(); snd.win(); await ctx.live(tell('o_top')); return okay(true); } if (r.q === 2) { await model(); return okay(true); }
+  g.tryS = (g.tryS || 0) + 1; if (g.tryS > 2) { g.tryS = 0; await model(); return okay(false); } await ctx.live(tell('o_presque')); g.used.delete('s' + it.i); g.same = it; return speak(g, { first: false, themeId });
+}
+/** le serveur de la maison compare le mot entendu au mot attendu et à ses voisins */
+async function judgeVoice(blob, l, it) {
+  try { const buf = await blob.arrayBuffer(), a = await new Promise((ok, ko) => au.ctx.decodeAudioData(buf, ok, ko)), wav = toWav(a); if (!wav) return null; const th = D.themes.find(t => t.items.includes(it)), r = await fetch('api/ecoute', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ l, wav, word: it[l], others: (th?.items || []).filter(x => x !== it && x[l] !== it[l]).map(x => x[l]) }) }); return r.ok ? await r.json() : null; } catch { return null; }
 }
 const speakAgain = (g, it, okay, first, themeId) => { g.tries = (g.tries || 0) + 1; if (g.tries > 2) { g.tries = 0; return okay(false); } g.used.delete('s' + it.i); return speak(g, { first: false, themeId }); };

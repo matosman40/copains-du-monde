@@ -30,7 +30,12 @@ jobs:
           sleep 4
           curl -fsS http://127.0.0.1:8105/api/health
           curl -fsSk https://127.0.0.1:8106/ | grep -q "Copains du Monde"
+          # l'oreille reconnaît-elle un mot du jeu, dit par une voix du jeu ?
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          ffmpeg -loglevel error -i app/public/a/fr/w_lapin.mp3 -ar 16000 -ac 1 mot.wav
+          node -e 'const w=require("fs").readFileSync("mot.wav").toString("base64");fetch("http://127.0.0.1:8105/api/ecoute",{method:"POST",body:JSON.stringify({l:"fr",wav:w,word:"le lapin",others:["le chat"]})}).then(r=>r.json()).then(r=>{console.log(r);process.exit(r.q>=2?0:1)})'
           docker logs essai
+          docker image ls essai
       - uses: docker/build-push-action@v6
         with:
           context: .

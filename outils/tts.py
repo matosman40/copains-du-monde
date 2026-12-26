@@ -16,6 +16,8 @@ def clips(l):
         c['t_'+t[0]]=t[2+k]
         for ln in t[6].strip().split('\n'):
             f=ln.split('|'); c['w_'+f[0]]=f[2+k]
+    for ln in X.split('\n'):
+        f=ln.split('|'); c['w_'+f[0]]=f[2+k]
     ws=[w.split('|')[0] for w in L[l].split(',')]
     for i,(n,w) in enumerate(zip(LN[l].split(','),ws)):
         A=chr(65+i); c['l_'+A]=n

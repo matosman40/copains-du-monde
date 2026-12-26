@@ -1,18 +1,26 @@
 # Crédits et licences
 
 ## Musiques
-Kevin MacLeod ([incompetech.com](https://incompetech.com)), [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) : Fluffing a Duck, If I Had a Chicken, Monkeys Spinning Monkeys, Plucky Daisy, Merry Go (slower), The Builder, Folk Round, Enchanted Valley. Volume égalisé, réencodage, certains morceaux raccourcis.
+Kevin MacLeod ([incompetech.com](https://incompetech.com)), [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) : Look Busy, Sneaky Snitch, Meatball Parade, Fluffing a Duck, If I Had a Chicken, Monkeys Spinning Monkeys, Plucky Daisy, Merry Go (slower), The Builder, Folk Round, Enchanted Valley. Volume égalisé, réencodage, certains morceaux raccourcis.
 
-Les airs du xylophone sont traditionnels ou du domaine public.
+Les thèmes de Shabila, Fira, Nena, Doudou et Paco sont composés pour ce jeu et joués avec FluidR3 GM (MIT). Les airs du xylophone sont traditionnels ou du domaine public.
 
 ## Images
-Fluent Emoji 3D, © Microsoft Corporation, licence MIT, via `@lobehub/fluent-emoji-3d`. Les décors sont dessinés pour ce jeu.
+Fluent Emoji 3D et Flat, © Microsoft Corporation, licence MIT. Les décors sont dessinés pour ce jeu.
+
+Mathieu, Shabila, Fira, Nena et Doudou sont des personnages de la famille de l'auteur du projet. Merci de ne pas les réutiliser ailleurs.
+
+## Photos
+Wikimedia Commons. Auteur et licence de chaque photo : [`app/public/v/credits.json`](app/public/v/credits.json), et dans le jeu ⚙ → Crédits. Photos réduites et réencodées.
 
 ## Voix de synthèse
 - Français : Piper, voix SIWIS (CC BY 4.0).
 - Anglais : Kokoro 82M, voix af_heart (Apache 2.0).
 - Espagnol : Piper, voix davefx (CC0).
-- Indonésien : Piper, voix id_ID news_tts. La fiche du modèle ne précise pas clairement la licence de ses données : à remplacer avant tout usage commercial.
+- Indonésien et voix des copains : Supertonic 3 (Supertone, licence OpenRAIL-M).
+
+## Reconnaissance de la parole
+Whisper base (OpenAI, MIT) avec sherpa-onnx (k2-fsa, Apache 2.0).
 
 ## Cris d'animaux
 Freesound, sélectionnés dans [ESC-50](https://github.com/karolpiczak/ESC-50), découpés et égalisés.

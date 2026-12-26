@@ -200,10 +200,70 @@ aide|Regarde, c'est ici !|Look, it's here!|Lihat, ini dia!|¡Mira, es aquí!
 dodo|C'est l'heure de la pause ! Les copains vont se reposer. À bientôt !|It's time for a break! The friends are going to rest. See you soon!|Waktunya istirahat! Teman-teman mau tidur dulu. Sampai jumpa!|¡Es hora de descansar! Los amigos van a dormir. ¡Hasta pronto!
 parents|Ce coin est pour les parents.|This corner is for parents.|Bagian ini untuk orang tua.|Este rincón es para los padres.
 sans_micro|Répète bien fort, puis touche le bouton vert.|Say it out loud, then tap the green button.|Ucapkan dengan keras, lalu sentuh tombol hijau.|Repite en voz alta, y toca el botón verde.
-grand|Trouve la même lettre en majuscule !|Find the same letter in capitals!|Cari huruf besarnya!|¡Encuentra la misma letra en mayúscula!'''
+grand|Trouve la même lettre en majuscule !|Find the same letter in capitals!|Cari huruf besarnya!|¡Encuentra la misma letra en mayúscula!
+s_puzzle|Remets les morceaux à leur place !|Put the pieces back in place!|Susun potongan gambarnya!|¡Pon las piezas en su sitio!
+s_ombre|Pose chaque image sur son ombre !|Put each picture on its shadow!|Letakkan setiap gambar di bayangannya!|¡Pon cada dibujo en su sombra!
+s_suite|Regarde bien la suite. Qu'est-ce qui vient après ?|Look at the pattern. What comes next?|Lihat polanya. Apa yang berikutnya?|Mira la serie. ¿Qué viene después?
+s_mot|Remets les lettres dans l'ordre !|Put the letters in order!|Susun huruf-hurufnya!|¡Ordena las letras!
+colorie|Choisis un dessin à colorier !|Choose a picture to colour!|Pilih gambar untuk diwarnai!|¡Elige un dibujo para colorear!
+magique|Coloriage magique ! Chaque numéro a sa couleur.|Magic colouring! Each number has its colour.|Mewarnai ajaib! Setiap angka punya warnanya.|¡Colorear mágico! Cada número tiene su color.
+galerie|Voici tous tes dessins ! Comme c'est beau !|Here are all your drawings! So beautiful!|Ini semua gambarmu! Indah sekali!|¡Aquí están todos tus dibujos! ¡Qué bonitos!
+village|Bienvenue au village ! À qui veux-tu rendre visite ?|Welcome to the village! Who would you like to visit?|Selamat datang di kampung! Kamu mau mengunjungi siapa?|¡Este es el pueblo! ¿A quién quieres visitar?
+histoire|Choisis une histoire !|Choose a story!|Pilih sebuah cerita!|¡Elige una historia!
+mots_appris|Voici les mots que tu as appris ! Touche-les.|Here are the words you learned! Tap them.|Ini kata-kata yang kamu pelajari! Sentuh gambarnya.|¡Estas son las palabras que has aprendido! Tócalas.
+s_gratte|Gratte pour découvrir l'image !|Scratch to reveal the picture!|Gosok untuk melihat gambarnya!|¡Rasca para descubrir el dibujo!
+s_laby|Trouve le chemin avec ton doigt ou ton crayon !|Find the way with your finger or your pencil!|Cari jalannya dengan jari atau pensilmu!|¡Encuentra el camino con el dedo o el lápiz!
+s_points|Relie les points dans l'ordre !|Join the dots in order!|Hubungkan titik-titiknya secara berurutan!|¡Une los puntos en orden!
+cest_quoi|Qu'est-ce que c'est ?|What is it?|Apa ini?|¿Qué es?
+cherche|Cherche dans le jardin !|Look in the garden!|Cari di kebun!|¡Busca en el jardín!
+miam|Miam ! J'adore ça !|Yum! I love it!|Nyam! Aku suka itu!|¡Ñam! ¡Me encanta!
+beurk|Beurk ! Pas ça !|Yuck! Not that!|Ih! Bukan itu!|¡Puaj! ¡Eso no!
+arrose|Arrose les graines pour les faire pousser !|Water the seeds to make them grow!|Siram bijinya supaya tumbuh!|¡Riega las semillas para que crezcan!
+recolte|C'est prêt ! Cueille les fruits !|It's ready! Pick the fruit!|Sudah matang! Petik buahnya!|¡Ya está! ¡Recoge la fruta!
+bain|Oh ! Il est tout sale ! Vite, au bain !|Oh! So dirty! Quick, bath time!|Oh! Kotor sekali! Ayo mandi!|¡Oh! ¡Qué sucio! ¡Al agua!
+la|Coucou ! On continue ?|Hello! Shall we go on?|Halo! Kita lanjut, yuk?|¡Hola! ¿Seguimos?
+souffle|Souffle sur les bougies !|Blow out the candles!|Tiup lilinnya!|¡Sopla las velas!
+bouge|On se lève et on bouge !|Stand up and move!|Ayo berdiri dan bergerak!|¡De pie, a moverse!
+visite|Regarde qui vient te voir !|Look who's coming to see you!|Lihat siapa yang datang!|¡Mira quién viene a verte!
+bravo6|Formidable !|Fantastic!|Keren sekali!|¡Formidable!
+bravo7|C'est parfait !|That's perfect!|Sempurna!|¡Perfecto!
+bravo8|Continue comme ça !|Keep going!|Teruskan!|¡Sigue así!
+c_code|Aide ton copain à trouver le chemin ! Pose les flèches, puis touche le bouton vert.|Help your friend find the way! Put the arrows, then tap the green button.|Bantu temanmu mencari jalan! Pasang panahnya, lalu sentuh tombol hijau.|¡Ayuda a tu amigo a encontrar el camino! Pon las flechas y toca el botón verde.
+c_boucle|La boucle répète tout ce que tu mets dedans.|The loop repeats everything you put inside.|Kotak ulang mengulangi semua yang kamu masukkan.|El bucle repite todo lo que pones dentro.
+c_si|Si il y a une pierre, on saute. Sinon, on avance.|If there is a rock, jump. If not, walk.|Kalau ada batu, lompat. Kalau tidak, jalan.|Si hay una piedra, salta. Si no, avanza.
+c_rate|Oh ! Regarde où ça s'arrête, et change une flèche.|Oh! Look where it stops, and change an arrow.|Oh! Lihat di mana berhenti, lalu ganti satu panah.|¡Oh! Mira dónde se para y cambia una flecha.
+r_syl|Quelle syllabe entends-tu ?|Which syllable do you hear?|Suku kata apa yang kamu dengar?|¿Qué sílaba oyes?
+r_puz|Remets les syllabes dans l'ordre !|Put the syllables in order!|Susun suku katanya!|¡Ordena las sílabas!
+r_lire|Lis le mot, et trouve l'image !|Read the word, and find the picture!|Baca katanya, lalu cari gambarnya!|¡Lee la palabra y busca el dibujo!
+r_phrase|Lis la phrase, et trouve l'image !|Read the sentence, and find the picture!|Baca kalimatnya, lalu cari gambarnya!|¡Lee la frase y busca el dibujo!
+r_dictee|Écoute bien, et écris le mot !|Listen carefully, and write the word!|Dengarkan, lalu tulis katanya!|¡Escucha y escribe la palabra!
+r_genre|Range chaque image : le, ou la ?|Sort each picture into the right basket!|Masukkan setiap gambar ke keranjang yang benar!|Ordena cada dibujo: ¿el o la?
+m_trou|Quel nombre manque ?|Which number is missing?|Angka berapa yang hilang?|¿Qué número falta?
+m_ordre|Range les nombres, du plus petit au plus grand !|Sort the numbers from smallest to biggest!|Urutkan angka dari yang terkecil!|¡Ordena los números de menor a mayor!
+m_dix|Compte les paquets de dix, puis les unités.|Count the tens, then the ones.|Hitung puluhan, lalu satuannya.|Cuenta las decenas y luego las unidades.
+m_heure|Quelle heure est-il ?|What time is it?|Jam berapa sekarang?|¿Qué hora es?
+voyage|En avion ! Quel pays veux-tu visiter ?|All aboard the plane! Which country shall we visit?|Naik pesawat! Kamu mau ke negara mana?|¡Al avión! ¿Qué país quieres visitar?
+v_ou|Où se trouve cette photo ?|Where is this picture?|Foto ini di mana?|¿Dónde está esta foto?
+o_top|J'ai très bien entendu ! C'est parfait !|I heard you perfectly! Well done!|Aku mendengar dengan jelas! Sempurna!|¡Te he oído muy bien! ¡Perfecto!
+o_presque|J'ai presque compris ! Répète encore, bien fort.|I almost understood! Say it again, nice and loud.|Aku hampir mengerti! Ulangi lagi, yang keras.|¡Casi te entiendo! Repite otra vez, bien fuerte.
+niveau|Oh ! Tu as appris beaucoup de choses ! De nouveaux jeux sont ouverts !|Wow! You have learned so much! New games are open!|Wah! Kamu sudah belajar banyak! Ada permainan baru!|¡Vaya! ¡Has aprendido mucho! ¡Hay juegos nuevos!
+fete|C'est la fête ! Choisis un jeu !|It's party time! Choose a game!|Waktunya pesta! Pilih permainan!|¡Es la fiesta! ¡Elige un juego!
+pieces|Il te faut plus de pièces ! Joue bien pour en gagner.|You need more coins! Play well to win some.|Koinnya belum cukup! Bermain yang bagus supaya dapat koin.|¡Necesitas más monedas! Juega bien para ganarlas.
+sens|C'est bien ! Regarde le sens, et tu gagneras trois étoiles.|Good! Watch the direction, and you will win three stars.|Bagus! Lihat arahnya, nanti kamu dapat tiga bintang.|¡Bien! Mira la dirección y ganarás tres estrellas.
+trois|Trois étoiles ! C'est parfait !|Three stars! Perfect!|Tiga bintang! Sempurna!|¡Tres estrellas! ¡Perfecto!
+attrape|Attrape les fruits dans le panier !|Catch the fruit in the basket!|Tangkap buahnya dengan keranjang!|¡Atrapa la fruta con la cesta!
+coucou|Touche les copains quand ils sortent !|Tap the friends when they pop up!|Sentuh teman-teman saat mereka muncul!|¡Toca a los amigos cuando salgan!
+vole|Touche l'écran pour voler et attraper les étoiles !|Tap the screen to fly and catch the stars!|Sentuh layar untuk terbang dan menangkap bintang!|¡Toca la pantalla para volar y coger las estrellas!
+saute|Touche l'écran pour sauter !|Tap the screen to jump!|Sentuh layar untuk melompat!|¡Toca la pantalla para saltar!
+boutique|Choisis un cadeau pour tes copains !|Choose a present for your friends!|Pilih hadiah untuk teman-temanmu!|¡Elige un regalo para tus amigos!'''
 OP={'fr':'plus|moins|égale','en':'plus|minus|equals','id':'tambah|kurang|sama dengan','es':'más|menos|son'}
 CRI={ # le cri dans chaque langue
 'chat':'Miaou !|Meow!|Meong!|¡Miau!','chien':'Ouaf ouaf !|Woof woof!|Guk guk!|¡Guau guau!','vache':'Meuh !|Moo!|Moo!|¡Muu!',
 'cochon':'Groin groin !|Oink oink!|Ngok ngok!|¡Oinc oinc!','mouton':'Bêêê !|Baa!|Mbek!|¡Bee!','poule':'Cot cot cot !|Cluck cluck!|Petok petok!|¡Cocorocó!',
 'grenouille':'Croa croa !|Ribbit!|Kwek kwek!|¡Croac croac!','coq':'Cocorico !|Cock-a-doodle-doo!|Kukuruyuk!|¡Quiquiriquí!'}
-PRENOMS='Margot Mathieu Emma Louise Jade Alice Chloé Lina Rose Léa Anna Mia Julia Léna Inès Zoé Manon Camille Sarah Eva Agathe Juliette Lou Romane Nina Victoire Jeanne Lucie Clara Charlotte Gabriel Léo Raphaël Louis Arthur Jules Adam Lucas Hugo Maël Liam Noah Paul Nathan Tom Théo Ethan Sacha Axel Victor Martin Antoine Noé Robin Séraphin Mathis Maxime Simon Samuel Papa Maman'.split()
+PRENOMS='Margot Mathieu Emma Louise Jade Alice Chloé Lina Rose Léa Anna Mia Julia Léna Inès Zoé Manon Camille Sarah Eva Agathe Juliette Lou Romane Nina Victoire Jeanne Lucie Clara Charlotte Gabriel Léo Raphaël Louis Arthur Jules Adam Lucas Hugo Maël Liam Noah Paul Nathan Tom Théo Ethan Sacha Axel Victor Martin Antoine Noé Robin Séraphin Mathis Maxime Simon Samuel Papa Maman Senara Siti Putri Dewi Ayu Rizky Dimas Bayu Intan Nabila Aisyah Alya Kirana Raka Arya Citra Lestari Wulan'.split()
+
+# mots des histoires, hors des thèmes
+X="""balon|🎈|le ballon de fête|balloon|balon|el globo
+lilin|🕯|la bougie|candle|lilin|la vela
+kotak|📦|la boîte|box|kotak|la caja"""

@@ -3,6 +3,7 @@
 Un jeu pour apprendre les mots, les lettres et les nombres en **français, anglais, indonésien et espagnol**, dès 4 ans. Il se joue dans un navigateur, au doigt ou à l'Apple Pencil, et tourne dans un petit conteneur Docker à la maison.
 
 ![La carte des îles](docs/carte.png)
+![Le village et ses copains](docs/village.png)
 
 ## Installer dans CasaOS
 
@@ -27,26 +28,38 @@ Dans Safari : Partager → « Sur l'écran d'accueil » pour jouer en plein écr
 ## Les îles
 
 - **Les mots** : 122 mots en 11 thèmes, avec les quatre langues côte à côte, écoute, memory et cris d'animaux.
-- **Les lettres** : bulles à éclater, première lettre d'un mot, majuscule et minuscule.
-- **J'écris** : 17 chemins de graphisme, capitales, chiffres, minuscules en attaché, mots entiers. Trois étapes : suivre, pointillés, sans modèle.
-- **Les nombres** : compter, comparer, ajouter, enlever. La réponse s'écrit à la main et le jeu la lit.
-- **Je parle** : écouter, répéter, s'entendre.
-- **La musique** : xylophone et cinq airs guidés.
-- **Je dessine** et **Mon jardin**, où chaque récompense vient habiter.
+- **Les lettres** : tracé, bulles, première lettre, majuscule et minuscule, puis syllabes, lecture de mots et de phrases, dictée, le ou la.
+- **J'écris** : 17 chemins de graphisme, capitales, chiffres, minuscules en attaché, mots entiers.
+- **Les nombres** : compter, comparer, ajouter, enlever, puis nombre caché, rangement, dizaines, heure. La réponse s'écrit à la main et le jeu la lit.
+- **Les puzzles** : puzzle, ombres, labyrinthe, gratte-gratte, points à relier, suites, lettres mélangées.
+- **Le robot** : 17 niveaux de programmation sans lire, avec des blocs à glisser (flèches, boucle, si… sinon).
+- **Le village** : cinq copains et quinze histoires. Mathieu enseigne le français ; Shabila, Fira, Nena et Doudou parlent indonésien.
+- **Je parle** : écouter, répéter, s'entendre, et recevoir des étoiles selon la prononciation.
+- **La musique** : sept instruments et dix airs guidés.
+- **En voyage** : 22 photos de France, d'Indonésie, d'Espagne, d'Angleterre et des États-Unis.
+- **Je dessine** : atelier complet, 42 coloriages, coloriage magique, autocollants, galerie.
+- **Mon jardin** : un grand monde à parcourir. On nourrit, on arrose, on récolte, on saute sur le trampoline.
+- **La fête** : quatre jeux et une boutique de chapeaux, payés avec les pièces gagnées.
 - **L'aventure** : neuf étapes courtes choisies selon ce que l'enfant sait déjà.
 
-La difficulté monte après quatre réussites de suite et redescend après trois erreurs. Les mots oubliés reviennent plus souvent.
+## Étoiles et niveau
+
+Chaque exercice rapporte une à trois étoiles, et autant de pièces. Pour une lettre, le jeu regarde la forme, le sens du tracé et le nombre de gestes. Il devient plus exigeant à mesure des réussites. Le niveau (petite section à CP) monte tout seul ; un parent peut le fixer dans ⚙ → Réglages.
+
+## Le micro
+
+La reconnaissance de la parole (Whisper) tourne dans le conteneur, sur le serveur de la maison. Elle prend environ 400 Mo de mémoire quand elle sert et s'arrête après dix minutes. Elle s'éteint dans ⚙ → Tablette et micro. Le navigateur n'autorise le micro qu'en https : utiliser l'adresse `https://IP:8106` ou le lien Cloudflare.
 
 ## Voix de la famille
 
-Dans ⚙ → Voix, un parent peut enregistrer n'importe quel mot. Sa voix remplace celle de l'ordinateur. C'est surtout utile en indonésien, où une quinzaine de mots de synthèse sont moins nets.
+Dans ⚙ → Voix, un parent peut enregistrer n'importe quel mot. Sa voix remplace celle de l'ordinateur.
 
 ## Vie privée
 
-Pas de compte, pas de publicité, pas de mesure d'audience. Les prénoms, progrès et dessins restent dans `/DATA/AppData/copains-du-monde`. La voix de l'enfant n'est jamais enregistrée. L'option « Vérifier la prononciation », éteinte au départ, passe par la dictée d'Apple ou de Google.
+Pas de compte, pas de publicité, pas de mesure d'audience. Les prénoms, progrès et dessins restent dans `/DATA/AppData/copains-du-monde`. La voix de l'enfant est écoutée sur le serveur de la maison, puis oubliée : elle n'est ni enregistrée ni envoyée ailleurs.
 
 ## Développement
 
-`node app/server.mjs` avec `DATA_DIR=./data` lance le jeu, `node tests/test.mjs` le contrôle. Le vocabulaire et les consignes sont dans `outils/voc.py` ; les scripts d'`outils/` ont servi à produire les voix, les tracés et le réseau qui lit les chiffres.
+`npm install --prefix app`, puis `node app/server.mjs` avec `DATA_DIR=./data` lance le jeu, `node tests/test.mjs` le contrôle. Le vocabulaire est dans `outils/voc.py`, les histoires dans `outils/scen.py` ; les scripts d'`outils/` ont servi à produire les voix, les tracés et le réseau qui lit les chiffres.
 
 Crédits et licences : [CREDITS.md](CREDITS.md).
