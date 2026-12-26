@@ -12,10 +12,10 @@
   "l": "CC BY-SA 4.0"
  },
  "girafe": {
-  "w": "Giraffe",
-  "f": "Giraffe Mikumi National Park.jpg",
-  "a": "Muhammad Mahdi Karim Facebook The making of this document was supported by Wikim",
-  "l": "GFDL 1.2"
+  "w": "Reticulated giraffe",
+  "f": "Two Giraffes.PNG",
+  "a": "Relative of Brandt Luke Zorn, most likely his father.",
+  "l": "CC BY-SA 2.0"
  },
  "orangoutan": {
   "w": "Orangutan",
@@ -96,44 +96,44 @@
   "l": "CC BY-SA 2.5"
  },
  "trex": {
-  "w": "Tyrannosaurus",
-  "f": "Tyrannosaurus Rex Holotype.jpg",
-  "a": "ScottRobertAnselmo",
-  "l": "CC BY-SA 3.0"
+  "w": "File:Tyrannosaurus-rex-Profile-steveoc86.png|File:Tyrannosaurus rex mmartyniuk.png|Tyrannosaurus",
+  "f": "Tyrannosaurus-rex-Profile-steveoc86.png",
+  "a": "Steveoc 86",
+  "l": "CC BY-SA 4.0"
  },
  "triceratops": {
-  "w": "Triceratops",
-  "f": "Triceratops herd AM.jpg",
-  "a": "IJReid",
-  "l": "CC BY 4.0"
- },
- "diplodocus": {
-  "w": "Diplodocus",
-  "f": "CM Diplodocus.jpg",
-  "a": "ScottRobertAnselmo",
+  "w": "File:Triceratops by Tom Patker.png|File:Triceratops BW.jpg|Triceratops",
+  "f": "Triceratops by Tom Patker.png",
+  "a": "Tomopteryx",
   "l": "CC BY-SA 3.0"
  },
- "stegosaure": {
-  "w": "Stegosaurus",
-  "f": "Journal.pone.0138352.g001A.jpg",
-  "a": "Susannah Maidment et al. & Natural History Museum, London",
-  "l": "CC BY 4.0"
- },
- "velociraptor": {
-  "w": "Velociraptor",
-  "f": "Velociraptor skeleton white background.jpg",
-  "a": "Eduard Solà Vázquez",
+ "diplodocus": {
+  "w": "File:Diplodocus BW.jpg|File:Diplodocus carnegii.jpg|Diplodocus",
+  "f": "Diplodocus BW.jpg",
+  "a": "Nobu Tamura (http://spinops.blogspot.com)",
   "l": "CC BY 3.0"
  },
+ "stegosaure": {
+  "w": "File:Stegosaurus stenops sophie wiki martyniuk.png|File:Stegosaurus BW.jpg|Stegosaurus",
+  "f": "Stegosaurus stenops sophie wiki martyniuk.png",
+  "a": "Matthew Martyniuk",
+  "l": "CC BY-SA 4.0"
+ },
+ "velociraptor": {
+  "w": "File:Velociraptor Restoration.png|File:Velociraptor dinoguy2.jpg|Velociraptor",
+  "f": "Velociraptor Restoration.png",
+  "a": "Fred Wierum",
+  "l": "CC BY-SA 4.0"
+ },
  "ankylosaure": {
-  "w": "Ankylosaurus",
-  "f": "Ankylosaur head - cast - Custer County Montana - Museum of the Rockies - 2013-07-08.jpg",
-  "a": "Tim Evanson",
-  "l": "CC BY-SA 2.0"
+  "w": "File:Ankylosaurus magniventris reconstruction.png|File:Ankylosaurus dinosaur.png|Ankylosaurus",
+  "f": "Ankylosaurus magniventris reconstruction.png",
+  "a": "Emily Willoughby (e.deinonychus@gmail.com, http://emilywilloughby.com)",
+  "l": "CC BY-SA 3.0"
  },
  "pteranodon": {
-  "w": "Pteranodon",
-  "f": "Pteranodon amnh martyniuk.jpg",
+  "w": "File:Pteranodon longiceps mmartyniuk wiki.png|File:Pteranodon BW.jpg|Pteranodon",
+  "f": "Pteranodon longiceps mmartyniuk wiki.png",
   "a": "Matt Martyniuk",
   "l": "CC BY 3.0"
  },
@@ -156,9 +156,9 @@
   "l": "CC BY-SA 3.0"
  },
  "arbre": {
-  "w": "Oak",
-  "f": "Quercus robur.jpg",
-  "a": "",
+  "w": "Tree",
+  "f": "Usamljeni jasen - panoramio (cropped).jpg",
+  "a": "menergo",
   "l": "CC BY-SA 3.0"
  },
  "rafflesia": {
@@ -292,5 +292,11 @@
   "f": "Double-alaskan-rainbow.jpg",
   "a": "Eric Rolph at English Wikipedia",
   "l": "CC BY-SA 2.5"
+ },
+ "terre": {
+  "w": "File:The Earth seen from Apollo 17.jpg",
+  "f": "The Earth seen from Apollo 17.jpg",
+  "a": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+  "l": "Public domain"
  }
 }
