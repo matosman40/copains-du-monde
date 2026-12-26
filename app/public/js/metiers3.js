@@ -5,9 +5,9 @@ import { table, sol, vivant } from './metiers1.js'; import { enfant, attendre } 
 const V3 = (...a) => new T.Vector3(...a), rn = (a, b) => a + Math.random() * (b - a);
 const LOU = { long: 1, chev: '#4a2c1a', haut: '#ffc83d', bas: '#7a5af0' }, ZIA = { peau: '#c98a5c', chev: '#1f1512', haut: '#22a565', bas: '#2b3a55' }, KEN = { peau: '#8d5a3b', chev: '#17100d', haut: '#3f8cff', bas: '#5d4037' }, ANA = { peau: '#f3cfae', chev: '#c9762e', long: 1, haut: '#ff7ab8', bas: '#0fa3a3' };
 const vie = (S, L) => S.every((d, t) => L.forEach((e, i) => { if (e.dort) return; e.torse.scale.y = 1 + Math.sin(t * 2.2 + i) * .012; const b = (t + i * 1.7) % 3.6 < .12 ? .1 : 1; e.yeux.forEach(y => y.scale.y = 1.2 * b); }));
-const ours = (c = '#c98d55') => { const m = M(c, { roughness: .95 }), g = G(sph(.3, m, [0, .34, 0]), sph(.32, m, [0, -.12, 0], [.9, 1, .8]), sph(.13, '#f3d9b4', [0, .28, .24], [1, .8, .7], 14), sph(.045, '#22150e', [0, .33, .32], null, 8)); for (const s of [-1, 1]) g.add(sph(.12, m, [s * .22, .57, 0], null, 14), sph(.035, '#22150e', [s * .11, .4, .27], null, 8), sph(.11, m, [s * .3, 0, .06], [.8, 1.2, .8], 12), sph(.13, m, [s * .17, -.38, .1], [.9, .8, 1.2], 12)); return g; };
+export const ours = (c = '#c98d55') => { const m = M(c, { roughness: .95 }), g = G(sph(.3, m, [0, .34, 0]), sph(.32, m, [0, -.12, 0], [.9, 1, .8]), sph(.13, '#f3d9b4', [0, .28, .24], [1, .8, .7], 14), sph(.045, '#22150e', [0, .33, .32], null, 8)); for (const s of [-1, 1]) g.add(sph(.12, m, [s * .22, .57, 0], null, 14), sph(.035, '#22150e', [s * .11, .4, .27], null, 8), sph(.11, m, [s * .3, 0, .06], [.8, 1.2, .8], 12), sph(.13, m, [s * .17, -.38, .1], [.9, .8, 1.2], 12)); return g; };
 /** un adulte : le même personnage, plus grand, tête plus petite */
-const adulte = o => { const e = enfant(o); e.scale.setScalar(1.55); e.tete.scale.setScalar(.72); e.tete.position.y = 1.52; return e; };
+export const adulte = o => { const e = enfant(o); e.scale.setScalar(1.55); e.tete.scale.setScalar(.72); e.tete.position.y = 1.52; return e; };
 
 /* ==================== Le bébé ==================== */
 function poupon({ corps = '#bfe3ff', couche = false } = {}) { // couché ou assis : tête, corps, bras, jambes

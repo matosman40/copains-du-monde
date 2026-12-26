@@ -1,5 +1,6 @@
 // Toutes les petites activités : chacune renvoie vrai si l'enfant réussit du premier coup
-import { limit, decode, hush, toWav, starRow, capN, niv, showHand, palPic, pal, h, $, $$, D, BUDDY, LANGS, itemById, allItems, em, picOf, tap, btn, pick, shuffle, rnd, clamp, say, tell, txt, snd, burstOn, burst, praise, cheerUp, seq, skill, score, markWord, pickWords, wstat, setg, fx, confetti, av, voice, preload, musicQuiet, unlock, au, load, P, save, eurl, calm } from './core.js';
+import { droits } from './droits.js';
+import { ico, limit, decode, hush, toWav, starRow, capN, niv, showHand, palPic, pal, h, $, $$, D, BUDDY, LANGS, itemById, allItems, em, picOf, tap, btn, pick, shuffle, rnd, clamp, say, tell, txt, snd, burstOn, burst, praise, cheerUp, seq, skill, score, markWord, pickWords, wstat, setg, fx, confetti, av, voice, preload, musicQuiet, unlock, au, load, P, save, eurl, calm } from './core.js';
 import { tracePad, numberBoxes, accepts } from './trace.js';
 export const theme = id => D.themes.find(t => t.i === id);
 const NOISY = Object.keys(D.cri).filter(k => itemById[k]);
@@ -210,24 +211,33 @@ export async function hearNumber(g, { first }) {
 }
 
 /* ---------- Parler ---------- */
-let stream = null; export const micOK = () => isSecureContext && !!navigator.mediaDevices?.getUserMedia; let micDenied = false;
+let stream = null; export const micOK = () => droits.mic && isSecureContext && !!navigator.mediaDevices?.getUserMedia; let micDenied = false;
 export function closeMic() { stream?.getTracks().forEach(t => t.stop()); stream = null; try { navigator.audioSession.type = 'playback'; } catch { } }
-export async function speak(g, { first, themeId }) {
-  const { ctx, l } = g, pool = (themeId ? theme(themeId).items : [...theme('mots').items, ...theme('animaux').items, ...theme('famille').items, ...theme('fruits').items]).filter(i => !g.used.has('s' + i.i)), it = g.same || pickWords(l, pool, 3)[rnd(3)] || pick(allItems); if (!g.same) g.tryS = 0; g.same = null; g.used.add('s' + it.i);
-  musicQuiet(true); ctx.clean.push(closeMic); const ring = h('i.lvl'), mic = h('button.mic', { type: 'button', 'aria-label': 'Parler' }, ring, em('🎤')), face = h('div.present.talky', null, picOf(it, 'huge'), h('span.lbl.sel', null, it[l])), foot = h('div.microw'); g.stage.replaceChildren(h('div.split', null, face, foot));
-  const model = () => ctx.live(say(l, 'w_' + it.i)); tap(face, model); g.b.again = model; if (first) await g.b.say('repete'); else g.b.text(txt('repete')); await model();
-  const okay = async (good, quiet) => { markWord(l, it.i, true); snd.good(); g.b.jump(); burstOn(face, 22); score('parler', good, 1); if (!quiet) await ctx.live(praise()); return true; };
-  if (!micOK() || micDenied) { g.b.text(txt('sans_micro')); if (first) await ctx.live(tell('sans_micro')); const yes = btn('go', em('👍'), () => { }, "C'est dit"); foot.replaceChildren(btn('round', em('🔊'), model, 'Réécouter'), yes); await new Promise(r => yes.addEventListener('click', r, { once: true })); return okay(true); }
-  foot.append(mic); mic.classList.add('wait'); const go1 = new Promise(r => tap(mic, r)); if (first) g.b.say('parle'); else g.b.text(txt('parle')); // on peut toucher sans attendre la fin de la consigne
+const uv = k => voice(av(setg('ui'), 'u_v_' + k)), utx = k => D.tit['v_' + k][setg('ui')];
+/** le mot attendu et le mot entendu, l'un sous l'autre : les lettres reconnues sont vertes */
+const compa = (mot, dit, q) => { const n = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), A = [...mot], B = [...dit.replace(/[.!?,\s]+$/, '')], a = A.map(n), b = B.map(n), M = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0)); for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) M[i][j] = a[i] === b[j] ? M[i + 1][j + 1] + 1 : Math.max(M[i + 1][j], M[i][j + 1]); const va = new Set(), vb = new Set(); for (let i = 0, j = 0; i < a.length && j < b.length;) if (a[i] === b[j]) { va.add(i++); vb.add(j++); } else M[i + 1][j] >= M[i][j + 1] ? i++ : j++; const L = (X, v) => X.map((c, i) => h('i' + (v.has(i) ? '.juste' : ''), null, c)); return h('div.compa.q' + q, null, h('div', null, ico('speaker-high-b'), h('b.sel', null, ...L(A, va))), h('div', null, ico('ear-o'), h('b.sel', null, ...L(B, vb))), em(q === 3 ? '✔' : q === 2 ? '👍' : '🔁', 'verd')); };
+export async function speak(g, { first, themeId, lire }) {
+  const { ctx, l } = g, pool = (themeId ? theme(themeId).items : [...theme('mots').items, ...theme('animaux').items, ...theme('famille').items, ...theme('fruits').items]).filter(i => !g.used.has('s' + i.i) && (!lire || (!i.e.startsWith('#') && i[l].length < 11))), it = g.same || pickWords(l, pool, 3)[rnd(3)] || pick(allItems); if (!g.same) g.tryS = 0; g.same = null; g.used.add('s' + it.i);
+  musicQuiet(true); ctx.clean.push(closeMic); if (micOK() && setg('ecoute')) fetch('api/ecoute?l=' + l).catch(() => { }); // l'oreille du serveur se prépare
+  const ring = h('i.lvl'), mic = h('button.mic', { type: 'button', 'aria-label': 'Parler' }, ring, em('🎤')), pic = picOf(it, 'huge'), face = h('div.present.talky' + (lire ? '.lirev' : ''), null, pic, h('span.lbl.sel', null, it[l])), foot = h('div.microw'); g.stage.replaceChildren(h('div.split', null, face, foot));
+  const model = () => ctx.live(say(l, 'w_' + it.i)), cache = lire && !g.tryS; if (cache) pic.style.visibility = 'hidden'; const montre = () => { pic.style.visibility = ''; }; tap(face, () => { montre(); model(); }); g.b.again = lire ? () => ctx.live(uv('lis')) : model;
+  if (cache) { g.b.text(utx('lis')); if (first) await ctx.live(uv('lis')); } else { if (first) await g.b.say('repete'); else g.b.text(txt('repete')); await model(); }
+  // fini : « bravo » seulement si le mot a vraiment été reconnu
+  const okay = async (q, muet) => { montre(); if (q !== null) markWord(l, it.i, q > 1); if (q > 1) { snd.good(); g.b.jump(); burstOn(face, 22); score('parler', q === 3, 1); if (!muet) await ctx.live(praise()); } return q === null ? true : q > 1; };
+  if (!micOK() || micDenied) { g.b.text(txt('sans_micro')); if (first) await ctx.live(tell('sans_micro')); const yes = btn('go', em('▶'), () => { }, 'Suite'); foot.replaceChildren(btn('round', em('🔊'), model, 'Réécouter'), yes); await new Promise(r => yes.addEventListener('click', r, { once: true })); return okay(null); }
+  foot.append(mic); mic.classList.add('wait'); const go1 = new Promise(r => tap(mic, r)); if (!cache) { if (first) g.b.say('parle'); else g.b.text(txt('parle')); } // on peut toucher sans attendre la fin de la consigne
   await go1; hush(); mic.classList.remove('wait'); mic.dataset.busy = 1;
-  const R = await ctx.live(record(ctx, { ring, mic, max: 4200, silence: 850 })); if (!R) { micDenied = true; delete mic.dataset.busy; return speak({ ...g, used: new Set([...g.used].filter(x => x !== 's' + it.i)) }, { first: true, themeId }); }
-  if (R.loud < 4) { await ctx.live(cheerUp()); delete mic.dataset.busy; return speakAgain(g, it, okay, first, themeId); }
-  const blob = R.blob, url = URL.createObjectURL(blob); ctx.clean.push(() => URL.revokeObjectURL(url)); const heardP = setg('ecoute') ? judgeVoice(blob, l, it) : Promise.resolve(null), me = async () => { face.classList.add('wob'); await ctx.live(voice(url)); face.classList.remove('wob'); }; g.b.text(txt(first ? 'ecoute_deux' : 'ecoute_toi')); if (first) await ctx.live(tell('ecoute_deux')); await model(); await me(); g.b.jump();
-  mic.classList.add('think'); const r = await ctx.live(heardP); mic.classList.remove('think'); g.q = r ? r.q : 2; if (r) { foot.prepend(starRow(r.q)); if (r.heard) foot.append(h('small.heard.sel', null, em('👂'), r.heard.replace(/[.!?\s]+$/, ''))); }
-  if (r?.q === 3) { confetti(); snd.win(); await ctx.live(tell('o_top')); } else if (r?.q === 1) await ctx.live(tell('o_presque')); else await ctx.live(praise());
+  const encore = () => { g.tryS = (g.tryS || 0) + 1; g.used.delete('s' + it.i); g.same = it; return speak(g, { first: false, themeId, lire }); };
+  const R = await ctx.live(record(ctx, { ring, mic, max: 4200, silence: 850 })); if (!R) { micDenied = true; delete mic.dataset.busy; g.used.delete('s' + it.i); g.same = it; return speak(g, { first: true, themeId, lire }); }
+  if (R.loud < 4) { g.b.text(utx('rien')); await ctx.live(uv('rien')); if ((g.tryS || 0) > 2) { g.same = null; return okay(null); } return encore(); }
+  const blob = R.blob, url = URL.createObjectURL(blob); ctx.clean.push(() => URL.revokeObjectURL(url)); const heardP = setg('ecoute') ? judgeVoice(blob, l, it) : Promise.resolve(null), me = async () => { face.classList.add('wob'); await ctx.live(voice(url)); face.classList.remove('wob'); };
+  mic.classList.add('think'); g.b.text(utx('attends')); let r; const vite = await Promise.race([heardP.then(x => [x]), ctx.wait(1500)]); if (vite) r = vite[0]; else { await ctx.live(uv('attends')); r = await ctx.live(heardP); } mic.classList.remove('think'); montre();
+  g.q = r ? r.q : 0; if (r) foot.prepend(compa(it[l], r.heard || '…', r.q));
+  // on réécoute les deux : le copain, puis l'enfant
+  if (r?.q === 3) { confetti(); snd.win(); g.b.jump(); g.b.text(txt('o_top')); await ctx.live(tell('o_top')); } else { const k = !r ? 'incertain' : r.q === 2 ? 'presque' : 'autre'; if (r?.q === 1) snd.no(); g.b.text(utx(k)); await ctx.live(uv(k)); await model(); await me(); }
   // comparer autant qu'on veut : le copain, sa propre voix, recommencer, ou continuer
-  const w = pal(), poor = r?.q === 1, bar = h('div.cmp'), next = ctx.live(new Promise(res => { let tm; const arm = () => { clearTimeout(tm); tm = setTimeout(() => ctx.alive && res('ok'), 12000); }; const B = (cls, k, f, n) => tap(h('button.cmpb' + cls, { type: 'button', 'aria-label': n }, ...k), () => { arm(); f(); }); bar.append(B('', [palPic(w), em('🔊')], model, 'Écouter le copain'), B('', [em(P().avatar), em('🔊')], me, "M'écouter"), B(poor ? '.beat' : '', [em('🎤'), em('🔁')], () => res('re'), 'Recommencer'), B('.okb' + (poor ? '' : '.beat'), [em('✔')], () => res('ok'), 'Continuer')); arm(); })); mic.replaceWith(bar); const go3 = await next; bar.remove();
-  if (go3 === 're') { g.used.delete('s' + it.i); g.same = it; return speak(g, { first: false, themeId }); } return okay(!poor, true);
+  const w = pal(), poor = r?.q === 1, trop = (g.tryS || 0) >= 2, bar = h('div.cmp'), next = ctx.live(new Promise(res => { let tm; const arm = () => { clearTimeout(tm); tm = setTimeout(() => ctx.alive && res('ok'), poor ? 30000 : 12000); }; const B = (cls, k, f, n) => tap(h('button.cmpb' + cls, { type: 'button', 'aria-label': n }, ...k), () => { arm(); f(); }); bar.append(B('', [palPic(w), em('🔊')], model, 'Écouter le copain'), B('', [em(P().avatar), em('🔊')], me, "M'écouter"), B(poor && !trop ? '.beat' : '', [em('🎤'), em('🔁')], () => res('re'), 'Recommencer'), B('.okb' + (poor && !trop ? '' : '.beat'), [em('▶')], () => res('ok'), 'Continuer')); arm(); })); mic.replaceWith(bar); const go3 = await next; bar.remove();
+  if (go3 === 're') return encore(); if (poor) { g.b.text(utx('plustard')); await ctx.live(uv('plustard')); } return okay(r ? r.q : null, true);
 }
 /** enregistre jusqu'au silence ; rien ne quitte l'appareil ici */
 export async function record(ctx, { ring, mic, max = 4200, silence = 850 }) {
@@ -240,6 +250,5 @@ export async function record(ctx, { ring, mic, max = 4200, silence = 850 }) {
 }
 /** le serveur de la maison compare le mot entendu au mot attendu et à ses voisins */
 async function judgeVoice(blob, l, it) {
-  try { const buf = await blob.arrayBuffer(), a = await decode(buf), wav = toWav(a); if (!wav) return null; const th = D.themes.find(t => t.items.includes(it)), r = await limit(fetch('api/ecoute', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ l, wav, word: it[l], others: (th?.items || []).filter(x => x !== it && x[l] !== it[l]).map(x => x[l]) }) }), 9000); return r.ok ? await r.json() : null; } catch { return null; }
+  try { const buf = await blob.arrayBuffer(), a = await decode(buf), wav = toWav(a); if (!wav) return null; const th = D.themes.find(t => t.items.includes(it)), r = await limit(fetch('api/ecoute', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ l, wav, word: it[l], others: (th?.items || []).filter(x => x !== it && x[l] !== it[l]).map(x => x[l]) }) }), 25000); return r.ok ? await r.json() : null; } catch { return null; }
 }
-const speakAgain = (g, it, okay, first, themeId) => { g.tries = (g.tries || 0) + 1; if (g.tries > 2) { g.tries = 0; return okay(false); } g.used.delete('s' + it.i); return speak(g, { first: false, themeId }); };

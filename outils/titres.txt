@@ -1,0 +1,142 @@
+mots|Les mots|Words|Kata-kata|Palabras
+lettres|Les lettres|Letters|Huruf|Letras
+ecriture|J'écris|Writing|Menulis|Escribo
+nombres|Les nombres|Numbers|Angka|Números
+code|Le robot|Coding|Robot|El robot
+voyage|En voyage|Travel|Jalan-jalan|De viaje
+savoir|Je découvre|I discover|Aku tahu|Descubro
+jeux|Les jeux|Games|Permainan|Los juegos
+tete|Jeux de tête|Brain games|Asah otak|Retos
+photo|Les photos|Photos|Foto|Fotos
+famille|La famille|Family|Keluarga|La familia
+fete|La fête|Fun fair|Pesta|La feria
+syllable|Les syllabes|Syllables|Suku kata|Las sílabas
+sylpuz|Syllabes mélangées|Syllable puzzle|Susun suku kata|Sílabas revueltas
+readword|Je lis un mot|Read a word|Membaca kata|Leo una palabra
+readphrase|Je lis une phrase|Read a sentence|Membaca kalimat|Leo una frase
+dictation|La dictée|Dictation|Dikte|El dictado
+gender|Le ou la ?|Le or la?|Le atau la?|¿El o la?
+missing|Le nombre caché|Missing number|Angka hilang|El número oculto
+order|Je range|Put in order|Urutkan|Ordeno
+tens|Les dizaines|Tens|Puluhan|Las decenas
+clock|L'heure|The time|Jam|La hora
+faire|J'apprends à faire|How it works|Belajar caranya|Aprendo a hacer
+puzzles|Les puzzles|Puzzles|Puzzle|Puzles
+village|Le village|The village|Kampung|El pueblo
+dessin|Je dessine|Drawing|Menggambar|Dibujo
+jigsaw|Le puzzle|Jigsaw|Puzzle gambar|Rompecabezas
+shadows|Les ombres|Shadows|Bayangan|Sombras
+pattern|La suite|Patterns|Pola|La serie
+spell|Lettres mélangées|Mixed letters|Susun huruf|Letras revueltas
+scratch|Gratte-gratte|Scratch|Gosok|Rasca
+maze|Le labyrinthe|Maze|Labirin|Laberinto
+dots|Points à relier|Join the dots|Titik-titik|Une los puntos
+parler|Je parle|Speaking|Berbicara|Hablo
+musique|La musique|Music|Musik|Música
+jardin|Mon jardin|My garden|Kebunku|Mi jardín
+aventure|L'aventure|Adventure|Petualangan|Aventura
+decouvre|Découvrir|Discover|Kenalan|Descubrir
+trouve|Écoute et trouve|Listen and find|Dengar dan cari|Escucha y busca
+memory|Memory|Memory|Memori|Memoria
+bruit|Cris d'animaux|Animal sounds|Suara hewan|Sonidos
+bulles|Les bulles|Bubbles|Gelembung|Burbujas
+premiere|Ça commence par…|Starts with…|Huruf pertama|Empieza por…
+grand|Petite et grande|Big and small|Besar dan kecil|Grande y pequeña
+tracer|Tracer|Trace|Menebalkan|Trazar
+formes|Les chemins|Paths|Garis|Caminos
+maj|Les capitales|Capitals|Huruf besar|Mayúsculas
+min|En attaché|Joined-up|Huruf sambung|Cursiva
+chiffres|Les chiffres|Digits|Angka|Cifras
+mot|Un mot|A word|Sebuah kata|Una palabra
+compte|Compter|Counting|Berhitung|Contar
+plus|Ajouter|Adding|Menambah|Sumar
+moins|Enlever|Taking away|Mengurangi|Restar
+compare|Plus ou moins|More or less|Lebih banyak|Más o menos
+entends|Écoute le nombre|Hear the number|Dengar angkanya|Escucha el número
+b_retour|Retour|Back|Kembali|Volver
+b_repeter|Répéter|Say it again|Ulangi|Repetir
+b_reecouter|Réécouter|Listen again|Dengar lagi|Escuchar otra vez
+b_ecouter|Écouter|Listen|Dengar|Escuchar
+b_suivant|Suivant|Next|Berikutnya|Siguiente
+b_suite|Suite|Next|Lanjut|Siguiente
+b_continuer|Continuer|Go on|Lanjutkan|Seguir
+b_prec|Précédent|Go back one|Sebelumnya|Anterior
+b_rejouer|Rejouer|Play again|Main lagi|Jugar otra vez
+b_recommencer|Recommencer|Start again|Mulai lagi|Volver a empezar
+b_refaire|Refaire|Do it again|Ulangi lagi|Rehacer
+b_fermer|Fermer|Close|Tutup|Cerrar
+b_valider|Valider|All done|Selesai|Listo
+b_jeusuiv|Jeu suivant|Next game|Permainan berikutnya|Siguiente juego
+b_autres|Autres jeux|Other games|Permainan lain|Otros juegos
+b_envoyer|Envoyer|Send|Kirim|Enviar
+b_effacer|Effacer|Rub out|Hapus|Borrar
+b_toutefface|Tout effacer|Clear everything|Hapus semua|Borrar todo
+b_adulte|Coin des parents|For grown-ups|Khusus orang dewasa|Para los padres
+b_parler|Parler|Talk|Bicara|Hablar
+b_image|Image|Picture|Gambar|Imagen
+b_joueur|Changer de joueur|Change player|Ganti pemain|Cambiar de jugador
+b_copain|Changer de copain|Change friend|Ganti teman|Cambiar de amigo
+b_nuit|Jour ou nuit|Day or night|Siang atau malam|Día o noche
+b_enpuzzle|En puzzle|As a puzzle|Jadi puzzle|En puzle
+b_encolo|En coloriage|As a colouring page|Jadi gambar mewarnai|Para colorear
+b_aide|Aide|Help me|Bantuan|Ayuda
+b_photo|Prendre la photo|Take the photo|Ambil foto|Hacer la foto
+b_retourner|Retourner|Turn around|Balik|Girar
+b_ecoutecop|Écouter le copain|Listen to the friend|Dengar teman|Escuchar al amigo
+b_mecouter|M'écouter|Listen to myself|Dengar suaraku|Escucharme
+b_cestdit|C'est dit|I said it|Sudah kuucapkan|Ya lo he dicho
+b_cri|Son cri|Its sound|Suaranya|Su sonido
+b_carnet|Mon carnet|My notebook|Buku catatanku|Mi cuaderno
+b_devine|Devine|Guess|Tebak|Adivina
+b_demander|Demander|Ask a question|Bertanya|Preguntar
+b_surprise|La surprise du jour|Today's surprise|Kejutan hari ini|La sorpresa del día
+b_coffre|Coffre|Treasure chest|Peti harta|Cofre
+b_coffrejour|Coffre du jour|Today's treasure chest|Peti harta hari ini|El cofre del día
+b_monde|Changer de monde|Change world|Ganti dunia|Cambiar de mundo
+b_ballon|Ballon|Ball|Bola|Pelota
+b_arrosoir|Arrosoir|Watering can|Alat penyiram|Regadera
+b_potager|Potager|Vegetable garden|Kebun sayur|Huerto
+b_nourrir|Nourrir|Feed|Beri makan|Dar de comer
+b_acrobatie|Une acrobatie|A trick|Aksi akrobat|Una acrobacia
+b_ami|Nouvel ami|New friend|Teman baru|Nuevo amigo
+b_mission|Mission|Mission|Misi|Misión
+b_partir|Partir|Let's go|Ayo berangkat|Vamos
+b_images|Images|Pictures|Gambar|Imágenes
+b_motsb|Mots|Words|Kata-kata|Palabras
+b_msgvocal|Message vocal|Voice message|Pesan suara|Mensaje de voz
+b_dessinb|Dessin|Drawing|Gambar|Dibujo
+b_photob|Photo|Photo|Foto|Foto
+b_reagir|Réagir|Send a smile|Beri reaksi|Reaccionar
+b_robot|Contre un copain du jeu|Against a friend from the game|Melawan teman dari permainan|Contra un amigo del juego
+b_adeux|À deux sur la même tablette|Two players on this tablet|Berdua di tablet ini|Dos en la misma tableta
+b_ici|Ici, à deux|Here, together|Di sini, berdua|Aquí, los dos
+b_chanson|Écouter la chanson|Listen to the song|Dengar lagunya|Escuchar la canción
+b_etoiles|Étoiles|Stars|Bintang|Estrellas
+b_pieces|Pièces d'or|Gold coins|Koin emas|Monedas de oro
+b_ajouter|Ajouter un joueur|Add a player|Tambah pemain|Añadir un jugador
+b_quiz|Les devinettes|The quiz|Kuis|Las adivinanzas
+b_chrono|60 secondes|60 seconds|60 detik|60 segundos
+b_calcul|Calcul mental|Mental maths|Hitung cepat|Cálculo mental
+b_mystere|Le mot caché|Hidden word|Kata tersembunyi|Palabra oculta
+b_phrase|La phrase|Sentence|Kalimat|La frase
+b_dictee|Dictée|Dictation|Dikte|Dictado
+b_micro|Le micro et la caméra, pour parler et faire des photos|The microphone and the camera, to talk and take photos|Mikrofon dan kamera, untuk berbicara dan berfoto|El micrófono y la cámara, para hablar y hacer fotos
+b_oreille|Touche l'oreille, puis touche ce que tu veux écouter.|Tap the ear, then tap what you want to hear.|Sentuh telinga, lalu sentuh apa yang ingin kamu dengar.|Toca la oreja y luego toca lo que quieras escuchar.
+b_ecoutetout|Touche une image, je te dis ce que c'est.|Tap a picture and I will tell you what it is.|Sentuh gambar, aku beri tahu itu apa.|Toca una imagen y te digo qué es.
+g_morpion|Morpion|Noughts and crosses|Tic tac toe|Tres en raya
+g_puissance4|Quatre à la suite|Four in a row|Empat sebaris|Cuatro en raya
+g_dames|Dames|Draughts|Dam|Damas
+g_echecs|Échecs|Chess|Catur|Ajedrez
+b_plus|Agrandir|Zoom in|Perbesar|Acercar
+b_moins|Rapetisser|Zoom out|Perkecil|Alejar
+b_voirtout|Voir tout le dessin|See the whole drawing|Lihat semua gambar|Ver todo el dibujo
+b_main|Déplacer la feuille|Move the paper|Geser kertas|Mover la hoja
+b_zoom|Ta feuille est très grande ! Écarte deux doigts pour t'approcher, rapproche-les pour voir tout le dessin.|Your paper is very big! Spread two fingers to get closer, pinch them to see the whole drawing.|Kertasmu besar sekali! Renggangkan dua jari untuk mendekat, rapatkan untuk melihat semua gambar.|¡Tu hoja es muy grande! Separa dos dedos para acercarte y júntalos para ver todo el dibujo.
+v_autre|J'ai entendu autre chose. Écoute bien le mot, et essaie encore.|I heard something else. Listen to the word carefully, and try again.|Aku mendengar kata lain. Dengar baik-baik, lalu coba lagi.|He oído otra cosa. Escucha bien la palabra y prueba otra vez.
+v_presque|C'est presque ça ! Encore un petit effort.|Almost! Just a little more effort.|Hampir benar! Sedikit lagi.|¡Casi! Un poquito más.
+v_incertain|Cette fois, je n'ai pas pu vérifier. Compare ta voix avec celle du copain.|I could not check this time. Compare your voice with your friend's.|Kali ini aku tidak bisa memeriksa. Bandingkan suaramu dengan suara teman.|Esta vez no he podido comprobarlo. Compara tu voz con la del amigo.
+v_attends|Attends, j'écoute ce que tu as dit.|Wait, I am listening to what you said.|Tunggu, aku mendengarkan ucapanmu.|Espera, estoy escuchando lo que has dicho.
+v_rien|Je n'ai rien entendu. Parle un peu plus fort.|I did not hear anything. Speak a little louder.|Aku tidak mendengar apa-apa. Bicaralah lebih keras.|No he oído nada. Habla un poco más fuerte.
+v_lis|Lis ce mot à voix haute. Touche le micro, et parle.|Read this word out loud. Tap the microphone, and speak.|Baca kata ini dengan suara keras. Sentuh mikrofon, lalu bicara.|Lee esta palabra en voz alta. Toca el micrófono y habla.
+v_plustard|Ce mot est difficile. On le reverra une autre fois.|This word is difficult. We will see it again another time.|Kata ini sulit. Kita coba lagi lain kali.|Esta palabra es difícil. La veremos otro día.
+v_titre|Je lis à voix haute|I read out loud|Membaca keras|Leo en voz alta

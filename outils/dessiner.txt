@@ -1,0 +1,81 @@
+titre|J'apprends à dessiner|I learn to draw|Belajar menggambar|Aprendo a dibujar
+choix|Choisis ce que tu veux dessiner.|Choose what you want to draw.|Pilih yang mau kamu gambar.|Elige qué quieres dibujar.
+papier|Prends une feuille et un crayon. Regarde bien, et fais la même chose sur ta feuille.|Take some paper and a pencil. Watch carefully, and do the same on your paper.|Ambil kertas dan pensil. Lihat baik-baik, lalu gambar yang sama di kertasmu.|Coge una hoja y un lápiz. Mira bien y haz lo mismo en tu hoja.
+atoi|À toi ! Prends ton temps, puis touche la flèche.|Your turn! Take your time, then tap the arrow.|Giliranmu! Pelan-pelan saja, lalu sentuh panah.|¡Te toca! Tómate tu tiempo y luego toca la flecha.
+fin|Bravo, quel beau dessin ! Maintenant, ajoute les couleurs que tu veux.|Well done, what a lovely drawing! Now add any colours you like.|Hebat, gambarnya bagus! Sekarang beri warna sesukamu.|¡Muy bien, qué dibujo tan bonito! Ahora ponle los colores que quieras.
+l_soleil|Le soleil|The sun|Matahari|El sol
+l_yeux|Les yeux|The eyes|Mata|Los ojos
+l_visages|Les visages|Faces|Wajah|Las caras
+l_poisson|Le poisson|The fish|Ikan|El pez
+l_fleur|La fleur|The flower|Bunga|La flor
+l_maison|La maison|The house|Rumah|La casa
+l_escargot|L'escargot|The snail|Siput|El caracol
+l_garcon|Le garçon|The boy|Anak laki-laki|El niño
+l_fille|La fille|The girl|Anak perempuan|La niña
+l_chat|Le chat|The cat|Kucing|El gato
+l_lapin|Le lapin|The rabbit|Kelinci|El conejo
+l_papillon|Le papillon|The butterfly|Kupu-kupu|La mariposa
+l_voiture|La voiture|The car|Mobil|El coche
+l_dino|Le dinosaure|The dinosaur|Dinosaurus|El dinosaurio
+rond|Fais un grand rond.|Draw a big circle.|Buat lingkaran besar.|Haz un círculo grande.
+rayons|Fais des traits tout autour : ce sont les rayons.|Draw lines all around: these are the rays.|Buat garis di sekelilingnya. Itu sinarnya.|Haz rayas todo alrededor: son los rayos.
+points|Fais deux petits points pour les yeux.|Draw two little dots for the eyes.|Buat dua titik kecil untuk mata.|Haz dos puntitos para los ojos.
+sourire|Et un joli sourire.|And a lovely smile.|Lalu senyum yang manis.|Y una bonita sonrisa.
+joues|Ajoute deux ronds pour les joues.|Add two circles for the cheeks.|Tambahkan dua lingkaran untuk pipi.|Añade dos círculos para las mejillas.
+ovales|Fais deux ovales, comme deux œufs couchés.|Draw two ovals, like two eggs lying down.|Buat dua oval, seperti dua telur yang berbaring.|Haz dos óvalos, como dos huevos tumbados.
+iris|Dans chaque œil, fais un rond au milieu.|Inside each eye, draw a circle in the middle.|Di dalam setiap mata, buat lingkaran di tengah.|Dentro de cada ojo, haz un círculo en el centro.
+reflet|En haut, fais un tout petit rond. Il restera blanc : c'est la lumière qui brille.|At the top, draw a tiny circle. It stays white: it is the shining light.|Di atas, buat lingkaran kecil sekali. Biarkan putih, itu cahaya yang berkilau.|Arriba, haz un circulito. Se queda blanco: es la luz que brilla.
+pupille|Fais un autre rond dedans, et colorie-le en noir.|Draw another circle inside, and colour it black.|Buat lingkaran lagi di dalamnya, lalu warnai hitam.|Haz otro círculo dentro y píntalo de negro.
+cils|Ajoute trois petits traits au-dessus : les cils.|Add three little lines on top: the eyelashes.|Tambahkan tiga garis kecil di atasnya: bulu mata.|Añade tres rayitas encima: las pestañas.
+sourcils|Et deux traits courbes pour les sourcils.|And two curved lines for the eyebrows.|Lalu dua garis lengkung untuk alis.|Y dos líneas curvas para las cejas.
+quatre|Fais quatre ronds : ce sont quatre têtes.|Draw four circles: these are four heads.|Buat empat lingkaran: ini empat kepala.|Haz cuatro círculos: son cuatro cabezas.
+yeux4|Dans chaque tête, fais deux points pour les yeux.|In each head, draw two dots for the eyes.|Di setiap kepala, buat dua titik untuk mata.|En cada cabeza, haz dos puntos para los ojos.
+content|La bouche monte sur les côtés : il est content.|The mouth goes up at the sides: he is happy.|Ujung mulutnya naik: dia senang.|La boca sube por los lados: está contento.
+triste|La bouche descend, avec une larme : il est triste.|The mouth goes down, with a tear: he is sad.|Mulutnya turun, dengan air mata: dia sedih.|La boca baja, con una lágrima: está triste.
+colere|Les sourcils penchent vers le nez : il est en colère.|The eyebrows lean towards the nose: he is angry.|Alisnya miring ke hidung: dia marah.|Las cejas se inclinan hacia la nariz: está enfadado.
+surpris|La bouche est toute ronde : il est surpris !|The mouth is round: he is surprised!|Mulutnya bulat: dia terkejut!|La boca es redonda: ¡está sorprendido!
+corpsp|Fais un grand ovale pour le corps.|Draw a big oval for the body.|Buat oval besar untuk badannya.|Haz un óvalo grande para el cuerpo.
+queuep|Ajoute un triangle derrière : c'est la queue.|Add a triangle at the back: that is the tail.|Tambahkan segitiga di belakang: itu ekornya.|Añade un triángulo detrás: es la cola.
+oeilp|Fais un rond et un point : l'œil. Puis la bouche.|Draw a circle and a dot: the eye. Then the mouth.|Buat lingkaran dan titik: matanya. Lalu mulutnya.|Haz un círculo y un punto: el ojo. Luego la boca.
+nageoires|Fais une nageoire en haut et une en bas.|Draw one fin on top and one below.|Buat satu sirip di atas dan satu di bawah.|Haz una aleta arriba y otra abajo.
+ecailles|Des petites vagues pour les écailles.|Little waves for the scales.|Gelombang kecil untuk sisiknya.|Pequeñas olas para las escamas.
+bulles|Et des ronds pour les bulles.|And circles for the bubbles.|Dan lingkaran untuk gelembungnya.|Y círculos para las burbujas.
+coeurf|Fais un petit rond : le cœur de la fleur.|Draw a small circle: the middle of the flower.|Buat lingkaran kecil: tengah bunganya.|Haz un círculo pequeño: el centro de la flor.
+petales|Fais les pétales tout autour, un par un.|Draw the petals all around, one by one.|Buat kelopak di sekelilingnya, satu per satu.|Haz los pétalos alrededor, uno por uno.
+tige|Un long trait qui descend : la tige.|A long line going down: the stem.|Garis panjang ke bawah: tangkainya.|Una línea larga hacia abajo: el tallo.
+feuilles|Une feuille de chaque côté.|One leaf on each side.|Satu daun di setiap sisi.|Una hoja a cada lado.
+herbe|Et de l'herbe en bas.|And some grass at the bottom.|Dan rumput di bawahnya.|Y hierba abajo.
+carre|Fais un grand carré.|Draw a big square.|Buat kotak besar.|Haz un cuadrado grande.
+toit|Un triangle au-dessus : le toit.|A triangle on top: the roof.|Segitiga di atasnya: atapnya.|Un triángulo encima: el tejado.
+porte|Une porte au milieu, avec sa poignée.|A door in the middle, with its handle.|Pintu di tengah, dengan gagangnya.|Una puerta en el centro, con su pomo.
+fenetres|Deux carrés avec une croix : les fenêtres.|Two squares with a cross: the windows.|Dua kotak dengan tanda silang: jendelanya.|Dos cuadrados con una cruz: las ventanas.
+cheminee|La cheminée, et la fumée qui monte.|The chimney, and the smoke going up.|Cerobong asap, dan asapnya naik.|La chimenea, y el humo que sube.
+spirale|Pars du milieu et tourne, tourne, tourne : c'est la coquille.|Start in the middle and go round and round: that is the shell.|Mulai dari tengah lalu berputar terus: itu cangkangnya.|Empieza en el centro y gira, gira, gira: es la concha.
+corpse|Un long corps, tout plat en dessous.|A long body, flat underneath.|Badan yang panjang, datar di bawahnya.|Un cuerpo largo, plano por debajo.
+antennes|Deux antennes, avec un rond au bout.|Two antennae, with a circle at the end.|Dua antena, dengan lingkaran di ujungnya.|Dos antenas, con un círculo en la punta.
+tete|Fais un rond pour la tête.|Draw a circle for the head.|Buat lingkaran untuk kepala.|Haz un círculo para la cabeza.
+visage|Deux points pour les yeux, et un sourire.|Two dots for the eyes, and a smile.|Dua titik untuk mata, dan senyuman.|Dos puntos para los ojos y una sonrisa.
+cheveuxg|Des pointes sur la tête : les cheveux.|Spikes on the head: the hair.|Garis runcing di kepala: rambutnya.|Unas puntas en la cabeza: el pelo.
+cheveuxf|De longs cheveux de chaque côté.|Long hair on each side.|Rambut panjang di kedua sisi.|Pelo largo a cada lado.
+haut|Sous la tête, fais le tee-shirt, comme un carré.|Under the head, draw the T-shirt, like a square.|Di bawah kepala, buat kausnya, seperti kotak.|Debajo de la cabeza, haz la camiseta, como un cuadrado.
+robe|Sous la tête, fais la robe, comme un triangle.|Under the head, draw the dress, like a triangle.|Di bawah kepala, buat gaunnya, seperti segitiga.|Debajo de la cabeza, haz el vestido, como un triángulo.
+bras|Un bras de chaque côté, avec une main toute ronde.|One arm on each side, with a round hand.|Satu lengan di setiap sisi, dengan tangan yang bulat.|Un brazo a cada lado, con una mano redonda.
+jambes|Deux jambes, et deux chaussures.|Two legs, and two shoes.|Dua kaki, dan dua sepatu.|Dos piernas y dos zapatos.
+oreillesc|Deux triangles sur la tête : les oreilles.|Two triangles on the head: the ears.|Dua segitiga di kepala: telinganya.|Dos triángulos en la cabeza: las orejas.
+oreillesl|Deux grandes oreilles, toutes longues.|Two big, long ears.|Dua telinga yang besar dan panjang.|Dos orejas grandes y largas.
+museau|Un petit nez, et la bouche en dessous.|A little nose, and the mouth below.|Hidung kecil, dan mulut di bawahnya.|Una naricita y la boca debajo.
+moustaches|Trois traits de chaque côté : les moustaches.|Three lines on each side: the whiskers.|Tiga garis di setiap sisi: kumisnya.|Tres rayas a cada lado: los bigotes.
+corpsa|Fais le corps, puis les pattes de devant.|Draw the body, then the front paws.|Buat badannya, lalu kaki depannya.|Haz el cuerpo y luego las patas de delante.
+queuec|Et une longue queue qui remonte.|And a long tail curling up.|Dan ekor panjang yang melengkung ke atas.|Y una cola larga que sube.
+corpsb|Un corps long et fin, et un petit rond pour la tête.|A long thin body, and a small circle for the head.|Badan yang panjang dan ramping, dan lingkaran kecil untuk kepala.|Un cuerpo largo y fino, y un circulito para la cabeza.
+ailesh|Deux grandes ailes en haut.|Two big wings at the top.|Dua sayap besar di atas.|Dos alas grandes arriba.
+ailesb|Deux ailes plus petites en bas.|Two smaller wings at the bottom.|Dua sayap yang lebih kecil di bawah.|Dos alas más pequeñas abajo.
+taches|Ajoute des ronds pour décorer.|Add circles to decorate.|Tambahkan lingkaran untuk hiasan.|Añade círculos para decorar.
+roues|Deux ronds pour les roues, et un petit rond dedans.|Two circles for the wheels, with a small circle inside.|Dua lingkaran untuk roda, dengan lingkaran kecil di dalamnya.|Dos círculos para las ruedas, con un circulito dentro.
+carrosserie|Au-dessus des roues, fais la voiture.|Above the wheels, draw the car.|Di atas roda, buat mobilnya.|Encima de las ruedas, haz el coche.
+vitres|Deux vitres pour voir dehors.|Two windows to see outside.|Dua jendela untuk melihat keluar.|Dos ventanas para ver fuera.
+phares|Un phare devant, et la poignée de la porte.|A headlight at the front, and the door handle.|Lampu di depan, dan gagang pintunya.|Un faro delante y el tirador de la puerta.
+cou|Un long cou, puis une petite tête.|A long neck, then a small head.|Leher yang panjang, lalu kepala kecil.|Un cuello largo y luego una cabeza pequeña.
+queued|Une longue queue, qui finit en pointe.|A long tail, ending in a point.|Ekor panjang yang ujungnya runcing.|Una cola larga que acaba en punta.
+pattes|Deux grosses pattes.|Two big legs.|Dua kaki yang besar.|Dos patas grandes.
+oeild|Un œil, et un sourire.|One eye, and a smile.|Satu mata, dan senyuman.|Un ojo y una sonrisa.

@@ -1,0 +1,101 @@
+t_jours|Les jours|The days|Hari-hari|Los días
+t_mois|Les mois|The months|Bulan-bulan|Los meses
+t_heure|L'heure|Telling the time|Jam|La hora
+t_formes|Les formes|Shapes|Bentuk|Las formas
+t_contraires|Les contraires|Opposites|Lawan kata|Los contrarios
+t_sens|Les cinq sens|The five senses|Lima indra|Los cinco sentidos
+i_jours|Une semaine, c'est sept jours. Touche-les pour les écouter.|A week has seven days. Tap them to listen.|Satu minggu ada tujuh hari. Sentuh untuk mendengar.|Una semana tiene siete días. Tócalos para escuchar.
+i_mois|Une année, c'est douze mois. Touche-les pour les écouter.|A year has twelve months. Tap them to listen.|Satu tahun ada dua belas bulan. Sentuh untuk mendengar.|Un año tiene doce meses. Tócalos para escuchar.
+i_heure|La petite aiguille montre l'heure. Tourne-la avec ton doigt.|The short hand shows the hour. Turn it with your finger.|Jarum pendek menunjukkan jam. Putar dengan jarimu.|La aguja corta marca la hora. Gírala con el dedo.
+i_formes|Touche une forme pour entendre son nom.|Tap a shape to hear its name.|Sentuh bentuk untuk mendengar namanya.|Toca una forma para oír su nombre.
+i_contraires|Touche les images : les deux mots veulent dire le contraire.|Tap the pictures: the two words mean the opposite.|Sentuh gambarnya: dua kata ini berlawanan.|Toca las imágenes: las dos palabras significan lo contrario.
+i_sens|Ton corps a cinq sens. Touche pour les découvrir.|Your body has five senses. Tap to discover them.|Tubuhmu punya lima indra. Sentuh untuk mengenalnya.|Tu cuerpo tiene cinco sentidos. Toca para descubrirlos.
+apres|Et qu'est-ce qui vient juste après ?|And what comes next?|Apa yang datang setelahnya?|¿Y qué viene justo después?
+trouve|Où est-ce ? Écoute bien, et touche la bonne image.|Where is it? Listen carefully, and tap the right picture.|Di mana? Dengar baik-baik, lalu sentuh gambar yang benar.|¿Dónde está? Escucha bien y toca la imagen correcta.
+metsh|Mets l'horloge à l'heure que je dis.|Set the clock to the time I say.|Putar jam ke waktu yang aku sebut.|Pon el reloj a la hora que digo.
+auj|Aujourd'hui, c'est|Today is|Hari ini|Hoy es
+bravo|Bravo, tu as tout trouvé !|Well done, you found them all!|Hebat, kamu menemukan semuanya!|¡Muy bien, lo has encontrado todo!
+j1|lundi|Monday|Senin|lunes
+j2|mardi|Tuesday|Selasa|martes
+j3|mercredi|Wednesday|Rabu|miércoles
+j4|jeudi|Thursday|Kamis|jueves
+j5|vendredi|Friday|Jumat|viernes
+j6|samedi|Saturday|Sabtu|sábado
+j7|dimanche|Sunday|Minggu|domingo
+m1|janvier|January|Januari|enero
+m2|février|February|Februari|febrero
+m3|mars|March|Maret|marzo
+m4|avril|April|April|abril
+m5|mai|May|Mei|mayo
+m6|juin|June|Juni|junio
+m7|juillet|July|Juli|julio
+m8|août|August|Agustus|agosto
+m9|septembre|September|September|septiembre
+m10|octobre|October|Oktober|octubre
+m11|novembre|November|November|noviembre
+m12|décembre|December|Desember|diciembre
+mf1|C'est le premier mois de l'année.|It is the first month of the year.|Ini bulan pertama dalam setahun.|Es el primer mes del año.
+mf2|C'est le mois le plus court. On fait des crêpes et on se déguise.|It is the shortest month. We make pancakes and dress up.|Ini bulan yang paling pendek. Kita membuat krep dan memakai kostum.|Es el mes más corto. Hacemos crepes y nos disfrazamos.
+mf3|Le printemps arrive, les premières fleurs s'ouvrent.|Spring is coming, the first flowers open.|Musim semi datang, bunga pertama mekar.|Llega la primavera, se abren las primeras flores.
+mf4|Il pleut, puis il fait soleil : cherche l'arc-en-ciel !|It rains, then the sun shines: look for the rainbow!|Hujan, lalu cerah: cari pelanginya!|Llueve y luego sale el sol: ¡busca el arcoíris!
+mf5|On offre du muguet, et le jardin est plein de fleurs.|In France, people give lily of the valley, and gardens are full of flowers.|Di Prancis, orang memberi bunga bakung lembah, dan taman penuh bunga.|En Francia se regala muguete, y el jardín está lleno de flores.
+mf6|L'été commence, et les cerises sont mûres.|Summer begins, and the cherries are ripe.|Musim panas mulai, dan buah ceri sudah matang.|Empieza el verano y las cerezas están maduras.
+mf7|C'est les grandes vacances. Le 14 juillet, il y a des feux d'artifice.|It is the summer holidays. On the 14th of July, there are fireworks in France.|Ini liburan musim panas. Tanggal 14 Juli ada kembang api di Prancis.|Son las vacaciones de verano. El 14 de julio hay fuegos artificiales en Francia.
+mf8|Il fait chaud, on va à la plage. En Indonésie, on fête le pays le 17 août.|It is hot, we go to the beach. In Indonesia, the country celebrates on the 17th of August.|Udara panas, kita pergi ke pantai. Di Indonesia, 17 Agustus adalah hari kemerdekaan.|Hace calor, vamos a la playa. En Indonesia, el 17 de agosto es la fiesta del país.
+mf9|C'est la rentrée des classes.|It is back to school.|Waktunya kembali ke sekolah di Prancis.|Es la vuelta al cole.
+mf10|Les feuilles tombent, et on ramasse des citrouilles.|The leaves fall, and we pick pumpkins.|Daun berguguran, dan kita memanen labu.|Caen las hojas y recogemos calabazas.
+mf11|Il fait gris et la nuit tombe tôt. On est bien au chaud à la maison.|It is grey and night falls early. It is nice and warm at home.|Langit kelabu dan malam datang lebih awal. Hangat rasanya di rumah.|El cielo está gris y anochece pronto. En casa se está calentito.
+mf12|C'est l'hiver et les fêtes de fin d'année.|It is winter, and time for the holiday season.|Ini musim dingin dan perayaan akhir tahun.|Es invierno y llegan las fiestas de fin de año.
+h1|Il est une heure.|It is one o'clock.|Jam satu.|Es la una.
+d1|Il est une heure et demie.|It is half past one.|Jam setengah dua.|Es la una y media.
+h2|Il est deux heures.|It is two o'clock.|Jam dua.|Son las dos.
+d2|Il est deux heures et demie.|It is half past two.|Jam setengah tiga.|Son las dos y media.
+h3|Il est trois heures.|It is three o'clock.|Jam tiga.|Son las tres.
+d3|Il est trois heures et demie.|It is half past three.|Jam setengah empat.|Son las tres y media.
+h4|Il est quatre heures.|It is four o'clock.|Jam empat.|Son las cuatro.
+d4|Il est quatre heures et demie.|It is half past four.|Jam setengah lima.|Son las cuatro y media.
+h5|Il est cinq heures.|It is five o'clock.|Jam lima.|Son las cinco.
+d5|Il est cinq heures et demie.|It is half past five.|Jam setengah enam.|Son las cinco y media.
+h6|Il est six heures.|It is six o'clock.|Jam enam.|Son las seis.
+d6|Il est six heures et demie.|It is half past six.|Jam setengah tujuh.|Son las seis y media.
+h7|Il est sept heures.|It is seven o'clock.|Jam tujuh.|Son las siete.
+d7|Il est sept heures et demie.|It is half past seven.|Jam setengah delapan.|Son las siete y media.
+h8|Il est huit heures.|It is eight o'clock.|Jam delapan.|Son las ocho.
+d8|Il est huit heures et demie.|It is half past eight.|Jam setengah sembilan.|Son las ocho y media.
+h9|Il est neuf heures.|It is nine o'clock.|Jam sembilan.|Son las nueve.
+d9|Il est neuf heures et demie.|It is half past nine.|Jam setengah sepuluh.|Son las nueve y media.
+h10|Il est dix heures.|It is ten o'clock.|Jam sepuluh.|Son las diez.
+d10|Il est dix heures et demie.|It is half past ten.|Jam setengah sebelas.|Son las diez y media.
+h11|Il est onze heures.|It is eleven o'clock.|Jam sebelas.|Son las once.
+d11|Il est onze heures et demie.|It is half past eleven.|Jam setengah dua belas.|Son las once y media.
+h12|Il est douze heures.|It is twelve o'clock.|Jam dua belas.|Son las doce.
+d12|Il est douze heures et demie.|It is half past twelve.|Jam setengah satu.|Son las doce y media.
+f_rond|le rond|the circle|lingkaran|el círculo
+f_carre|le carré|the square|persegi|el cuadrado
+f_triangle|le triangle|the triangle|segitiga|el triángulo
+f_rectangle|le rectangle|the rectangle|persegi panjang|el rectángulo
+f_ovale|l'ovale|the oval|oval|el óvalo
+f_etoile|l'étoile|the star|bintang|la estrella
+f_coeur|le cœur|the heart|hati|el corazón
+f_losange|le losange|the diamond|belah ketupat|el rombo
+c_grand|grand|big|besar|grande
+c_petit|petit|small|kecil|pequeño
+c_chaud|chaud|hot|panas|caliente
+c_froid|froid|cold|dingin|frío
+c_jour|le jour|day|siang|el día
+c_nuit|la nuit|night|malam|la noche
+c_vite|vite|fast|cepat|rápido
+c_lent|lentement|slowly|pelan|despacio
+c_content|content|happy|senang|contento
+c_triste|triste|sad|sedih|triste
+c_lourd|lourd|heavy|berat|pesado
+c_leger|léger|light|ringan|ligero
+c_ouvert|ouvert|open|terbuka|abierto
+c_ferme|fermé|closed|tertutup|cerrado
+c_bruit|bruyant|noisy|berisik|ruidoso
+c_calme|silencieux|quiet|tenang|silencioso
+s_vue|La vue : avec mes yeux, je vois les couleurs et les visages.|Sight: with my eyes, I see colours and faces.|Penglihatan: dengan mata, aku melihat warna dan wajah.|La vista: con los ojos veo los colores y las caras.
+s_ouie|L'ouïe : avec mes oreilles, j'entends la musique et les voix.|Hearing: with my ears, I hear music and voices.|Pendengaran: dengan telinga, aku mendengar musik dan suara.|El oído: con las orejas oigo la música y las voces.
+s_odorat|L'odorat : avec mon nez, je sens les fleurs et le bon pain.|Smell: with my nose, I smell flowers and fresh bread.|Penciuman: dengan hidung, aku mencium bunga dan roti.|El olfato: con la nariz huelo las flores y el pan.
+s_gout|Le goût : avec ma langue, je goûte le sucré, le salé, l'acide et l'amer.|Taste: with my tongue, I taste sweet, salty, sour and bitter.|Pengecapan: dengan lidah, aku merasakan manis, asin, asam, dan pahit.|El gusto: con la lengua noto lo dulce, lo salado, lo ácido y lo amargo.
+s_toucher|Le toucher : avec ma peau, je sens ce qui est doux, chaud ou qui pique.|Touch: with my skin, I feel what is soft, warm or prickly.|Peraba: dengan kulit, aku merasakan yang lembut, hangat, atau tajam.|El tacto: con la piel siento lo suave, lo caliente o lo que pincha.

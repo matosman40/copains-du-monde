@@ -1,9 +1,9 @@
 // La photo : déguisements qui suivent le visage, miroir magique, smiley à imiter, voix rigolotes, album
 // Tout se calcule sur la tablette. Les photos gardées vont sur le serveur de la maison, nulle part ailleurs.
 import { h, $, $$, P, em, eurl, tap, btn, buddy, routes, go, tell, txt, say, snd, fx, burst, burstOn, confetti, praise, cheerUp, itemById, PALS, pal, setg, au, unlock, musicQuiet, rnd, pick, shuffle, clamp, award, starRow, purse, dpr, lite, picOf, D, save } from './core.js';
-import { scene } from './scene.js'; import { giveQuest } from './story.js'; import { record, closeMic, micOK } from './games.js';
+import { droits } from './droits.js'; import { scene } from './scene.js'; import { giveQuest } from './story.js'; import { record, closeMic, micOK } from './games.js';
 const L = () => PALS[pal()].l, bar = (ctx, back, args) => ctx.el.append(h('header.bar', null, btn('round.home', em(back === 'carte' ? '🏝' : '⬅'), () => go(back, args || {}), 'Retour'), h('span.sp'), purse()));
-export const camOK = () => isSecureContext && !!navigator.mediaDevices?.getUserMedia && setg('camera');
+export const camOK = () => droits.cam && isSecureContext && !!navigator.mediaDevices?.getUserMedia && setg('camera');
 /** sans https, une grosse porte mène au lien sécurisé */
 export const door = () => btn('go.door', [em('🎤'), em('📷'), em('🔓')], () => { location.href = '/lien'; }, 'Ouvrir le lien sécurisé');
 

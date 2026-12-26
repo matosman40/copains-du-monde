@@ -69,7 +69,9 @@ export function picOf(it, cls = 'pic') {
 }
 const SHEET = { poses: ['repos', 'coucou', 'joie', 'colere', 'triste', 'victoire', 'defaite', 'fachee'], visages: ['neutre', 'contente', 'tres_joyeuse', 'fachee', 'colere', 'triste', 'surprise', 'clin'] };
 /** personnage dessiné : .pose(nom), .face(nom), .walk(vrai/faux) */
+const pretes = new Set(); // la marche est chargée d'avance : sinon le personnage disparaît au premier pas
 export function sprite(id, cls = '') {
+  if (!pretes.has(id)) { pretes.add(id); for (const k of ['marche', 'poses']) { const i = new Image(); i.src = `p/${id}-${k}.webp`; i.decode?.().catch(() => { }); (sprite.gardes ||= []).push(i); } }
   const el = h('span.spr' + (cls ? '.' + cls : ''), { 'aria-hidden': 'true' }); let iv, now = 'repos';
   const set = (sheet, i) => { el.style.backgroundImage = `url(p/${id}-${sheet}.webp)`; el.style.backgroundPosition = `${i % 4 / 3 * 100}% ${i > 3 ? 100 : 0}%`; el.dataset.k = sheet; };
   el.pose = (n, ms) => { clearInterval(iv); set('poses', Math.max(0, SHEET.poses.indexOf(n))); if (ms) { clearTimeout(el._t); el._t = setTimeout(() => el.pose(now), ms); } else now = n; return el; };
@@ -219,11 +221,14 @@ export const preload = (...keys) => { if (au.ctx) for (const k of keys) load(k).
 function start(buf, out, rate = 1, gain = 1) {
   const s = au.ctx.createBufferSource(); s.buffer = buf; s.playbackRate.value = rate; const g = au.ctx.createGain(); g.gain.value = gain; s.connect(g).connect(out); s.start(); return s;
 }
-export function hush() { if (talking) { const t = talking; talking = null; try { t.s?.stop(); } catch { } t.done(); duck(); } }
+let ann = null, file = 0;
+/** dit le nom de ce que l'enfant vient de toucher ; la phrase suivante attend son tour */
+export function annonce(url) { if (!au.ctx) return; ann = null; const p = voice(url); const a = ann = limit(p, 2800).catch(() => { }).then(() => { if (ann === a) ann = null; }); }
+export function hush() { file++; if (ann) return; if (talking) { const t = talking; talking = null; try { t.s?.stop(); } catch { } t.done(); duck(); } }
 // une seule voix à la fois ; la promesse se termine à la fin du son
 let vseq = 0; export const seq = () => vseq;
 export function voice(url, rate = 1, backup) {
-  vseq++; hush(); if (!au.ctx) return Promise.resolve();
+  vseq++; hush(); if (!au.ctx) return Promise.resolve(); if (ann) { const n = file; return ann.then(() => n === file ? voice(url, rate, backup) : undefined); }
   return new Promise(res => {
     const me = talking = { done: res }; duck();
     const end = () => { if (talking === me) { talking = null; duck(); } res(); };
@@ -286,7 +291,7 @@ export function go(name, args = {}) {
   };
   screen = ctx; app.append(el); if (fresh && /^(carte|profils|adulte)$/.test(name)) { location.reload(); return ctx; }
   // un écran qui casse ne laisse jamais l'enfant devant une page vide : retour au menu
-  const lost = e => { oops(name, e); if (ctx.alive && el.isConnected) setTimeout(() => ctx.alive && go(name === 'carte' || !P() ? 'profils' : 'carte'), 400); }; try { Promise.resolve(routes[name](ctx, args)).catch(lost); } catch (e) { lost(e); } return ctx;
+  const lost = e => { oops(name, e); if (ctx.alive && el.isConnected) setTimeout(() => ctx.alive && go(name === 'carte' || !P() ? 'profils' : 'carte'), 400); }; try { Promise.resolve(routes[name](ctx, args)).catch(lost); } catch (e) { lost(e); } document.dispatchEvent(new CustomEvent('ecran', { detail: el })); return ctx;
 }
 export const current = () => screen;
 let fresh = false; if ('serviceWorker' in navigator && navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener('controllerchange', () => fresh = true); // nouvelle version : prise au prochain passage par la carte
