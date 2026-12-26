@@ -8,8 +8,12 @@ for k, w in json.load(open(os.path.join(ROOT, 'outils/ency.json'))).items():
     f = os.path.join(OUT, k + '.webp')
     if os.path.exists(f) and cred.get(k, {}).get('w') == w: continue
     try:
-        if w.startswith('File:'): name = w[5:]
-        else: name = next(iter(api('en.wikipedia.org', titles=w, redirects=1, prop='pageimages', piprop='name', pilicense='free')['query']['pages'].values())).get('pageimage')
+        name = None
+        for c in w.split('|'):
+            if c.startswith('File:'):
+                if 'missing' not in next(iter(api('commons.wikimedia.org', titles=c, prop='info')['query']['pages'].values())): name = c[5:]
+            else: name = next(iter(api('en.wikipedia.org', titles=c, redirects=1, prop='pageimages', piprop='name', pilicense='free')['query']['pages'].values())).get('pageimage')
+            if name: break
         if not name: print('SANS IMAGE', k, w); continue
         p = next(iter(api('commons.wikimedia.org', titles='File:' + name, prop='imageinfo', iiprop='url|extmetadata', iiurlwidth=1280, iiextmetadatafilter='LicenseShortName|Artist|LicenseUrl')['query']['pages'].values()))
         i = p['imageinfo'][0]; m = i['extmetadata']; lic = m.get('LicenseShortName', {}).get('value', '')
