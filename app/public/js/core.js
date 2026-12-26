@@ -360,3 +360,6 @@ export const timeUp = () => { const l = Math.max(setg('limit') || 0, setg('limit
 
 for (const ev of ['gesturestart', 'contextmenu', 'dragstart', 'selectstart']) document.addEventListener(ev, e => { if (!e.target.closest?.('input,textarea,.sel')) e.preventDefault(); }, { passive: false });
 document.addEventListener('dblclick', e => e.preventDefault(), { passive: false });
+
+/** photo d'un lieu : dans le jeu, ou gardée par le serveur de la maison */
+export const vu = k => D.places.find(p => p.i === k)?.n ? `v/w_${k}.webp` : `v/${k}.webp`;

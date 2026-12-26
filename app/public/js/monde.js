@@ -1,6 +1,6 @@
 // Le moteur des mondes en 3D : terrain, plantes, ciel, animaux animés. Modèles de Quaternius (CC0).
-let T = null, loader = null; const cache = new Map();
-export async function engine() { if (T) return T; T = await import('../x/trois.js'); loader = new T.GLTFLoader(); loader.setMeshoptDecoder(T.MeshoptDecoder); return T; }
+import { etalonner } from './beau.js'; let T = null, loader = null; const cache = new Map();
+export async function engine() { if (T) return T; T = await import('../x/trois.js'); etalonner(T); loader = new T.GLTFLoader(); loader.setMeshoptDecoder(T.MeshoptDecoder); return T; }
 const load = n => { if (!cache.has(n)) { const p = loader.loadAsync(`g/${n}.glb`).then(g => { tune(g.scene, n); return g; }); cache.set(n, p); p.catch(() => cache.delete(n)); } return cache.get(n); };
 // des couleurs plus vives et plus tendres que les modèles d'origine
 const TINT = { trex: [.02, .25, .16], trice: [.42, .3, .2], stego: [.03, .3, .16], apato: [.5, .2, .2], para: [.12, .3, .18], raptor: [.0, .3, .12], wolf: [0, 0, .12], husky: [0, 0, .06], bull: [.02, .1, .07], sheep: [0, 0, .08] };

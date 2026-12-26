@@ -1,5 +1,5 @@
 // Les Copains du Monde — petit serveur sans dépendance : fichiers du jeu, progrès des enfants, dessins, accès
-import http from 'node:http'; import { gzip } from 'node:zlib'; import https from 'node:https'; import fs from 'node:fs'; import fsp from 'node:fs/promises'; import path from 'node:path'; import { createHash, randomBytes, timingSafeEqual, scryptSync } from 'node:crypto'; import { execFileSync, fork } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { T, openTunnel, closeTunnel } from './tunnel.mjs'; import { langue, openCache } from './langue.mjs'; import { fixe, stable, startFixe } from './fixe.mjs';
+import * as LX from './lieux.mjs'; import http from 'node:http'; import { gzip } from 'node:zlib'; import https from 'node:https'; import fs from 'node:fs'; import fsp from 'node:fs/promises'; import path from 'node:path'; import { createHash, randomBytes, timingSafeEqual, scryptSync } from 'node:crypto'; import { execFileSync, fork } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { T, openTunnel, closeTunnel } from './tunnel.mjs'; import { langue, openCache } from './langue.mjs'; import { fixe, stable, startFixe } from './fixe.mjs';
 const HERE = path.dirname(fileURLToPath(import.meta.url)), PUB = path.join(HERE, 'public'), DATA = process.env.DATA_DIR || '/data', PORT = +(process.env.PORT || 8105), TLS = +(process.env.HTTPS_PORT || 8106);
 const OUT_HTTP = process.env.PUBLIC_HTTP || String(PORT), OUT_HTTPS = process.env.PUBLIC_HTTPS || '', VERSION = process.env.BUILD_SHA?.slice(0, 12) || 'dev' + Date.now();
 openCache(DATA); const EXT = path.join(DATA, 'familles'); fs.mkdirSync(EXT, { recursive: true });
@@ -187,6 +187,7 @@ async function handle(q, r) {
   }
   if (q.method !== 'GET' && q.method !== 'HEAD') return json(r, 405, { error: 'méthode' });
   const f = path.normalize(path.join(PUB, p === '/' ? 'index.html' : p)); if (!f.startsWith(PUB + path.sep)) return json(r, 404, { error: 'inconnu' });
+  { const m = /^\/v\/w_([a-z]{2,20})\.webp$/.exec(p); if (m) { const o = await LX.avoir(m[1]); if (!o) return json(r, 404, { error: 'photo absente' }); r.writeHead(200, { 'content-type': o.t, 'cache-control': 'public, max-age=604800' }); return q.method === 'HEAD' ? r.end() : fs.createReadStream(o.f).on('error', () => r.destroy()).pipe(r); } if (p === '/v/lieux.json') return json(r, 200, await LX.credits()); }
   if (p === '/sw.js') { r.writeHead(200, { 'content-type': MIME.js, 'cache-control': 'no-store' }); return r.end((await fsp.readFile(f, 'utf8')).replace('__VERSION__', VERSION)); }
   return file(q, r, f, /^\/(a|e|f|m|s|p|v|x|k|g|d|i)\//.test(p) ? 'public, max-age=604800' : 'no-cache');
 }
@@ -202,6 +203,7 @@ async function file(q, r, f, cc) {
   h['content-length'] = b - a + 1; r.writeHead(code, h); if (q.method === 'HEAD') return r.end(); fs.createReadStream(f, { start: a, end: b }).on('error', () => r.destroy()).pipe(r);
 }
 const safe = (q, r) => handle(q, r).catch(e => { if (!r.headersSent) json(r, e.code >= 400 && e.code < 600 ? e.code : e instanceof URIError || e instanceof TypeError ? 400 : 500, { error: 'erreur' }); else r.destroy(); if (!(e.code >= 400 && e.code < 500)) console.error(e.message); });
+try { LX.ouvrir(DATA, JSON.parse(fs.readFileSync(path.join(PUB, 'lieux.json'), 'utf8'))); } catch (e) { console.error('Photos des lieux :', e.message); }
 http.createServer(safe).listen(PORT, () => { console.log(`Les Copains du Monde ${VERSION} : http://localhost:${PORT}`); openTunnel(PORT); startFixe({ data: DATA, host: () => T.host, on: () => CL().fixe }); });
 let tlsOn = false; if (OUT_HTTPS) try { // certificat fait maison, pour avoir le micro sur le réseau local
   const K = path.join(DATA, 'tls.key'), C = path.join(DATA, 'tls.crt'); if (!fs.existsSync(C) || Date.now() - fs.statSync(C).mtimeMs > 700 * 864e5) execFileSync('openssl', ['req', '-x509', '-newkey', 'ec', '-pkeyopt', 'ec_paramgen_curve:prime256v1', '-nodes', '-days', '800', '-subj', '/CN=Les Copains du Monde', '-addext', 'subjectAltName=DNS:copains.local', '-addext', 'extendedKeyUsage=serverAuth', '-keyout', K, '-out', C], { stdio: 'ignore' }); https.createServer({ key: fs.readFileSync(K), cert: fs.readFileSync(C) }, safe).listen(TLS); tlsOn = true;

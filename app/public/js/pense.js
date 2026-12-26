@@ -1,0 +1,18 @@
+// Pense-bêtes du quotidien : des listes en images, que l'on écoute, que l'on coche, et que l'on imprime pour le frigo
+import { h, $, $$, D, P, save, em, obj, ico, tap, btn, routes, go, voice, av, snd, fx, setg, award, burstOn, confetti, today, hush } from './core.js';
+import { tete } from './temps.js'; import { scene } from './scene.js';
+const T = k => D.cod[k][setg('ui')];
+const L = { matin: ['🌅', '#ff9a3a', '🚽🥣🪥🪮👕🛏'], ecole: ['🎒', '#3f8cff', '🎒💧🍎🧸🧥💋'], retour: ['🏡', '#22a565', '👟🧼🍌💬⚽'], repas: ['🍽', '#e5564a', '🧼🍴🪑🥦🙏🧽'], soir: ['🌙', '#6a5cf0', '🧸🛁🪥🚽📖😴'], mains: ['🚽', '#19b5c9', '🚪🧻🚽🧼🖐'], dehors: ['🚸', '#e0a019', '🤝🚦🚗🚲👒👪'], aide: ['🚨', '#ff5a8a', '🌬💬🙋📞🏠'] }, SEG = s => [...new Intl.Segmenter('fr', { granularity: 'grapheme' }).segment(s)].map(x => x.segment);
+const couper = s => { try { return SEG(s); } catch { return [...s]; } };
+const fait = k => { const p = P(), d = today(); if (p.pb?.d !== d) p.pb = { d }; return p.pb[k] ||= []; };
+routes.pense = ctx => { ctx.el.append(scene('atelier'), h('header.bar', null, btn('round.home', em('⬅'), () => go('faire', { f: 'grandir' }), 'Retour'), h('span.sp')), h('div.fpage', null, h('div.fgrid', null, ...Object.entries(L).map(([k, [e, c, s]]) => { const n = couper(s).length, f = fait(k).length; return tap(h('button.mcard', { type: 'button' }, h('span.bac', { style: `background:linear-gradient(#fff,${c}55)` }, obj(e)), h('b.sel', null, T('w_' + k)), h('span.pbj', null, ...Array.from({ length: n }, (_, i) => h('i' + (i < f ? '.ok' : ''), { style: `--c:${c}` })))), () => { hush(); go('liste', { k }); }); })))); ctx.wait(300).then(() => voice(av(setg('ui'), 'cc_i_pense')).catch(() => { })); };
+routes.liste = (ctx, { k }) => {
+  tete(ctx, 'pense', 'cc_', 'grandir'); $('.home', ctx.el).replaceWith(btn('round.home', em('⬅'), () => go('pense'), 'Retour')); const [, c, s] = L[k], E = couper(s), F = fait(k); let dit = 0;
+  const box = h('div.pbl', null, ...E.map((e, i) => tap(h('button.pbc' + (F.includes(i) ? '.ok' : ''), { type: 'button', style: `--c:${c}` }, h('span.pbn.sel', null, i + 1), h('span.bimg', null, obj(e)), h('b.sel', null, T(`w_${k}${i + 1}`)), h('span.pbk', null, ico('check-g'))), async x => { const b = x.currentTarget, on = b.classList.toggle('ok'), n = ++dit; if (on) { F.push(i); snd.good(); burstOn(b, 14); } else { F.splice(F.indexOf(i), 1); snd.pop(); } save(); await ctx.dit(`w_${k}${i + 1}`); if (on && F.length === E.length && n === dit && ctx.alive) { confetti(); fx('win'); const p = P(); if (!(p.pb.g ||= []).includes(k)) { p.pb.g.push(k); award(2); save(); } ctx.dit('w_fini'); } })));
+  ctx.el.append(box, btn('round.pbi', ico('printer-k'), () => imprimer([k]), 'Imprimer')); ctx.dit('w_' + k);
+};
+/** feuille A4 pour le frigo ; la fiche « mon adresse » se remplit à la main, rien n'est enregistré */
+export function imprimer(K = Object.keys(L)) {
+  $('.pbprint')?.remove(); const fr = { matin: 1 }; void fr; const page = k => { const [, c, s] = L[k]; return h('section.pbp', { style: `--c:${c}` }, h('h1', null, T('w_' + k)), h('div.pbg', null, ...couper(s).map((e, i) => h('div', null, obj(e), h('p', null, h('b', null, `${i + 1}. `), T(`w_${k}${i + 1}`)), h('i')))), k === 'aide' ? h('div.pba', null, ...['Mon nom', 'Mon adresse', 'Téléphone de maman', 'Téléphone de papa'].map(x => h('p', null, x + ' : ', h('u')))) : null); };
+  const o = h('div.pbprint', null, ...K.map(page)); document.body.append(o); document.body.classList.add('impr'); const fin = () => { document.body.classList.remove('impr'); o.remove(); removeEventListener('afterprint', fin); }; addEventListener('afterprint', fin); Promise.all($$('img', o).map(i => i.decode().catch(() => { }))).then(() => { window.print(); setTimeout(fin, 60000); });
+}

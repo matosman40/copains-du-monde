@@ -1,0 +1,147 @@
+t_planetes|Les planètes|The planets|Planet-planet|Los planetas
+t_signes|La langue des signes|Sign language|Bahasa isyarat|La lengua de signos
+t_morse|Le morse|Morse code|Kode Morse|El código morse
+t_braille|Le braille|Braille|Huruf Braille|El braille
+t_urgence|Qui appeler ?|Who to call?|Telepon siapa?|¿A quién llamar?
+t_reflexes|Les bons réflexes|What should I do?|Apa yang harus dilakukan?|Los buenos reflejos
+i_planetes|Huit planètes tournent autour du Soleil. Touche-les pour les découvrir.|Eight planets travel around the Sun. Tap them to discover them.|Delapan planet mengelilingi Matahari. Sentuh untuk mengenalnya.|Ocho planetas giran alrededor del Sol. Tócalos para descubrirlos.
+p_mercure|Mercure est la plus petite planète, et la plus proche du Soleil.|Mercury is the smallest planet, and the closest to the Sun.|Merkurius adalah planet terkecil dan paling dekat dengan Matahari.|Mercurio es el planeta más pequeño y el más cercano al Sol.
+p_venus|Vénus est la plus chaude. On la voit briller très fort, le soir ou le matin.|Venus is the hottest. It shines very brightly in the evening or the morning.|Venus adalah yang paling panas. Ia bersinar terang di sore atau pagi hari.|Venus es el más caliente. Brilla mucho por la tarde o por la mañana.
+p_terre|La Terre, c'est chez nous ! Elle a de l'eau, de l'air et des êtres vivants.|Earth is our home! It has water, air and living things.|Bumi adalah rumah kita! Ada air, udara, dan makhluk hidup.|¡La Tierra es nuestra casa! Tiene agua, aire y seres vivos.
+p_mars|Mars est rouge, à cause de la rouille dans son sol. Des robots y roulent.|Mars is red because of the rust in its soil. Robots drive around on it.|Mars berwarna merah karena karat di tanahnya. Ada robot yang berjalan di sana.|Marte es rojo por el óxido de su suelo. Hay robots que circulan por él.
+p_jupiter|Jupiter est la plus grosse planète. Sa tache rouge est une tempête géante.|Jupiter is the biggest planet. Its red spot is a giant storm.|Jupiter adalah planet terbesar. Bintik merahnya adalah badai raksasa.|Júpiter es el planeta más grande. Su mancha roja es una tormenta gigante.
+p_saturne|Saturne a de grands anneaux, faits de glace et de cailloux.|Saturn has big rings, made of ice and rocks.|Saturnus punya cincin besar dari es dan batu.|Saturno tiene grandes anillos de hielo y piedras.
+p_uranus|Uranus est une planète glacée, qui tourne couchée sur le côté.|Uranus is an icy planet that spins lying on its side.|Uranus adalah planet es yang berputar sambil rebah miring.|Urano es un planeta helado que gira tumbado de lado.
+p_neptune|Neptune est toute bleue. C'est la plus loin du Soleil, et le vent y souffle très fort.|Neptune is all blue. It is the farthest from the Sun, and the wind blows very hard there.|Neptunus berwarna biru. Ia paling jauh dari Matahari, dan anginnya sangat kencang.|Neptuno es azul. Es el más lejano del Sol y el viento sopla muy fuerte.
+i_signes|Certaines personnes n'entendent pas. Elles parlent avec les mains ! Touche un mot, et fais le même geste.|Some people cannot hear. They talk with their hands! Tap a word and make the same sign. These are French signs.|Ada orang yang tidak bisa mendengar. Mereka berbicara dengan tangan! Sentuh kata, lalu tiru gerakannya. Ini isyarat Prancis.|Algunas personas no oyen. ¡Hablan con las manos! Toca una palabra y haz el mismo gesto. Son signos franceses.
+g_bonjour|Bonjour. La main à plat part de la bouche, et descend vers l'avant.|Hello. The flat hand starts at the mouth, and moves down and forward.|Halo. Tangan datar mulai dari mulut, lalu turun ke depan.|Hola. La mano plana sale de la boca y baja hacia delante.
+g_merci|Merci. C'est presque comme bonjour : la main part du menton et s'avance, avec un sourire.|Thank you. It is almost like hello: the hand starts at the chin and moves forward, with a smile.|Terima kasih. Hampir sama dengan halo: tangan mulai dari dagu lalu maju, sambil tersenyum.|Gracias. Es casi como hola: la mano sale de la barbilla y avanza, con una sonrisa.
+g_stp|S'il te plaît. La main glisse le long de la joue, de haut en bas.|Please. The hand slides down along the cheek.|Tolong. Tangan meluncur di pipi dari atas ke bawah.|Por favor. La mano se desliza por la mejilla, de arriba abajo.
+g_pardon|Pardon. Une main frotte l'autre, en tournant.|Sorry. One hand rubs the other in circles.|Maaf. Satu tangan menggosok tangan lain sambil berputar.|Perdón. Una mano frota la otra, girando.
+g_revoir|Au revoir. On agite la main.|Goodbye. We wave our hand.|Sampai jumpa. Kita melambaikan tangan.|Adiós. Agitamos la mano.
+g_maman|Maman. Le bout des doigts tapote la joue, deux fois.|Mum. The fingertips tap the cheek twice.|Mama. Ujung jari menepuk pipi dua kali.|Mamá. La punta de los dedos toca la mejilla dos veces.
+g_papa|Papa. Les doigts se rejoignent deux fois sous le nez, comme pour dessiner une moustache.|Dad. The fingers meet twice under the nose, as if drawing a moustache.|Papa. Jari-jari bertemu dua kali di bawah hidung, seperti menggambar kumis.|Papá. Los dedos se juntan dos veces bajo la nariz, como dibujando un bigote.
+g_manger|Manger. Les doigts se serrent en bec de canard, et vont deux fois vers la bouche.|Eat. The fingers close like a duck's beak, and go to the mouth twice.|Makan. Jari-jari dirapatkan seperti paruh bebek, lalu ke mulut dua kali.|Comer. Los dedos se juntan como un pico de pato y van dos veces a la boca.
+g_boire|Boire. Le poing fermé, le pouce va vers la bouche, comme une bouteille.|Drink. Make a fist: the thumb goes to the mouth, like a bottle.|Minum. Tangan mengepal, ibu jari ke mulut seperti botol.|Beber. Con el puño cerrado, el pulgar va a la boca, como una botella.
+g_dormir|Dormir. La tête se penche sur la main ouverte, les yeux fermés.|Sleep. The head leans on the open hand, with the eyes closed.|Tidur. Kepala bersandar di tangan yang terbuka, mata terpejam.|Dormir. La cabeza se apoya en la mano abierta, con los ojos cerrados.
+g_encore|Encore. Le bout des doigts tapote la paume de l'autre main, deux fois.|Again. The fingertips tap the palm of the other hand twice.|Lagi. Ujung jari menepuk telapak tangan lain dua kali.|Otra vez. La punta de los dedos toca dos veces la palma de la otra mano.
+g_bravo|Bravo. Les deux mains en l'air, on les fait tourner. C'est l'applaudissement des sourds !|Well done. Both hands up, and twist them. This is how deaf people clap!|Bravo. Kedua tangan diangkat dan diputar-putar. Begitulah cara teman tuli bertepuk tangan!|Bravo. Las dos manos arriba, y las giramos. ¡Así aplauden las personas sordas!
+n_bonjour|bonjour|hello|halo|hola
+n_merci|merci|thank you|terima kasih|gracias
+n_stp|s'il te plaît|please|tolong|por favor
+n_pardon|pardon|sorry|maaf|perdón
+n_revoir|au revoir|goodbye|sampai jumpa|adiós
+n_maman|maman|mum|mama|mamá
+n_papa|papa|dad|papa|papá
+n_manger|manger|eat|makan|comer
+n_boire|boire|drink|minum|beber
+n_dormir|dormir|sleep|tidur|dormir
+n_encore|encore|again|lagi|otra vez
+n_bravo|bravo|well done|bravo|bravo
+i_morse|Le morse, c'est un code avec des sons : un point est court, un trait est long. Touche une lettre pour l'écouter.|Morse is a code made of sounds: a dot is short, a dash is long. Tap a letter to hear it.|Kode Morse memakai bunyi: titik itu pendek, garis itu panjang. Sentuh huruf untuk mendengar.|El morse es un código de sonidos: un punto es corto, una raya es larga. Toca una letra para oírla.
+m_sos|Trois courts, trois longs, trois courts : S O S. Partout dans le monde, ça veut dire : au secours !|Three short, three long, three short: S O S. All over the world, it means: help!|Tiga pendek, tiga panjang, tiga pendek: S O S. Di seluruh dunia artinya: tolong!|Tres cortos, tres largos, tres cortos: S O S. En todo el mundo significa: ¡socorro!
+m_nom|Voici ton prénom en morse.|Here is your name in Morse code.|Ini namamu dalam kode Morse.|Este es tu nombre en morse.
+m_toi|À toi ! Appuie court pour un point, long pour un trait.|Your turn! Press short for a dot, long for a dash.|Giliranmu! Tekan sebentar untuk titik, lama untuk garis.|¡Te toca! Pulsa corto para un punto, largo para una raya.
+i_braille|Les personnes aveugles lisent avec les doigts. Chaque lettre est faite de petits points en relief. Touche une lettre.|Blind people read with their fingers. Each letter is made of small raised dots. Tap a letter.|Orang tunanetra membaca dengan jari. Setiap huruf dibuat dari titik-titik timbul. Sentuh satu huruf.|Las personas ciegas leen con los dedos. Cada letra tiene puntitos en relieve. Toca una letra.
+b_nom|Voici ton prénom en braille. Tu peux le faire avec de la pâte à modeler !|Here is your name in Braille. You can make it with modelling clay!|Ini namamu dalam huruf Braille. Kamu bisa membuatnya dengan plastisin!|Este es tu nombre en braille. ¡Puedes hacerlo con plastilina!
+i_urgence|En France, si quelqu'un est en danger, on appelle ces numéros. C'est gratuit. On n'appelle jamais pour jouer.|In France, if someone is in danger, we call these numbers. It is free. We never call them as a game.|Di Prancis, kalau ada orang dalam bahaya, kita telepon nomor ini. Gratis. Jangan pernah menelepon untuk main-main.|En Francia, si alguien está en peligro, llamamos a estos números. Es gratis. Nunca se llama para jugar.
+u_112|Le un, un, deux. Il marche partout en Europe, pour toutes les urgences. Si tu ne dois en retenir qu'un, c'est lui !|One, one, two. It works everywhere in Europe, for every emergency. If you remember only one, this is it!|Satu, satu, dua. Berlaku di seluruh Eropa untuk semua keadaan darurat. Kalau hanya ingat satu, ingat yang ini!|Uno, uno, dos. Funciona en toda Europa, para todas las emergencias. ¡Si solo recuerdas uno, que sea este!
+u_15|Le quinze : le SAMU, ce sont les médecins. On l'appelle si quelqu'un est très malade ou ne se réveille pas.|Fifteen: the emergency doctors. We call if someone is very ill or does not wake up.|Lima belas: dokter gawat darurat. Kita telepon kalau ada yang sakit parah atau tidak bangun.|El quince: los médicos de urgencias. Llamamos si alguien está muy enfermo o no se despierta.
+u_18|Le dix-huit : les pompiers. Pour le feu, et pour les accidents.|Eighteen: the firefighters. For fires, and for accidents.|Delapan belas: pemadam kebakaran. Untuk kebakaran dan kecelakaan.|El dieciocho: los bomberos. Para el fuego y los accidentes.
+u_17|Le dix-sept : la police et la gendarmerie. Quand quelqu'un fait du mal, ou en cas de danger.|Seventeen: the police. When someone is hurting others, or in case of danger.|Tujuh belas: polisi. Kalau ada yang menyakiti orang lain, atau ada bahaya.|El diecisiete: la policía. Cuando alguien hace daño o hay peligro.
+u_114|Le cent quatorze : pour les personnes qui n'entendent pas ou ne peuvent pas parler. On écrit un message.|One hundred and fourteen: for people who cannot hear or speak. They write a message.|Seratus empat belas: untuk orang yang tidak bisa mendengar atau berbicara. Mereka menulis pesan.|El ciento catorce: para quienes no oyen o no pueden hablar. Escriben un mensaje.
+u_119|Le cent dix-neuf : pour les enfants. Si un grand te fait du mal, tu peux appeler, ou le dire à un adulte de confiance.|One hundred and nineteen: for children. If a grown-up hurts you, you can call, or tell an adult you trust.|Seratus sembilan belas: untuk anak-anak. Kalau ada orang dewasa yang menyakitimu, kamu boleh menelepon, atau bilang pada orang dewasa yang kamu percaya.|El ciento diecinueve: para los niños. Si un mayor te hace daño, puedes llamar o contárselo a un adulto de confianza.
+u_dire|Au téléphone, dis ton nom, où tu es, et ce qui se passe. Et ne raccroche pas le premier !|On the phone, say your name, where you are, and what is happening. And do not hang up first!|Di telepon, sebutkan namamu, di mana kamu, dan apa yang terjadi. Jangan tutup telepon duluan!|Por teléfono, di tu nombre, dónde estás y qué pasa. ¡Y no cuelgues tú primero!
+i_reflexes|Que faut-il faire ? Écoute bien, et choisis la bonne image.|What should you do? Listen carefully and choose the right picture.|Apa yang harus dilakukan? Dengar baik-baik, lalu pilih gambar yang benar.|¿Qué hay que hacer? Escucha bien y elige la imagen correcta.
+r1q|Tu es perdu dans un magasin.|You are lost in a shop.|Kamu tersesat di toko.|Te has perdido en una tienda.
+r1b|Je m'arrête, et je demande à une personne qui travaille ici.|I stop, and I ask someone who works here.|Aku berhenti, lalu bertanya pada orang yang bekerja di sini.|Me paro y pregunto a una persona que trabaja aquí.
+r1m|Je sors dans la rue tout seul.|I go out into the street alone.|Aku keluar ke jalan sendirian.|Salgo solo a la calle.
+r2q|Il y a de la fumée dans la maison.|There is smoke in the house.|Ada asap di rumah.|Hay humo en la casa.
+r2b|Je me baisse, je sors vite, et je ne reviens pas chercher mes jouets.|I get down low, get out fast, and never go back for my toys.|Aku merunduk, cepat keluar, dan tidak kembali mengambil mainan.|Me agacho, salgo rápido y no vuelvo a por mis juguetes.
+r2m|Je me cache sous le lit.|I hide under the bed.|Aku bersembunyi di bawah tempat tidur.|Me escondo debajo de la cama.
+r3q|Tu t'es brûlé la main.|You have burned your hand.|Tanganmu terbakar.|Te has quemado la mano.
+r3b|Je mets ma main longtemps sous l'eau du robinet, ni chaude ni glacée, et j'appelle un adulte.|I hold my hand under the tap for a long time, not hot and not icy, and I call an adult.|Aku menaruh tangan lama di bawah air keran, tidak panas dan tidak sedingin es, lalu memanggil orang dewasa.|Pongo la mano mucho rato bajo el grifo, ni caliente ni helada, y llamo a un adulto.
+r3m|Je mets du beurre dessus.|I put butter on it.|Aku mengoleskan mentega.|Le pongo mantequilla.
+r4q|Quelqu'un ne se réveille pas, même quand tu lui parles.|Someone will not wake up, even when you talk to them.|Seseorang tidak bangun, walaupun kamu ajak bicara.|Alguien no se despierta, aunque le hables.
+r4b|J'appelle le un, un, deux, et je vais chercher un adulte.|I call one, one, two, and I go and get an adult.|Aku menelepon satu, satu, dua, dan mencari orang dewasa.|Llamo al uno, uno, dos y busco a un adulto.
+r4m|Je retourne jouer sans rien dire.|I go back to playing and say nothing.|Aku main lagi dan diam saja.|Vuelvo a jugar sin decir nada.
+r5q|Tu trouves des cachets ou un produit pour le ménage.|You find some pills or a cleaning product.|Kamu menemukan obat atau cairan pembersih.|Encuentras pastillas o un producto de limpieza.
+r5b|Je ne touche pas, et je le dis à un adulte.|I do not touch it, and I tell an adult.|Aku tidak menyentuhnya, dan bilang pada orang dewasa.|No lo toco y se lo digo a un adulto.
+r5m|Je goûte pour voir.|I taste it to see.|Aku mencicipinya.|Lo pruebo a ver.
+r6q|Une personne que tu ne connais pas te demande de la suivre.|Someone you do not know asks you to go with them.|Orang yang tidak kamu kenal mengajakmu pergi.|Alguien que no conoces te pide que le sigas.
+r6b|Je dis non très fort, et je cours vers un adulte que je connais.|I say no very loudly, and run to an adult I know.|Aku bilang tidak dengan keras, lalu lari ke orang dewasa yang kukenal.|Digo que no muy fuerte y corro hacia un adulto que conozco.
+r6m|Je pars avec elle.|I go with them.|Aku ikut dengannya.|Me voy con esa persona.
+r7q|Il y a un orage, et tu es dehors.|There is a thunderstorm, and you are outside.|Ada badai petir, dan kamu di luar.|Hay tormenta y estás fuera.
+r7b|Je rentre dans une maison ou dans une voiture, loin des arbres isolés.|I go inside a house or a car, away from lone trees.|Aku masuk ke rumah atau mobil, jauh dari pohon yang berdiri sendiri.|Entro en una casa o en un coche, lejos de los árboles aislados.
+r7m|Je me mets sous un grand arbre tout seul.|I stand under a big tree on its own.|Aku berteduh di bawah satu pohon besar.|Me pongo debajo de un árbol grande y solo.
+r8q|Tu saignes du genou.|Your knee is bleeding.|Lututmu berdarah.|Te sangra la rodilla.
+r8b|J'appuie avec un tissu propre, et je vais voir un adulte.|I press with a clean cloth, and go to an adult.|Aku menekannya dengan kain bersih, lalu menemui orang dewasa.|Aprieto con un paño limpio y busco a un adulto.
+r8m|Je le cache et je ne dis rien.|I hide it and say nothing.|Aku menyembunyikannya dan diam saja.|Lo escondo y no digo nada.
+t_respire|Je respire|I breathe|Aku bernapas|Respiro
+t_cinq|Le jeu des cinq|The five game|Permainan lima|El juego del cinco
+i_respire|Regarde la fleur. Quand elle s'ouvre, inspire par le nez. Quand elle se ferme, souffle doucement.|Look at the flower. When it opens, breathe in through your nose. When it closes, blow out gently.|Lihat bunganya. Saat mekar, tarik napas lewat hidung. Saat menutup, hembuskan pelan-pelan.|Mira la flor. Cuando se abre, coge aire por la nariz. Cuando se cierra, sopla despacio.
+z_in|Inspire…|Breathe in…|Tarik napas…|Coge aire…
+z_out|Souffle doucement…|Blow out gently…|Hembuskan pelan…|Sopla despacio…
+z_fin|Comment te sens-tu maintenant ? Tu peux revenir ici quand tu veux.|How do you feel now? You can come back here whenever you want.|Bagaimana perasaanmu sekarang? Kamu boleh kembali ke sini kapan saja.|¿Cómo te sientes ahora? Puedes volver aquí cuando quieras.
+i_cinq|Tu as peur, ou tu t'inquiètes ? Pose tes pieds bien à plat, et jouons avec tes sens.|Are you scared or worried? Put your feet flat on the floor, and let us play with your senses.|Kamu takut atau khawatir? Letakkan kakimu rata di lantai, dan ayo bermain dengan indramu.|¿Tienes miedo o estás preocupado? Pon los pies bien planos y juguemos con tus sentidos.
+q_1|Montre cinq choses que tu vois autour de toi. Touche un rond à chaque fois.|Point to five things you can see around you. Tap a circle each time.|Tunjuk lima benda yang kamu lihat. Sentuh satu lingkaran setiap kali.|Señala cinco cosas que ves a tu alrededor. Toca un círculo cada vez.
+q_2|Touche quatre choses avec tes mains. C'est doux, froid, dur ?|Touch four things with your hands. Are they soft, cold, hard?|Sentuh empat benda dengan tanganmu. Lembut, dingin, atau keras?|Toca cuatro cosas con las manos. ¿Son suaves, frías, duras?
+q_3|Chut… Écoute trois bruits différents.|Shh… Listen for three different sounds.|Ssst… Dengarkan tiga suara yang berbeda.|Chis… Escucha tres ruidos distintos.
+q_4|Cherche deux odeurs.|Find two smells.|Cari dua bau.|Busca dos olores.
+q_5|Et maintenant, dis-toi une chose gentille.|And now, say one kind thing to yourself.|Dan sekarang, katakan satu hal yang baik untuk dirimu.|Y ahora, dite una cosa bonita.
+t_pense|Mes pense-bêtes|My checklists|Daftar pengingatku|Mis recordatorios
+i_pense|Choisis une liste. Touche chaque image quand c'est fait.|Choose a list. Tap each picture when it is done.|Pilih satu daftar. Sentuh setiap gambar kalau sudah selesai.|Elige una lista. Toca cada imagen cuando esté hecho.
+w_fini|Bravo, tout est fait !|Well done, everything is done!|Hebat, semuanya sudah selesai!|¡Muy bien, todo está hecho!
+w_matin|Le matin|In the morning|Pagi hari|Por la mañana
+w_matin1|Je vais aux toilettes.|I go to the toilet.|Aku ke toilet.|Voy al baño.
+w_matin2|Je mange mon petit déjeuner.|I eat my breakfast.|Aku sarapan.|Desayuno.
+w_matin3|Je me brosse les dents.|I brush my teeth.|Aku menyikat gigi.|Me cepillo los dientes.
+w_matin4|Je me lave le visage et je me coiffe.|I wash my face and brush my hair.|Aku mencuci muka dan menyisir rambut.|Me lavo la cara y me peino.
+w_matin5|Je m'habille.|I get dressed.|Aku berpakaian.|Me visto.
+w_matin6|Je fais mon lit.|I make my bed.|Aku merapikan tempat tidur.|Hago la cama.
+w_ecole|Avant de partir|Before leaving|Sebelum berangkat|Antes de salir
+w_ecole1|Mon sac est prêt.|My bag is ready.|Tasku sudah siap.|Mi mochila está lista.
+w_ecole2|J'ai ma gourde d'eau.|I have my water bottle.|Aku membawa botol minum.|Llevo mi botella de agua.
+w_ecole3|J'ai mon goûter.|I have my snack.|Aku membawa bekal.|Llevo mi merienda.
+w_ecole4|J'ai mon doudou, si j'en ai besoin.|I have my teddy, if I need it.|Aku membawa bonekaku, kalau perlu.|Llevo mi peluche, si lo necesito.
+w_ecole5|Je mets mon manteau et mes chaussures.|I put on my coat and shoes.|Aku memakai jaket dan sepatu.|Me pongo el abrigo y los zapatos.
+w_ecole6|Je fais un bisou et je dis au revoir.|I give a kiss and say goodbye.|Aku memberi ciuman dan pamit.|Doy un beso y digo adiós.
+w_retour|En rentrant|Back at home|Saat pulang|Al volver a casa
+w_retour1|Je range mes chaussures et mon manteau.|I put away my shoes and my coat.|Aku menyimpan sepatu dan jaket.|Guardo los zapatos y el abrigo.
+w_retour2|Je me lave les mains avec du savon.|I wash my hands with soap.|Aku mencuci tangan dengan sabun.|Me lavo las manos con jabón.
+w_retour3|Je prends un goûter et de l'eau.|I have a snack and some water.|Aku makan camilan dan minum air.|Meriendo y bebo agua.
+w_retour4|Je raconte ma journée.|I talk about my day.|Aku bercerita tentang hariku.|Cuento cómo ha ido mi día.
+w_retour5|Je joue, dehors si je peux.|I play, outside if I can.|Aku bermain, di luar kalau bisa.|Juego, fuera si puedo.
+w_repas|À table|At the table|Di meja makan|En la mesa
+w_repas1|Je me lave les mains.|I wash my hands.|Aku mencuci tangan.|Me lavo las manos.
+w_repas2|J'aide à mettre la table.|I help set the table.|Aku membantu menyiapkan meja.|Ayudo a poner la mesa.
+w_repas3|Je reste assis, et je mange doucement.|I stay seated, and eat slowly.|Aku duduk dan makan pelan-pelan.|Me quedo sentado y como despacio.
+w_repas4|Je goûte un petit peu de tout.|I taste a little of everything.|Aku mencicipi semuanya sedikit.|Pruebo un poco de todo.
+w_repas5|Je dis s'il te plaît, et merci.|I say please and thank you.|Aku bilang tolong dan terima kasih.|Digo por favor y gracias.
+w_repas6|Je débarrasse mon assiette.|I clear my plate.|Aku membereskan piringku.|Recojo mi plato.
+w_soir|Le soir|In the evening|Malam hari|Por la noche
+w_soir1|Je range mes jouets.|I tidy up my toys.|Aku membereskan mainanku.|Recojo mis juguetes.
+w_soir2|Je me lave, puis je mets mon pyjama.|I wash, then put on my pyjamas.|Aku mandi, lalu memakai piama.|Me lavo y me pongo el pijama.
+w_soir3|Je me brosse les dents pendant deux minutes.|I brush my teeth for two minutes.|Aku menyikat gigi selama dua menit.|Me cepillo los dientes durante dos minutos.
+w_soir4|Je vais aux toilettes.|I go to the toilet.|Aku ke toilet.|Voy al baño.
+w_soir5|J'écoute une histoire.|I listen to a story.|Aku mendengarkan cerita.|Escucho un cuento.
+w_soir6|J'éteins la lumière, et je dors dans mon lit.|I turn off the light, and sleep in my bed.|Aku mematikan lampu dan tidur di tempat tidurku.|Apago la luz y duermo en mi cama.
+w_mains|Aux toilettes|Going to the toilet|Di toilet|En el baño
+w_mains1|Je ferme la porte.|I close the door.|Aku menutup pintu.|Cierro la puerta.
+w_mains2|Je m'essuie bien.|I wipe myself well.|Aku membersihkan diri.|Me limpio bien.
+w_mains3|Je tire la chasse d'eau.|I flush.|Aku menyiram toilet.|Tiro de la cadena.
+w_mains4|Je me lave les mains avec du savon.|I wash my hands with soap.|Aku mencuci tangan dengan sabun.|Me lavo las manos con jabón.
+w_mains5|Je m'essuie les mains.|I dry my hands.|Aku mengeringkan tangan.|Me seco las manos.
+w_dehors|Quand on sort|When we go out|Saat keluar rumah|Cuando salimos
+w_dehors1|Je donne la main dans la rue.|I hold hands in the street.|Aku bergandengan tangan di jalan.|Doy la mano en la calle.
+w_dehors2|Au feu, j'attends le bonhomme vert, et je regarde des deux côtés.|At the lights, I wait for the green man, and look both ways.|Di lampu merah, aku menunggu orang hijau dan melihat ke dua arah.|En el semáforo, espero al muñeco verde y miro a los dos lados.
+w_dehors3|En voiture, j'attache ma ceinture.|In the car, I fasten my seat belt.|Di mobil, aku memasang sabuk pengaman.|En el coche, me abrocho el cinturón.
+w_dehors4|À vélo, je mets mon casque.|On my bike, I wear my helmet.|Saat bersepeda, aku memakai helm.|En bici, me pongo el casco.
+w_dehors5|Au soleil : un chapeau, de la crème et de l'eau.|In the sun: a hat, sun cream and water.|Di bawah matahari: topi, tabir surya, dan air.|Al sol: gorro, crema y agua.
+w_dehors6|Je reste là où mes parents me voient.|I stay where my parents can see me.|Aku tetap di tempat yang terlihat oleh orang tuaku.|Me quedo donde mis padres me vean.
+w_aide|Si ça ne va pas|When things go wrong|Kalau ada masalah|Si algo va mal
+w_aide1|Je m'arrête, et je respire trois fois.|I stop, and breathe three times.|Aku berhenti dan menarik napas tiga kali.|Me paro y respiro tres veces.
+w_aide2|Je dis ce que je ressens.|I say how I feel.|Aku mengatakan perasaanku.|Digo lo que siento.
+w_aide3|Je demande de l'aide à un adulte.|I ask a grown-up for help.|Aku meminta bantuan orang dewasa.|Pido ayuda a un adulto.
+w_aide4|En cas de danger, j'appelle le un, un, deux.|If there is danger, I call one, one, two.|Kalau ada bahaya, aku menelepon satu, satu, dua.|Si hay peligro, llamo al uno, uno, dos.
+w_aide5|Je connais mon nom, mon adresse et le téléphone de mes parents.|I know my name, my address and my parents' phone number.|Aku hafal namaku, alamatku, dan nomor telepon orang tuaku.|Sé mi nombre, mi dirección y el teléfono de mis padres.

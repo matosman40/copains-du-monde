@@ -1,6 +1,6 @@
 // L'établi : une scène 3D et de vrais gestes (gratter, taper, poser, tenir, tourner, pomper). Tout est fabriqué ici, sans modèle à télécharger.
 import { h, em, ico, tap, btn, snd, au, setg, dpr, lite, oops, calm } from './core.js';
-import { engine, model, beast } from './monde.js';
+import { engine, model, beast } from './monde.js'; import { relief, lueur, rayons, herbe, miroir, vent } from './beau.js';
 export let T = null; const PI = Math.PI, lerp = (a, b, k) => a + (b - a) * k, cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), ease = k => k < .5 ? 2 * k * k : 1 - (2 - 2 * k) ** 2 / 2;
 export { PI, lerp, cl, ease, model, beast };
 /* ---------- Matières ---------- */
@@ -13,10 +13,10 @@ export function tex(kind, a, b, rep = 1) {
   if (kind === 'toile') { q.globalAlpha = .13; for (let i = 0; i < 256; i += 4) { q.fillRect(i, 0, 1.6, 256); q.fillRect(0, i, 256, 1.6); } }
   if (kind === 'carreaux') { q.globalAlpha = 1; for (let i = 0; i < 256; i += 64) { q.fillRect(i, 0, 3, 256); q.fillRect(0, i, 256, 3); } }
   if (kind === 'briques') { q.globalAlpha = .9; for (let j = 0; j < 8; j++) { q.fillRect(0, j * 32, 256, 4); for (let i = 0; i < 4; i++) q.fillRect(i * 64 + (j % 2) * 32, j * 32, 4, 32); } }
-  const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.wrapS = t.wrapT = T.RepeatWrapping; t.repeat.set(rep, rep); t.anisotropy = 4; TEX.set(key, t); return t;
+  const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.wrapS = t.wrapT = T.RepeatWrapping; t.repeat.set(rep, rep); t.anisotropy = 4; t.userData.bois = kind === 'planches'; if (!lite) { t.userData.n = relief(t, kind, kind + a + b, rep); } TEX.set(key, t); return t;
 }
-export const M = (c, o = {}) => c?.isMaterial ? c : new T.MeshStandardMaterial({ color: c, roughness: .72, ...o });
-export const lum = (c, e = .8, o = {}) => M(new T.Color(c).multiplyScalar(.22), { emissive: c, emissiveIntensity: Math.min(.92, .62 + e * .25), ...o });
+export const M = (c, o = {}) => c?.isMaterial ? c : new T.MeshStandardMaterial({ color: c, roughness: .72, ...o, ...(o.map?.userData?.n ? { normalMap: o.map.userData.n } : {}) });
+export const lum = (c, e = .8, o = {}) => { const m = M(new T.Color(c).multiplyScalar(.22), { emissive: c, emissiveIntensity: Math.min(.92, .62 + e * .25), ...o }); if (e >= 1) m.userData.lueur = 1; return m; };
 export const metal = (c = '#c9d2da', r = .28) => M(c, { metalness: .85, roughness: r }), verre = (c = '#dff4ff', o = .28) => M(c, { transparent: true, opacity: o, roughness: .06, metalness: .05, depthWrite: false, side: T.DoubleSide });
 /* ---------- Formes ---------- */
 export const mesh = (g, m, p, r) => { const o = new T.Mesh(g, M(m)); o.castShadow = o.receiveShadow = true; if (p) o.position.set(...p); if (r) o.rotation.set(...r); return o; };
@@ -28,14 +28,15 @@ export const rbox = (w, h, d, m, p, r, rad = .08) => { // boîte aux arêtes ron
   const b = Math.min(rad, w / 2.02, h / 2.02, d / 2.02), S0 = b < .025 ? 2 : 5, n = 2 * S0 + 1, g = new T.BoxGeometry(1, 1, 1, n, n, n), P = g.attributes.position, N = g.attributes.normal, U = g.attributes.uv, H = [w / 2, h / 2, d / 2], e = [0, 0, 0], q = [0, 0, 0], L = Math.max(w, h, d);
   for (let i = 0; i < P.count; i++) { const v = [P.getX(i), P.getY(i), P.getZ(i)], f = [Math.abs(N.getX(i)), Math.abs(N.getY(i)), Math.abs(N.getZ(i))]; for (let a = 0; a < 3; a++) { const k = Math.round((v[a] + .5) * n), lo = k <= S0; e[a] = lo ? k / S0 - 1 : (k - S0 - 1) / S0; q[a] = lo ? -1 : 1; } const l = Math.hypot(...e) || 1; for (let a = 0; a < 3; a++) v[a] = q[a] * (H[a] - b) + e[a] / l * b; P.setXYZ(i, ...v); N.setXYZ(i, e[0] / l, e[1] / l, e[2] / l); const [x, y] = f[0] > .5 ? [v[2], v[1]] : f[1] > .5 ? [v[0], v[2]] : [v[0], v[1]]; U.setXY(i, x / L + .5, y / L + .5); }
   return mesh(g, m, p, r); };
-export const cyl = (a, b, hh, m, p, r, s = 40) => mesh(new T.CylinderGeometry(a, b, hh, s), m, p, r), sph = (r, m, p, s, seg = 32) => { const o = mesh(new T.SphereGeometry(r, seg, Math.round(seg * .7)), m, p); if (s) o.scale.set(...s); return o; };
+const fin = (r, a, b) => Math.round(Math.min(b, Math.max(a, a + r * 52)));
+export const cyl = (a, b, hh, m, p, r, s = fin(Math.max(a, b), 12, 40)) => mesh(new T.CylinderGeometry(a, b, hh, s), m, p, r), sph = (r, m, p, s, seg = fin(r, 10, 32)) => { const o = mesh(new T.SphereGeometry(r, seg, Math.round(seg * .7)), m, p); if (s) o.scale.set(...s); return o; };
 export const lathe = (pts, m, p, r) => mesh(new T.LatheGeometry(pts.map(q => new T.Vector2(q[0], q[1])), 56), (m = M(m), m.side = T.DoubleSide, m), p, r);
 export const curve = pts => new T.CatmullRomCurve3(pts.map(p => new T.Vector3(p[0], p[1], p[2] || 0)));
-export const tube = (pts, r, m, p, rr, n = 48) => mesh(new T.TubeGeometry(curve(pts), n, r, 12), m, p, rr);
+export const tube = (pts, r, m, p, rr, n = 48) => mesh(new T.TubeGeometry(curve(pts), n, r, fin(r, 6, 12)), m, p, rr);
 /** un tube dont l'épaisseur change : os, cornes, tiges */
 export const horn = (pts, rad, m, n = 28) => { const c = curve(pts), g = new T.TubeGeometry(c, n, 1, 14), P = g.attributes.position, v = new T.Vector3(); for (let i = 0; i <= n; i++) { const k = i / n, f = k * (rad.length - 1), a = Math.floor(f), r = lerp(rad[a], rad[Math.min(rad.length - 1, a + 1)], f - a), o = c.getPointAt(k); for (let j = 0; j < 15; j++) { const x = i * 15 + j; v.fromBufferAttribute(P, x).sub(o).multiplyScalar(r).add(o); P.setXYZ(x, v.x, v.y, v.z); } } g.computeVertexNormals(); const e = mesh(g, m); return G(e, sph(rad[0], m, pts[0]), sph(rad.at(-1), m, pts.at(-1))); };
 export const flat = pts => new T.Shape(new T.SplineCurve([...pts, pts[0]].map(p => new T.Vector2(...p))).getPoints(pts.length * 8).slice(0, -1)), poly = pts => new T.Shape(pts.map(p => new T.Vector2(...p)));
-export const tore = (R0, r, m, p, rr, arc = PI * 2) => mesh(new T.TorusGeometry(R0, r, 16, 56, arc), m, p, rr);
+export const tore = (R0, r, m, p, rr, arc = PI * 2) => mesh(new T.TorusGeometry(R0, r, fin(r, 7, 16), fin(R0, 20, 56), arc), m, p, rr);
 export const hexa = r => poly([0, 1, 2, 3, 4, 5].map(i => [Math.cos(PI / 6 + i * PI / 3) * r, Math.sin(PI / 6 + i * PI / 3) * r]));
 /* ---------- Bruits fabriqués : frotter, verser, frapper ---------- */
 let NB = null; const nbuf = () => { if (!NB) { NB = au.ctx.createBuffer(1, au.ctx.sampleRate * 2, au.ctx.sampleRate); const d = NB.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; } return NB; };
@@ -55,10 +56,12 @@ export async function studio(ctx) {
   const place = () => { const c = V, tn = Math.tan(cam.fov * PI / 360), d = Math.max(c.h * 1.42 / 2 / tn, c.w * 1.2 / 2 / (tn * cam.aspect)); cam.position.copy(c.at).addScaledVector(c.dir, d); cam.lookAt(c.at); cam.setViewOffset(S.W, S.H, 0, -S.H * .045, S.W, S.H); cam.updateMatrixWorld(); S.hh = d * tn; S.hw = S.hh * cam.aspect; S.d = d; };
   S.look = async (at, w, hh, dir, sec = .7) => { // la caméra ne voyage jamais : elle change de vue sous un court fondu
     const doux = S.view && sec > .05; if (doux) { cv.style.opacity = 0; await new Promise(r => setTimeout(r, 260)); } V.at.set(...at); V.w = w; V.h = hh; if (dir) V.dir.set(...dir).normalize(); S.view = V; sun.target.position.copy(V.at); sun.position.copy(V.at).add(new T.Vector3(-w * .55, Math.max(w, hh) * 1.25, w * .8)); const s = Math.max(w, hh) * 1.1, c = sun.shadow.camera; c.left = c.bottom = -s; c.right = c.top = s; c.near = .1; c.far = s * 5; c.updateProjectionMatrix(); place(); scene.updateMatrixWorld(true); if (doux) cv.style.opacity = 1; };
-  const size = () => { const b = ctx.el.getBoundingClientRect(); S.W = b.width || innerWidth; S.H = b.height || innerHeight; r.setPixelRatio(globalThis.__lite || S.pr || Math.min(dpr(), lite ? 1.1 : 1.6)); r.setSize(S.W, S.H, false); cam.aspect = S.W / S.H; cam.updateProjectionMatrix(); place(); }; ctx.on(window, 'resize', size);
+  const size = () => { const b = ctx.el.getBoundingClientRect(); S.W = b.width || innerWidth; S.H = b.height || innerHeight; r.setPixelRatio(globalThis.__lite || S.pr || Math.min(dpr(), lite ? 1.1 : 1.45)); r.setSize(S.W, S.H, false); cam.aspect = S.W / S.H; cam.updateProjectionMatrix(); place(); }; ctx.on(window, 'resize', size);
   let fond = null; S.bg = v => { bg.style.background = v; const u = /url\(([^)]+)\)/.exec(v), c = v.match(/#[0-9a-f]{6}/gi); fond = c ? [c[0], c.at(-1)] : null; if (u) { fond = new Image(); fond.src = u[1]; } };
-  S.clear = () => { S.tool = null; for (const c of S.coats) c.tex.dispose(); S.coats.clear(); S.ticks.clear(); root.traverse(o => { if (o.geometry) o.geometry.dispose(); }); scene.remove(root); root = S.root = new T.Group(); scene.add(root); };
-  S.add = (...o) => { root.add(...o.flat()); return o[0]; };
+  S.clear = () => { S.tool = null; for (const c of S.coats) c.tex.dispose(); S.coats.clear(); S.ticks.clear(); mir?.dispose(); mir = null; root.traverse(o => { if (o.geometry && !o.isSprite) o.geometry.dispose(); }); scene.remove(root); root = S.root = new T.Group(); scene.add(root); };
+  S.add = (...o) => { const L = o.flat(); root.add(...L); for (const x of L) orne(x); return o[0]; };
+  // ce qui embellit la scène sans être demandé : halos, herbe et rayons dehors, reflet du parquet dedans
+  let mir = null; const orne = x => { if (!x?.traverse) return; const lu = []; x.traverse(m => { if (m.isMesh && m.material?.userData?.lueur) lu.push(m); }); lu.forEach(lueur); if (lite) return; if (x.userData.sol) { const [a, b] = x.userData.sol, c = {}; new T.Color(a).getHSL(c); if (c.h > .19 && c.h < .42 && c.s > .2) x.parent.add(put(herbe(a, b), x.position.toArray())); queueMicrotask(() => { if (x.parent && S.hemi.intensity >= .9 && c.h > .19 && c.h < .42) x.parent.add(rayons()); }); } else if (!mir && x.isMesh && x.geometry.type === 'PlaneGeometry' && Math.abs(x.rotation.x + PI / 2) < .01 && x.material.map?.userData?.bois) mir = miroir(S, x); };
   /* temps */
   S.every = f => { S.ticks.add(f); return () => S.ticks.delete(f); };
   S.anim = (sec, f, e = ease) => new Promise(ok => { let k = 0; const off = S.every(dt => { k = Math.min(1, k + dt / sec); f(e(k), k); if (k >= 1) { off(); ok(); } }); });
@@ -136,6 +139,8 @@ export async function studio(ctx) {
   { const bas = e => { e.preventDefault(); S.idle = 0; try { appui.setPointerCapture(e.pointerId); } catch { } S.g?.type === 'press' && S.g.down(); }, haut = () => S.g?.type === 'press' && S.g.up(); appui.addEventListener('pointerdown', bas); appui.addEventListener('pointerup', haut); appui.addEventListener('pointercancel', haut); }
   const up = e => { if (!P0 || !e.isPrimary) return; P0 = null; try { S.g?.up?.(); } catch (x) { oops('geste', x); } }; cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up); S.ox = S.oy = 0; S.help = () => S.g?.auto?.(); S.finger = () => P0;
   /* boucle */
+  /* une image : ombres une fois sur trois, reflet une fois sur trois, jamais ensemble */
+  S.peindre = i => { vent.value = S.t; const p = allege > 1 ? 5 : 3; if (i % p === 0) r.shadowMap.needsUpdate = true; else if (i % p === 1 && mir && !allege) mir.peindre(r, scene, cam); r.render(scene, cam); };
   let raf = 0, lt = 0, dead = false, tour = 0, lentes = 0, allege = 0; r.shadowMap.autoUpdate = false; r.shadowMap.needsUpdate = true; const frame = now => {
     if (dead) return; raf = requestAnimationFrame(frame); if (document.hidden) { lt = now; return; } if (now - lt < 11 && !globalThis.__vite) return; const reel = (now - lt) / 1000, dt = globalThis.__vite ? .05 : Math.min(.05, reel || .016); lt = now; S.t += dt; S.idle += dt;
     try { for (const f of [...S.ticks]) f(dt, S.t); S.g?.tick?.(dt); } catch (e) { S.ticks.clear(); oops('atelier', e); }
@@ -145,8 +150,8 @@ export async function studio(ctx) {
     const g = S.g, montre = g && !g.pause && !P0 && S.idle > (S.wait < 1.2 ? .35 : 1.1); if (montre && g.hint && !g.sansMain) { const q = g.hint(S.t); hand.hidden = !q; if (q) hand.style.transform = `translate(${q[0]}px,${q[1]}px)`; } else if (!hand.hidden) hand.hidden = true; dessine(montre && g.guide ? g.guide() : null);
     if (g) S.wait += dt; if (globalThis.__vite) return;
     // les ombres un tour sur deux ; et si la tablette peine, on allège tout seul
-    if (++tour % (allege > 1 ? 4 : 2) === 0) r.shadowMap.needsUpdate = true; r.render(scene, cam);
+    S.peindre(tour++);
     if (reel < .2) { lentes += reel > .024 ? 1 : -.6; if (lentes < 0) lentes = 0; if (lentes > 24 && allege < 3) { allege++; lentes = 0; const m = Math.max(1, r.getPixelRatio() * .78); r.setPixelRatio(m); r.setSize(S.W, S.H, false); if (allege === 2) { sun.shadow.mapSize.set(512, 512); sun.shadow.map?.dispose(); sun.shadow.map = null; } S.pr = m; } }
   };
-  window.__S = S; S.stop = () => { if (dead) return; dead = true; S.g?.off?.(); cancelAnimationFrame(raf); r.dispose(); r.forceContextLoss(); }; ctx.clean.push(S.stop); size(); raf = requestAnimationFrame(frame); return S;
+  window.__S = S; S.stop = () => { if (dead) return; dead = true; mir?.dispose(); S.g?.off?.(); cancelAnimationFrame(raf); r.dispose(); r.forceContextLoss(); }; ctx.clean.push(S.stop); size(); raf = requestAnimationFrame(frame); return S;
 }

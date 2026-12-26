@@ -5,3 +5,4 @@ def phrases():
     for k,v in lire().items(): yield 'u_'+k,v
     for k,v in lire('dessiner.txt').items(): yield 'dd_'+k,v
     for k,v in lire('temps.txt').items(): yield 'tt_'+k,v
+    for k,v in lire('codes.txt').items(): yield 'cc_'+k,v

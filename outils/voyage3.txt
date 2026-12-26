@@ -1,0 +1,230 @@
+fr|louvre|Louvre|lune
+Voici le musée du Louvre et sa pyramide de verre.|C'est le musée le plus visité du monde. On y voit la Joconde.|Avant, c'était le palais des rois.
+This is the Louvre museum and its glass pyramid.|It is the most visited museum in the world. The Mona Lisa is there.|Long ago, it was the palace of the kings.
+Ini museum Louvre dan piramida kacanya.|Ini museum yang paling banyak dikunjungi di dunia. Lukisan Mona Lisa ada di sana.|Dulu, ini istana raja-raja.
+Este es el museo del Louvre y su pirámide de cristal.|Es el museo más visitado del mundo. Allí está la Gioconda.|Antes era el palacio de los reyes.
+fr|versailles|Palace of Versailles|soleil
+Voici le château de Versailles.|Le roi Louis quatorze y habitait. On l'appelait le Roi-Soleil.|Sa galerie des Glaces a trois cent cinquante-sept miroirs.
+This is the Palace of Versailles.|King Louis the Fourteenth lived here. He was called the Sun King.|Its Hall of Mirrors has three hundred and fifty-seven mirrors.
+Ini istana Versailles.|Raja Louis keempat belas tinggal di sini. Ia disebut Raja Matahari.|Galeri Kacanya punya tiga ratus lima puluh tujuh cermin.
+Este es el palacio de Versalles.|Aquí vivía el rey Luis catorce. Lo llamaban el Rey Sol.|Su Galería de los Espejos tiene trescientos cincuenta y siete espejos.
+fr|pontgard|Pont du Gard|eau
+Voici le pont du Gard.|Les Romains l'ont construit il y a près de deux mille ans.|L'eau passait tout en haut, pour aller jusqu'à la ville de Nîmes.
+This is the Pont du Gard.|The Romans built it almost two thousand years ago.|Water ran along the very top, all the way to the city of Nîmes.
+Ini Pont du Gard.|Bangsa Romawi membangunnya hampir dua ribu tahun yang lalu.|Air mengalir di bagian paling atas sampai ke kota Nîmes.
+Este es el Pont du Gard.|Los romanos lo construyeron hace casi dos mil años.|El agua pasaba por arriba del todo, hasta la ciudad de Nimes.
+fr|carcassonne|Cité de Carcassonne|cheval
+Voici la cité de Carcassonne.|C'est une ville entourée de deux grands murs, avec plus de cinquante tours.|Au Moyen Âge, les chevaliers la protégeaient.
+This is the walled city of Carcassonne.|It is a town surrounded by two big walls, with more than fifty towers.|In the Middle Ages, knights protected it.
+Ini kota benteng Carcassonne.|Kota ini dikelilingi dua tembok besar dengan lebih dari lima puluh menara.|Pada Abad Pertengahan, para ksatria menjaganya.
+Esta es la ciudad amurallada de Carcasona.|Está rodeada por dos grandes murallas, con más de cincuenta torres.|En la Edad Media la protegían los caballeros.
+fr|pilat|Dune of Pilat|vent
+Voici la dune du Pilat, au bord de l'océan.|C'est la plus haute dune de sable d'Europe : environ cent mètres.|Le vent la pousse un peu vers la forêt chaque année.
+This is the Dune of Pilat, by the ocean.|It is the tallest sand dune in Europe: about a hundred metres.|Each year, the wind pushes it a little towards the forest.
+Ini bukit pasir Pilat, di tepi samudra.|Ini bukit pasir tertinggi di Eropa, sekitar seratus meter.|Setiap tahun angin mendorongnya sedikit ke arah hutan.
+Esta es la duna de Pilat, junto al océano.|Es la duna de arena más alta de Europa: unos cien metros.|Cada año, el viento la empuja un poco hacia el bosque.
+fr|lascaux|Lascaux|taureau,cheval
+Voici les dessins de la grotte de Lascaux.|Des hommes de la préhistoire les ont peints il y a environ vingt mille ans.|Quatre adolescents ont découvert la grotte en 1940.
+These are the drawings in the Lascaux cave.|Prehistoric people painted them about twenty thousand years ago.|Four teenagers discovered the cave in 1940.
+Ini lukisan di gua Lascaux.|Manusia prasejarah melukisnya sekitar dua puluh ribu tahun yang lalu.|Empat remaja menemukan gua ini pada tahun 1940.
+Estos son los dibujos de la cueva de Lascaux.|Los pintaron personas de la prehistoria hace unos veinte mil años.|Cuatro adolescentes descubrieron la cueva en 1940.
+fr|camargue|Camargue horse|cheval,flamant
+Voici les chevaux blancs de Camargue.|Ils vivent en liberté dans les marais, près de la mer.|Quand ils naissent, ils sont foncés. Ils deviennent blancs en grandissant.
+These are the white horses of the Camargue.|They live freely in the marshes, near the sea.|They are dark when they are born, and turn white as they grow up.
+Ini kuda putih dari Camargue.|Mereka hidup bebas di rawa dekat laut.|Waktu lahir warnanya gelap, lalu menjadi putih saat besar.
+Estos son los caballos blancos de la Camarga.|Viven en libertad en las marismas, cerca del mar.|Cuando nacen son oscuros y se vuelven blancos al crecer.
+fr|baguette|Baguette|pain,ble
+Voici la baguette, le pain des Français.|Il faut de la farine, de l'eau, du sel et de la levure.|Chaque jour, on en mange des millions en France.
+This is the baguette, the French bread.|It is made with flour, water, salt and yeast.|Millions of them are eaten every day in France.
+Ini baguette, roti orang Prancis.|Bahannya tepung, air, garam, dan ragi.|Setiap hari jutaan baguette dimakan di Prancis.
+Esta es la baguette, el pan de los franceses.|Lleva harina, agua, sal y levadura.|Cada día se comen millones en Francia.
+fr|tgv|TGV|train
+Voici le TGV, le train à grande vitesse.|Il roule à trois cents kilomètres à l'heure, et même un peu plus.|Il avance grâce à l'électricité.
+This is the TGV, the high-speed train.|It travels at three hundred kilometres an hour, or even a little more.|It runs on electricity.
+Ini TGV, kereta cepat Prancis.|Kecepatannya tiga ratus kilometer per jam, bahkan lebih sedikit.|Kereta ini berjalan dengan listrik.
+Este es el TGV, el tren de alta velocidad.|Va a trescientos kilómetros por hora, o incluso un poco más.|Funciona con electricidad.
+id|prambanan|Prambanan|volcan
+Voici les temples de Prambanan, à Java.|Ils ont plus de mille ans. Le plus haut mesure quarante-sept mètres.|Le soir, des danseurs y racontent une grande histoire d'amour.
+These are the temples of Prambanan, in Java.|They are more than a thousand years old. The tallest is forty-seven metres high.|In the evening, dancers tell a great love story there.
+Ini candi Prambanan di Jawa.|Umurnya lebih dari seribu tahun. Yang tertinggi empat puluh tujuh meter.|Malam hari, para penari menceritakan kisah cinta yang indah di sana.
+Estos son los templos de Prambanan, en Java.|Tienen más de mil años. El más alto mide cuarenta y siete metros.|Por la noche, unos bailarines cuentan allí una gran historia de amor.
+id|monas|National Monument (Indonesia)|
+Voici le Monas, à Jakarta, la capitale.|C'est une très haute tour, avec une flamme dorée au sommet.|Elle rappelle le jour où l'Indonésie est devenue libre.
+This is Monas, in Jakarta, the capital.|It is a very tall tower with a golden flame on top.|It reminds people of when Indonesia became free.
+Ini Monas di Jakarta.|Ini menara yang sangat tinggi dengan api emas di puncaknya.|Monas mengingatkan kita pada kemerdekaan Indonesia.
+Este es el Monas, en Yakarta.|Es una torre muy alta con una llama dorada en la punta.|Recuerda cuando Indonesia se hizo libre.
+id|toba|Lake Toba|volcan,eau
+Voici le lac Toba, à Sumatra.|Un énorme volcan a fait ce trou, il y a très longtemps. L'eau l'a rempli.|Au milieu, il y a une très grande île.
+This is Lake Toba, in Sumatra.|A huge volcano made this hole, a very long time ago. Water filled it.|In the middle there is a very big island.
+Ini Danau Toba di Sumatra.|Dahulu kala, gunung berapi raksasa membuat lubang ini, lalu terisi air.|Di tengahnya ada pulau yang sangat besar, namanya Samosir.
+Este es el lago Toba, en Sumatra.|Un volcán enorme hizo este hueco hace muchísimo tiempo. El agua lo llenó.|En medio hay una isla muy grande.
+id|kelimutu|Kelimutu|volcan
+Voici le volcan Kelimutu et ses lacs.|Il a trois lacs de couleurs différentes, et les couleurs changent !|Ce sont les gaz et les minéraux du volcan qui colorent l'eau.
+This is the Kelimutu volcano and its lakes.|It has three lakes of different colours, and the colours change!|Gases and minerals from the volcano colour the water.
+Ini gunung Kelimutu dan danaunya.|Ada tiga danau dengan warna berbeda, dan warnanya bisa berubah!|Gas dan mineral gunung berapi mewarnai airnya.
+Este es el volcán Kelimutu y sus lagos.|Tiene tres lagos de distinto color, ¡y los colores cambian!|Los gases y minerales del volcán colorean el agua.
+id|puting|Tanjung Puting National Park|orangoutan,foret
+Voici la forêt des orangs-outans, à Bornéo.|Orang-outan veut dire « personne de la forêt » en indonésien.|Il faut protéger ces arbres : c'est leur maison.
+This is the forest of the orangutans, in Borneo.|Orangutan means “person of the forest” in Indonesian.|We must protect these trees: they are their home.
+Ini hutan orangutan di Kalimantan.|Orangutan artinya orang yang tinggal di hutan.|Kita harus menjaga pohon-pohon ini karena itu rumah mereka.
+Este es el bosque de los orangutanes, en Borneo.|Orangután quiere decir «persona del bosque» en indonesio.|Hay que proteger estos árboles: son su casa.
+id|batiktissu|Batik|
+Voici le batik, le beau tissu d'Indonésie.|On dessine avec de la cire chaude, puis on trempe le tissu dans la couleur.|Beaucoup d'Indonésiens portent du batik le vendredi.
+This is batik, the beautiful cloth of Indonesia.|People draw with hot wax, then dip the cloth in dye.|Many Indonesians wear batik on Fridays.
+Ini batik, kain indah dari Indonesia.|Kita menggambar dengan lilin panas, lalu mencelupkan kain ke pewarna.|Banyak orang Indonesia memakai batik pada hari Jumat.
+Este es el batik, la bonita tela de Indonesia.|Se dibuja con cera caliente y luego se tiñe la tela.|Muchos indonesios llevan batik los viernes.
+id|gamelan|Gamelan|
+Voici le gamelan, l'orchestre d'Indonésie.|Il a des gongs, des tambours et des lames de métal que l'on frappe.|Les musiciens doivent bien s'écouter pour jouer ensemble.
+This is the gamelan, the orchestra of Indonesia.|It has gongs, drums and metal bars that people strike.|The musicians must listen to each other to play together.
+Ini gamelan, orkes dari Indonesia.|Ada gong, kendang, dan bilah logam yang dipukul.|Para pemain harus saling mendengarkan supaya kompak.
+Este es el gamelán, la orquesta de Indonesia.|Tiene gongs, tambores y láminas de metal que se golpean.|Los músicos deben escucharse bien para tocar juntos.
+id|nasigoreng|Nasi goreng|riz,poule
+Voici le nasi goreng, le riz sauté.|On y met de l'œuf, des légumes, et une sauce de soja un peu sucrée.|On peut en manger même au petit déjeuner !
+This is nasi goreng, fried rice.|It has egg, vegetables, and a slightly sweet soy sauce.|People can even eat it for breakfast!
+Ini nasi goreng.|Isinya telur, sayuran, dan kecap manis.|Kita bahkan bisa memakannya waktu sarapan!
+Este es el nasi goreng, arroz frito.|Lleva huevo, verduras y una salsa de soja un poco dulce.|¡Se puede comer incluso en el desayuno!
+id|tanahlot|Tanah Lot|maree
+Voici le temple de Tanah Lot, à Bali.|Il est posé sur un rocher, dans la mer.|Quand la mer est basse, on peut y aller à pied.
+This is the Tanah Lot temple, in Bali.|It stands on a rock in the sea.|When the tide is low, people can walk to it.
+Ini pura Tanah Lot di Bali.|Pura ini berdiri di atas batu karang di laut.|Waktu air surut, kita bisa berjalan kaki ke sana.
+Este es el templo de Tanah Lot, en Bali.|Está sobre una roca, en el mar.|Cuando la marea está baja, se puede ir andando.
+id|tongkonan|Tongkonan|buffle
+Voici les maisons du pays Toraja, à Sulawesi.|Leur toit ressemble à un grand bateau.|Toute la famille s'y retrouve pour les fêtes.
+These are the houses of the Toraja people, in Sulawesi.|Their roof looks like a big boat.|The whole family gathers there for celebrations.
+Ini rumah adat Toraja di Sulawesi.|Atapnya mirip perahu besar.|Seluruh keluarga berkumpul di sana saat ada perayaan.
+Estas son las casas de los toraja, en Célebes.|Su tejado parece un gran barco.|Toda la familia se reúne allí para las fiestas.
+es|parkguell|Park Güell|
+Voici le parc Güell, à Barcelone.|Un artiste, Antoni Gaudí, l'a imaginé avec des milliers de petits carreaux de couleur.|On y voit une salamandre toute brillante.
+This is Park Güell, in Barcelona.|An artist, Antoni Gaudí, imagined it with thousands of small coloured tiles.|There is a shiny salamander there.
+Ini Taman Güell di Barcelona.|Seniman Antoni Gaudí merancangnya dengan ribuan ubin kecil berwarna.|Di sana ada patung salamander yang berkilau.
+Este es el parque Güell, en Barcelona.|Lo imaginó un artista, Antoni Gaudí, con miles de azulejos de colores.|Allí hay una salamandra muy brillante.
+es|teide|Teide|volcan
+Voici le Teide, un volcan sur une île.|C'est la plus haute montagne d'Espagne.|La nuit, on y voit très bien les étoiles.
+This is Teide, a volcano on an island.|It is the highest mountain in Spain.|At night, you can see the stars very well there.
+Ini Teide, gunung berapi di sebuah pulau.|Ini gunung tertinggi di Spanyol.|Malam hari, bintang terlihat sangat jelas di sana.
+Este es el Teide, un volcán en una isla.|Es la montaña más alta de España.|Por la noche se ven muy bien las estrellas.
+es|paella|Paella|riz,tomate
+Voici la paella, un plat de Valence.|C'est du riz jaune, cuit dans une grande poêle plate.|Le jaune vient d'une épice : le safran.
+This is paella, a dish from Valencia.|It is yellow rice cooked in a big flat pan.|The yellow comes from a spice called saffron.
+Ini paella, makanan dari Valencia.|Nasi kuning yang dimasak di wajan datar yang besar.|Warna kuningnya dari rempah bernama safron.
+Esta es la paella, un plato de Valencia.|Es arroz amarillo hecho en una sartén grande y plana.|El amarillo viene de una especia: el azafrán.
+es|flamenco|Flamenco|flamant
+Voici le flamenco, une danse d'Andalousie.|On tape des pieds et des mains, avec une guitare.|Les robes ont beaucoup de volants qui tournent.
+This is flamenco, a dance from Andalusia.|People stamp their feet and clap, with a guitar.|The dresses have lots of frills that swirl.
+Ini flamenco, tarian dari Andalusia.|Penarinya menghentakkan kaki dan bertepuk tangan, diiringi gitar.|Gaunnya punya banyak rumbai yang berputar.
+Este es el flamenco, un baile de Andalucía.|Se taconea y se dan palmas, con una guitarra.|Los vestidos tienen muchos volantes que giran.
+es|segovia|Aqueduct of Segovia|eau
+Voici l'aqueduc de Ségovie.|Les Romains l'ont construit sans ciment : les pierres tiennent toutes seules !|Il apportait l'eau de la montagne à la ville.
+This is the aqueduct of Segovia.|The Romans built it without cement: the stones hold up on their own!|It brought water from the mountains to the city.
+Ini akuaduk Segovia.|Bangsa Romawi membangunnya tanpa semen, batunya saling menahan!|Akuaduk ini membawa air dari gunung ke kota.
+Este es el acueducto de Segovia.|Los romanos lo construyeron sin cemento: ¡las piedras se sostienen solas!|Llevaba el agua de la montaña a la ciudad.
+es|cordoba|Mosque–Cathedral of Córdoba|
+Voici la grande mosquée-cathédrale de Cordoue.|À l'intérieur, il y a plus de huit cents colonnes.|Ses arches sont rouges et blanches.
+This is the great mosque-cathedral of Córdoba.|Inside, there are more than eight hundred columns.|Its arches are red and white.
+Ini masjid-katedral besar di Kordoba.|Di dalamnya ada lebih dari delapan ratus tiang.|Lengkungannya berwarna merah dan putih.
+Esta es la gran mezquita-catedral de Córdoba.|Dentro hay más de ochocientas columnas.|Sus arcos son rojos y blancos.
+es|valencia|City of Arts and Sciences|dauphin
+Voici la Cité des arts et des sciences, à Valence.|Ses bâtiments ressemblent à un œil et à un squelette de baleine.|Il y a un immense aquarium.
+This is the City of Arts and Sciences, in Valencia.|Its buildings look like an eye and a whale skeleton.|There is a huge aquarium.
+Ini Kota Seni dan Sains di Valencia.|Bangunannya mirip mata dan kerangka paus.|Di sana ada akuarium raksasa.
+Esta es la Ciudad de las Artes y las Ciencias, en Valencia.|Sus edificios parecen un ojo y un esqueleto de ballena.|Hay un acuario enorme.
+es|churro|Churro|chocolat
+Voici les churros.|Ce sont des beignets longs, avec du sucre dessus.|On les trempe dans du chocolat chaud épais. Un petit plaisir, de temps en temps !
+These are churros.|They are long doughnuts with sugar on top.|People dip them in thick hot chocolate. A small treat, once in a while!
+Ini churros.|Kue goreng panjang dengan gula di atasnya.|Dicelupkan ke cokelat panas yang kental. Enak untuk sesekali!
+Estos son los churros.|Son masas fritas y largas, con azúcar por encima.|Se mojan en chocolate caliente y espeso. ¡Un pequeño gusto, de vez en cuando!
+es|lynx|Iberian lynx|chat
+Voici le lynx ibérique.|C'est un gros chat sauvage, avec des petits pinceaux au bout des oreilles.|Il avait presque disparu. On l'a protégé, et il y en a de nouveau beaucoup plus.
+This is the Iberian lynx.|It is a big wild cat with little tufts on its ears.|It had almost disappeared. People protected it, and now there are many more again.
+Ini lynx Iberia.|Kucing liar besar dengan jambul kecil di ujung telinganya.|Dulu hampir punah. Karena dilindungi, sekarang jumlahnya bertambah lagi.
+Este es el lince ibérico.|Es un gato salvaje grande, con pinceles en las orejas.|Casi había desaparecido. Lo protegimos y ahora vuelve a haber muchos más.
+gb|windsor|Windsor Castle|
+Voici le château de Windsor.|Des rois et des reines y vivent depuis plus de neuf cents ans.|Quand le roi est là, son drapeau flotte tout en haut.
+This is Windsor Castle.|Kings and queens have lived here for more than nine hundred years.|When the king is there, his flag flies at the top.
+Ini istana Windsor.|Raja dan ratu tinggal di sini selama lebih dari sembilan ratus tahun.|Kalau raja sedang di sana, benderanya berkibar di atas.
+Este es el castillo de Windsor.|Reyes y reinas viven aquí desde hace más de novecientos años.|Cuando el rey está, su bandera ondea arriba del todo.
+gb|buckingham|Buckingham Palace|
+Voici le palais de Buckingham, à Londres.|Des gardes en rouge, avec un grand chapeau noir, le protègent.|Il a sept cent soixante-quinze pièces !
+This is Buckingham Palace, in London.|Guards in red, with a tall black hat, protect it.|It has seven hundred and seventy-five rooms!
+Ini istana Buckingham di London.|Penjaganya berbaju merah dan bertopi hitam tinggi.|Istana ini punya tujuh ratus tujuh puluh lima ruangan!
+Este es el palacio de Buckingham, en Londres.|Lo protegen guardias de rojo, con un gran gorro negro.|¡Tiene setecientas setenta y cinco habitaciones!
+gb|lochness|Loch Ness|eau
+Voici le Loch Ness, un lac d'Écosse.|On raconte qu'un monstre, Nessie, y habite. C'est une légende.|Le lac est très profond, et son eau est toute noire.
+This is Loch Ness, a lake in Scotland.|People say a monster, Nessie, lives there. It is a legend.|The lake is very deep, and its water is very dark.
+Ini Loch Ness, danau di Skotlandia.|Katanya ada monster bernama Nessie. Itu hanya legenda.|Danau ini sangat dalam dan airnya gelap.
+Este es el lago Ness, en Escocia.|Cuentan que allí vive un monstruo, Nessie. Es una leyenda.|El lago es muy profundo y su agua es muy oscura.
+gb|giants|Giant's Causeway|volcan
+Voici la Chaussée des Géants, en Irlande du Nord.|Il y a environ quarante mille colonnes de pierre.|C'est la lave d'un volcan qui a fait ces formes en refroidissant.
+This is the Giant's Causeway, in Northern Ireland.|There are about forty thousand stone columns.|Lava from a volcano made these shapes as it cooled.
+Ini Giant's Causeway di Irlandia Utara.|Ada sekitar empat puluh ribu tiang batu.|Lava gunung berapi membentuknya saat mendingin.
+Esta es la Calzada del Gigante, en Irlanda del Norte.|Hay unas cuarenta mil columnas de piedra.|La lava de un volcán hizo estas formas al enfriarse.
+gb|londoneye|London Eye|
+Voici le London Eye, la grande roue de Londres.|Elle mesure cent trente-cinq mètres de haut.|Elle tourne très lentement : un tour dure une demi-heure.
+This is the London Eye, the big wheel in London.|It is a hundred and thirty-five metres tall.|It turns very slowly: one trip takes half an hour.
+Ini London Eye, kincir raksasa di London.|Tingginya seratus tiga puluh lima meter.|Putarannya sangat pelan, satu putaran setengah jam.
+Este es el London Eye, la gran noria de Londres.|Mide ciento treinta y cinco metros de alto.|Gira muy despacio: una vuelta dura media hora.
+gb|scone|Scone|lait
+Voici les scones, pour l'heure du thé.|Ce sont des petits pains, avec de la crème et de la confiture.|L'après-midi, on les mange avec une tasse de thé.
+These are scones, for tea time.|They are small cakes, with cream and jam.|In the afternoon, people eat them with a cup of tea.
+Ini scone, untuk waktu minum teh.|Roti kecil dengan krim dan selai.|Sore hari, dimakan bersama secangkir teh.
+Estos son los scones, para la hora del té.|Son panecillos con nata y mermelada.|Por la tarde se comen con una taza de té.
+gb|metro|London Underground|train
+Voici le métro de Londres.|C'est le plus vieux métro du monde. Il a ouvert en 1863.|Les Anglais l'appellent le tube, parce que ses tunnels sont ronds.
+This is the London Underground.|It is the oldest metro in the world. It opened in 1863.|People call it the Tube, because its tunnels are round.
+Ini kereta bawah tanah London.|Ini metro tertua di dunia, dibuka tahun 1863.|Orang menyebutnya tube karena terowongannya bulat.
+Este es el metro de Londres.|Es el metro más antiguo del mundo. Abrió en 1863.|Lo llaman el tubo, porque sus túneles son redondos.
+gb|edinburgh|Edinburgh Castle|volcan
+Voici le château d'Édimbourg, en Écosse.|Il est construit sur un ancien volcan éteint.|En Écosse, certains hommes portent une jupe à carreaux : le kilt.
+This is Edinburgh Castle, in Scotland.|It is built on an old, extinct volcano.|In Scotland, some men wear a checked skirt called a kilt.
+Ini istana Edinburgh di Skotlandia.|Istana ini dibangun di atas gunung berapi yang sudah mati.|Di Skotlandia, ada pria yang memakai rok kotak-kotak bernama kilt.
+Este es el castillo de Edimburgo, en Escocia.|Está construido sobre un antiguo volcán apagado.|En Escocia, algunos hombres llevan una falda de cuadros: el kilt.
+gb|oxford|Radcliffe Camera|
+Voici une bibliothèque d'Oxford.|L'université d'Oxford est l'une des plus vieilles du monde.|Des étudiants viennent de tous les pays pour y apprendre.
+This is a library in Oxford.|The University of Oxford is one of the oldest in the world.|Students come from every country to learn there.
+Ini perpustakaan di Oxford.|Universitas Oxford adalah salah satu yang tertua di dunia.|Pelajar dari banyak negara datang untuk belajar di sana.
+Esta es una biblioteca de Oxford.|La universidad de Oxford es una de las más antiguas del mundo.|Vienen estudiantes de todos los países.
+us|rushmore|Mount Rushmore|montagne
+Voici le mont Rushmore.|Quatre présidents sont sculptés dans la montagne.|Chaque visage est haut comme une maison de six étages.
+This is Mount Rushmore.|Four presidents are carved into the mountain.|Each face is as tall as a six-storey building.
+Ini Gunung Rushmore.|Wajah empat presiden dipahat di gunung.|Setiap wajah setinggi gedung enam lantai.
+Este es el monte Rushmore.|Hay cuatro presidentes esculpidos en la montaña.|Cada cara es tan alta como una casa de seis pisos.
+us|niagara|Niagara Falls|eau,riviere
+Voici les chutes du Niagara.|L'eau tombe de cinquante mètres, avec un bruit énorme.|Elles servent aussi à fabriquer de l'électricité.
+This is Niagara Falls.|The water falls fifty metres, with a huge roar.|They are also used to make electricity.
+Ini Air Terjun Niagara.|Airnya jatuh dari ketinggian lima puluh meter dengan suara menggelegar.|Air terjun ini juga dipakai untuk membuat listrik.
+Estas son las cataratas del Niágara.|El agua cae cincuenta metros, con un ruido enorme.|También sirven para producir electricidad.
+us|hollywood|Hollywood Sign|
+Voici les lettres de Hollywood, à Los Angeles.|C'est là que l'on fait beaucoup de films.|Chaque lettre mesure environ quatorze mètres de haut.
+This is the Hollywood sign, in Los Angeles.|Many films are made here.|Each letter is about fourteen metres tall.
+Ini tulisan Hollywood di Los Angeles.|Banyak film dibuat di sini.|Tinggi setiap huruf sekitar empat belas meter.
+Estas son las letras de Hollywood, en Los Ángeles.|Aquí se hacen muchas películas.|Cada letra mide unos catorce metros de alto.
+us|timesquare|Times Square|
+Voici Times Square, à New York.|La nuit, il y a tellement d'écrans que l'on se croirait en plein jour.|Au Nouvel An, une grosse boule lumineuse descend à minuit.
+This is Times Square, in New York.|At night, there are so many screens that it feels like daytime.|On New Year's Eve, a big shiny ball comes down at midnight.
+Ini Times Square di New York.|Malam hari, layarnya sangat banyak sampai terasa seperti siang.|Saat Tahun Baru, bola besar bercahaya turun tepat tengah malam.
+Esta es Times Square, en Nueva York.|Por la noche hay tantas pantallas que parece de día.|En Nochevieja, una gran bola brillante baja a medianoche.
+us|whitehouse|White House|
+Voici la Maison-Blanche, à Washington.|C'est la maison et le bureau du président des États-Unis.|Elle a cent trente-deux pièces.
+This is the White House, in Washington.|It is the home and the office of the president of the United States.|It has one hundred and thirty-two rooms.
+Ini Gedung Putih di Washington.|Ini rumah dan kantor presiden Amerika Serikat.|Gedung ini punya seratus tiga puluh dua ruangan.
+Esta es la Casa Blanca, en Washington.|Es la casa y el despacho del presidente de los Estados Unidos.|Tiene ciento treinta y dos habitaciones.
+us|monumentvalley|Monument Valley|vent
+Voici Monument Valley.|Le vent et l'eau ont sculpté ces grands rochers rouges.|C'est la terre du peuple Navajo.
+This is Monument Valley.|Wind and water carved these big red rocks.|It is the land of the Navajo people.
+Ini Monument Valley.|Angin dan air memahat batu-batu merah besar ini.|Ini tanah suku Navajo.
+Este es Monument Valley.|El viento y el agua esculpieron estas grandes rocas rojas.|Es la tierra del pueblo navajo.
+us|kennedy|Kennedy Space Center|fusee,lune,astronaute
+Voici le centre spatial Kennedy, en Floride.|C'est de là que sont partis les premiers hommes qui ont marché sur la Lune, en 1969.|Des fusées y décollent encore aujourd'hui.
+This is the Kennedy Space Center, in Florida.|The first people to walk on the Moon left from here, in 1969.|Rockets still take off from here today.
+Ini Pusat Antariksa Kennedy di Florida.|Dari sini berangkat manusia pertama yang berjalan di Bulan, tahun 1969.|Sampai sekarang roket masih diluncurkan dari sini.
+Este es el centro espacial Kennedy, en Florida.|De aquí salieron las primeras personas que pisaron la Luna, en 1969.|Hoy todavía despegan cohetes.
+us|sequoia|General Sherman (tree)|foret
+Voici un séquoia géant.|Celui-ci s'appelle Général Sherman. C'est l'arbre le plus gros du monde.|Il a plus de deux mille ans.
+This is a giant sequoia.|This one is called General Sherman. It is the biggest tree in the world.|It is more than two thousand years old.
+Ini pohon sequoia raksasa.|Namanya General Sherman, pohon terbesar di dunia.|Umurnya lebih dari dua ribu tahun.
+Esta es una secuoya gigante.|Se llama General Sherman. Es el árbol más grande del mundo.|Tiene más de dos mil años.
+us|pancake|Pancake|lait,ble
+Voici les pancakes.|Ce sont des petites crêpes épaisses, empilées les unes sur les autres.|On verse dessus du sirop d'érable, qui vient d'un arbre.
+These are pancakes.|They are small, thick pancakes, stacked on top of each other.|People pour maple syrup on them, which comes from a tree.
+Ini pancake.|Kue dadar kecil yang tebal dan disusun bertumpuk.|Dituangi sirup maple yang berasal dari pohon.
+Estos son los pancakes.|Son tortitas gruesas, apiladas unas sobre otras.|Se les echa sirope de arce, que viene de un árbol.

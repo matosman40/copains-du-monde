@@ -17,9 +17,9 @@ def phrases():
         for n,v in enumerate(g['s']): yield f"q_{g['i']}{n//2+1}{'ab'[n%2]}",v
 if __name__=='__main__':
     from voix2 import put; from tts import *; from kk import K; O=OUT; es=eng('es'); a,b=(int(sys.argv[1]),int(sys.argv[2])) if len(sys.argv)>2 else (0,1)
-    import titres; from itertools import chain
+    import titres,voyage3; from itertools import chain
     dot=lambda s:s if s[-1] in '.!?' else s+'.'
-    for n,(k,v) in enumerate(chain(phrases(),titres.phrases())):
+    for n,(k,v) in enumerate(chain(phrases(),titres.phrases(),voyage3.phrases())):
         if n%b!=a: continue
         put(v['fr'],'fr','mathieu',f'{O}fr/{k}.mp3',False); put(v['id'],'id','shabila',f'{O}id/{k}.mp3',False)
         p=f'{O}en/{k}.mp3'
