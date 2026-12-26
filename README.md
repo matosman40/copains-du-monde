@@ -46,13 +46,13 @@ Depuis la version 2.1, l'ancien conteneur `copains-tunnel` ne sert plus : il peu
 - **Le village** : cinq copains et quinze histoires. Mathieu enseigne le français ; Shabila, Fira, Nena et Doudou parlent indonésien.
 - **Je parle** : écouter, répéter, s'entendre, et recevoir des étoiles selon la prononciation.
 - **La musique** : sept instruments et dix airs guidés.
-- **En voyage** : 22 photos de France, d'Indonésie, d'Espagne, d'Angleterre et des États-Unis.
+- **En voyage** : 22 lieux de France, d'Indonésie, d'Espagne, d'Angleterre et des États-Unis, avec des informations sur chaque lieu et chaque pays, et des liens vers l'encyclopédie.
 - **Je dessine** : atelier complet, 42 coloriages, coloriage magique, autocollants, galerie.
 - **Mon jardin** : un grand monde à parcourir. On nourrit, on arrose, on récolte, on saute sur le trampoline.
 - **La fête** : quatre jeux et une boutique de chapeaux, payés avec les pièces gagnées.
 - **Les photos** : déguisements qui suivent le visage, miroir magique, smileys à imiter, voix rigolotes. Une photo devient un puzzle, un coloriage ou un message.
 - **La famille** : une image à découvrir ensemble chaque semaine, l'avancement de chacun, une messagerie (images, mots parlés, voix, photos, texte), une fresque commune et un livre de mots que tout le monde complète.
-- **Je découvre** : une encyclopédie parlée pour ceux qui ne lisent pas encore. 50 fiches (animaux, oiseaux, dinosaures, plantes, mer, petites bêtes, ciel et Terre), une photo et trois faits par fiche, dans les quatre langues. L'enfant peut poser sa question au micro ; si la fiche n'existe pas, le jeu cherche dans Vikidia.
+- **Je découvre** : une encyclopédie parlée pour ceux qui ne lisent pas encore. 168 fiches en 12 thèmes (animaux, ferme, dinosaures, plantes, mer, ce qu'on mange, mon corps, météo, machines…), une photo et trois à sept faits par fiche, dans les quatre langues. Les fiches se suivent : l'abeille mène au miel, le miel à la ruche. L'enfant peut poser sa question au micro ; si la fiche n'existe pas, le jeu cherche dans Vikidia.
 - **Les jeux** : morpion, quatre à la suite, memory, dames et échecs. Contre un copain du jeu, à deux sur la tablette, ou à distance, en direct ou un coup par jour.
 - **Jeux de tête** : calcul mental, mots en 60 secondes, dictée, phrase à remettre en ordre, mot caché. À partir de 7 ans.
 - **Les langues**, pour un profil adulte : traducteur à dicter, dialogues à répéter, dictionnaire, correcteur et cartes à revoir.

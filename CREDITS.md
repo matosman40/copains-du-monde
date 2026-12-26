@@ -23,7 +23,7 @@ Wikimedia Commons. Auteur et licence de chaque photo : [`app/public/v/credits.js
 MediaPipe Tasks Vision et Face Landmarker (Google, Apache 2.0), exécutés sur la tablette.
 
 ## Encyclopédie
-Textes des 50 fiches écrits pour ce jeu. Recherches : [Vikidia](https://www.vikidia.org) et Wikipédia en indonésien (CC BY-SA).
+Textes des 168 fiches écrits pour ce jeu. Recherches : [Vikidia](https://www.vikidia.org) et Wikipédia en indonésien (CC BY-SA).
 
 ## Services de langue
 MyMemory (Translated), Wiktionary (CC BY-SA 4.0), Tatoeba (CC BY 2.0 FR), [LanguageTool](https://languagetool.org).
