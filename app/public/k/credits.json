@@ -426,10 +426,10 @@
   "l": "CC BY-SA 2.0"
  },
  "oeuf": {
-  "w": "Egg",
-  "f": "Adolphe Millot oeufs-fixed.jpg",
-  "a": "Adolphe Millot",
-  "l": "Public domain"
+  "w": "Egg as food|Chicken egg",
+  "f": "Huevo frito.jpg",
+  "a": "Horacio Cambeiro",
+  "l": "CC BY-SA 4.0"
  },
  "cochon": {
   "w": "Domestic pig",
@@ -534,10 +534,10 @@
   "l": "CC BY-SA 3.0"
  },
  "plume": {
-  "w": "Feather",
-  "f": "Types de plumes. - Larousse pour tous, -1907-1910-.jpg",
-  "a": "Adolphe Millot (1857-1921) (ill.); Gothance 14:26, 3 December 2007 (UTC) (scanné",
-  "l": "Public domain"
+  "w": "Flight feather|Down feather",
+  "f": "Milvus milvus R(ThKraft).jpg",
+  "a": "Thomas Kraft (ThKraft)",
+  "l": "CC BY-SA 2.5"
  },
  "brachiosaure": {
   "w": "Brachiosaurus",
@@ -612,9 +612,9 @@
   "l": "Public domain"
  },
  "maree": {
-  "w": "Tide",
-  "f": "Tide overview.svg",
-  "a": "The SVG code is valid. This vector image was created with Inkscape-default",
+  "w": "Tide pool|Intertidal zone",
+  "f": "Porto Covo February 2009-2.jpg",
+  "a": "Alvesgaspar",
   "l": "CC BY-SA 3.0"
  },
  "vague": {
@@ -810,28 +810,28 @@
   "l": "Public domain"
  },
  "sommeil": {
-  "w": "Sleep",
-  "f": "Domenico Fetti - Sleeping Girl - WGA7863.jpg",
-  "a": "Domenico Fetti",
-  "l": "Public domain"
+  "w": "Nap|Cat behavior",
+  "f": "Hammock nap on patio.jpg",
+  "a": "Michael Nutt from New York, US",
+  "l": "CC BY-SA 2.0"
  },
  "eau": {
-  "w": "Water",
-  "f": "H2O 2D labelled.svg",
-  "a": "Dan Craggs",
-  "l": "Public domain"
+  "w": "Drop (liquid)|Splash (fluid mechanics)",
+  "f": "Water drop light art vijayanrajapuram 01.jpg",
+  "a": "Vijayanrajapuram",
+  "l": "CC BY-SA 4.0"
  },
  "nuage": {
-  "w": "Cloud",
-  "f": "ISS-40 Thunderheads near Borneo.jpg",
-  "a": "NASA/Expedition 40 crew member",
-  "l": "Public domain"
+  "w": "Cumulus cloud|Cumulus",
+  "f": "GoldenMedows.jpg",
+  "a": "PiccoloNamek",
+  "l": "CC BY-SA 3.0"
  },
  "pluie": {
-  "w": "Rain",
-  "f": "Hard rain on a roof.jpg",
-  "a": "W.carter",
-  "l": "CC0"
+  "w": "Umbrella|Drizzle",
+  "f": "M0354 000727-005 1.jpg",
+  "a": "MONNIN Jacques",
+  "l": "CC BY-SA 3.0"
  },
  "riviere": {
   "w": "River",
@@ -930,10 +930,10 @@
   "l": "CC BY-SA 3.0"
  },
  "train": {
-  "w": "TGV",
-  "f": "France TGV.png",
-  "a": "Classical geographer",
-  "l": "CC BY-SA 3.0"
+  "w": "TGV Duplex|TGV M",
+  "f": "Gare du Vert de Maisons DSC 1168 (49644441936).jpg",
+  "a": "Cheng-en Cheng from Taichung City, Taiwan",
+  "l": "CC BY-SA 2.0"
  },
  "avion": {
   "w": "Airbus A320 family",
@@ -988,5 +988,23 @@
   "f": "Windmills D1-D4 (Thornton Bank).jpg",
   "a": "Hans Hillewaert",
   "l": "CC BY-SA 4.0"
+ },
+ "parfum": {
+  "w": "Eau de Cologne|Perfumer|Lavender oil",
+  "f": "Perfume Organ, Grasse.jpg",
+  "a": "Taco Ekkel",
+  "l": "CC BY-SA 2.0"
+ },
+ "muscle": {
+  "w": "Biceps|Bodybuilding",
+  "f": "1120 Muscles that Move the Forearm Humerus Flex Sin.png",
+  "a": "CFCF",
+  "l": "CC BY-SA 4.0"
+ },
+ "pont": {
+  "w": "Viaduct|Pont du Gard",
+  "f": "Laighmilton1.JPG",
+  "a": "Rosser1954 at English Wikipedia",
+  "l": "Public domain"
  }
 }
