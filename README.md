@@ -5,6 +5,16 @@ Un jeu pour apprendre les mots, les lettres et les nombres en **français, angla
 ![La carte des îles](docs/carte.png)
 ![Le village et ses copains](docs/village.png)
 
+## J'apprends à faire
+
+22 petits ateliers en 3D, à faire du doigt : gratter, brosser, visser, verser, trier, attendre. Chaque geste est expliqué par une voix, en quatre langues.
+
+- **Les métiers** : fouille de dinosaures, soin du cheval, apiculteur, boulanger, vétérinaire, dentiste, volcan, pompier, mécanicien vélo, fusée, chocolatier, fromager, recyclage, batik.
+- **Mon corps** : digestion, caries, mains propres, sport et cœur, sommeil.
+- **Je grandis** : patience, politesse, bien parler.
+
+Une copie des progrès est faite chaque jour dans `/data/sauvegardes` et gardée quatorze jours.
+
 ## Installer dans CasaOS
 
 1. App Store → « Installer une application personnalisée » → **Importer**.

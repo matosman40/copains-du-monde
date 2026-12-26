@@ -1,0 +1,249 @@
+faire|Les métiers|Jobs|Belajar bekerja|Los oficios
+choix|Choisis un métier !|Choose a job!|Pilih satu pekerjaan!|¡Elige un oficio!
+ordre|Remets les images dans l'ordre !|Put the pictures in order!|Urutkan gambarnya!|¡Ordena las imágenes!
+savoir|Bravo ! Maintenant, tu sais comment ça marche.|Well done! Now you know how it works.|Hebat! Sekarang kamu tahu caranya.|¡Bravo! Ahora sabes cómo funciona.
+apprendre|J'apprends à faire|How it works|Belajar caranya|Aprendo a hacer
+corps|Mon corps|My body|Tubuhku|Mi cuerpo
+grandir|Je grandis|Growing up|Tumbuh besar|Me hago mayor
+o1a|Bonjour !|Hello!|Halo!|¡Hola!
+o1b|Pousse-toi !|Get out of the way!|Minggir!|¡Quítate!
+o2a|S'il te plaît, je peux jouer ?|Please, can I play?|Boleh aku ikut main, tolong?|Por favor, ¿puedo jugar?
+o2b|Donne ! C'est à moi !|Give it! It's mine!|Berikan! Ini punyaku!|¡Dámelo! ¡Es mío!
+o3a|Merci beaucoup !|Thank you very much!|Terima kasih banyak!|¡Muchas gracias!
+o3b|C'est tout ?|Is that all?|Cuma ini?|¿Eso es todo?
+o4a|Pardon ! Est-ce que ça va ?|Sorry! Are you okay?|Maaf! Kamu tidak apa-apa?|¡Perdón! ¿Estás bien?
+o4b|Tu n'avais qu'à faire attention !|You should have been careful!|Salahmu sendiri!|¡Haber tenido cuidado!
+o5a|Je suis triste, parce que tu as pris mon jouet.|I feel sad because you took my toy.|Aku sedih karena kamu mengambil mainanku.|Estoy triste porque me has quitado el juguete.
+o5b|Tu es méchant !|You are mean!|Kamu jahat!|¡Eres malo!
+o6a|Je parle tout doucement.|I speak very softly.|Aku berbicara pelan-pelan.|Hablo muy bajito.
+o6b|Je crie très fort !|I shout very loudly!|Aku berteriak keras!|¡Grito muy fuerte!
+o7a|Je voudrais un verre d'eau, s'il te plaît.|I would like a glass of water, please.|Aku mau segelas air, tolong.|Quisiera un vaso de agua, por favor.
+o7b|De l'eau !|Water!|Air!|¡Agua!
+#dino|La fouille|The dinosaur dig|Menggali fosil|La excavación
+Creuse avec la pelle.|Dig with the shovel.|Gali dengan sekop.|Cava con la pala.
+Les os sont cachés sous la terre depuis des millions d'années.|The bones have been hidden underground for millions of years.|Tulang itu terkubur di tanah selama jutaan tahun.|Los huesos llevan millones de años bajo tierra.
+Casse les rochers avec le marteau.|Break the rocks with the hammer.|Pecahkan batu dengan palu.|Rompe las rocas con el martillo.
+Avec le temps, les os sont devenus durs comme la pierre : ce sont des fossiles.|Over time, the bones became as hard as stone: they are fossils.|Lama-lama tulang menjadi sekeras batu. Namanya fosil.|Con el tiempo, los huesos se volvieron duros como la piedra: son fósiles.
+Brosse le sable avec le pinceau.|Brush the sand away.|Sapu pasirnya dengan kuas.|Quita la arena con el pincel.
+Le pinceau enlève le sable sans abîmer les os.|The brush removes the sand without damaging the bones.|Kuas membersihkan pasir tanpa merusak tulang.|El pincel quita la arena sin dañar los huesos.
+Couvre le crâne de plâtre.|Cover the skull with plaster.|Lapisi tengkorak dengan gips.|Cubre el cráneo con yeso.
+Le plâtre durcit et protège l'os pendant le voyage.|The plaster hardens and protects the bone during the trip.|Gips mengeras dan melindungi tulang selama perjalanan.|El yeso se endurece y protege el hueso durante el viaje.
+Remets les os à leur place.|Put the bones back in place.|Pasang tulang di tempatnya.|Pon los huesos en su sitio.
+Au musée, on remonte le squelette comme un puzzle.|At the museum, the skeleton is put together like a puzzle.|Di museum, kerangka disusun seperti puzzle.|En el museo, se arma el esqueleto como un rompecabezas.
+À quel dinosaure sont ces os ?|Which dinosaur do these bones belong to?|Tulang dinosaurus apa ini?|¿De qué dinosaurio son estos huesos?
+Les os nous montrent la taille et la forme de l'animal.|The bones show us the size and shape of the animal.|Tulang menunjukkan ukuran dan bentuk hewannya.|Los huesos nos muestran el tamaño y la forma del animal.
+#cheval|Je soigne le cheval|Horse care|Merawat kuda|Cuido el caballo
+Brosse la boue du cheval.|Brush the mud off the horse.|Sikat lumpur di badan kuda.|Cepilla el barro del caballo.
+On brosse toujours le cheval avant de poser la selle. Sinon, la boue lui fait mal.|We always brush the horse before putting on the saddle. Otherwise, the mud hurts it.|Kuda selalu disikat sebelum dipasang pelana. Kalau tidak, lumpur bisa melukainya.|Siempre cepillamos al caballo antes de poner la silla. Si no, el barro le hace daño.
+Démêle sa crinière avec le peigne.|Comb its mane.|Sisir surainya.|Peina su crin.
+La crinière protège le cou du cheval de la pluie et des mouches.|The mane protects the horse's neck from rain and flies.|Surai melindungi leher kuda dari hujan dan lalat.|La crin protege el cuello del caballo de la lluvia y de las moscas.
+Nettoie le dessous du sabot.|Clean under the hoof.|Bersihkan bagian bawah kukunya.|Limpia debajo del casco.
+Un caillou coincé dans le sabot peut faire boiter le cheval.|A stone stuck in the hoof can make the horse limp.|Batu yang terselip di kuku bisa membuat kuda pincang.|Una piedra en el casco puede hacer cojear al caballo.
+Pose le tapis, puis la selle.|Put on the pad, then the saddle.|Pasang alasnya, lalu pelananya.|Pon la manta y luego la silla.
+Le tapis protège le dos du cheval.|The pad protects the horse's back.|Alas itu melindungi punggung kuda.|La manta protege el lomo del caballo.
+Donne-lui de l'eau, du foin et une carotte.|Give it water, hay and a carrot.|Beri dia air, jerami dan wortel.|Dale agua, heno y una zanahoria.
+Le cheval mange peu à la fois, mais presque toute la journée.|Horses eat a little at a time, but almost all day long.|Kuda makan sedikit demi sedikit, hampir sepanjang hari.|El caballo come poco a poco, pero casi todo el día.
+#miel|L'apiculteur|The beekeeper|Peternak lebah|El apicultor
+Envoie de la fumée sur la ruche.|Puff some smoke on the hive.|Semprotkan asap ke sarang lebah.|Echa humo sobre la colmena.
+La fumée calme les abeilles. On met aussi une tenue et un voile.|Smoke calms the bees. We also wear a suit and a veil.|Asap menenangkan lebah. Kita juga memakai baju pelindung.|El humo calma a las abejas. También usamos un traje y un velo.
+Sors un cadre de la ruche.|Take a frame out of the hive.|Keluarkan satu bingkai dari sarang.|Saca un cuadro de la colmena.
+Les abeilles rangent le miel dans des petites cases à six côtés.|Bees store honey in little cells with six sides.|Lebah menyimpan madu di kotak kecil bersisi enam.|Las abejas guardan la miel en celdas de seis lados.
+Gratte le bouchon de cire.|Scrape off the wax cap.|Kerok tutup lilinnya.|Raspa la tapa de cera.
+Quand le miel est prêt, les abeilles ferment les cases avec de la cire.|When the honey is ready, the bees close the cells with wax.|Kalau madunya siap, lebah menutup kotaknya dengan lilin.|Cuando la miel está lista, las abejas cierran las celdas con cera.
+Tourne la manivelle.|Turn the handle.|Putar engkolnya.|Gira la manivela.
+En tournant très vite, le miel sort des cases.|Spinning very fast makes the honey come out of the cells.|Karena berputar cepat, madu keluar dari kotaknya.|Al girar muy rápido, la miel sale de las celdas.
+Remplis le pot de miel.|Fill the honey jar.|Isi stoples madunya.|Llena el tarro de miel.
+On laisse toujours du miel aux abeilles pour l'hiver.|We always leave some honey for the bees for winter.|Kita selalu menyisakan madu untuk lebah.|Siempre dejamos miel a las abejas para el invierno.
+#pain|Le boulanger|The baker|Tukang roti|El panadero
+Mets la farine, l'eau, le sel et la levure.|Add the flour, water, salt and yeast.|Masukkan tepung, air, garam dan ragi.|Pon la harina, el agua, la sal y la levadura.
+La farine, ce sont des grains de blé écrasés.|Flour is made of crushed wheat grains.|Tepung terbuat dari biji gandum yang digiling.|La harina son granos de trigo molidos.
+Pétris la pâte.|Knead the dough.|Uleni adonannya.|Amasa la masa.
+Pétrir rend la pâte souple et élastique.|Kneading makes the dough soft and stretchy.|Menguleni membuat adonan lembut dan elastis.|Amasar hace la masa suave y elástica.
+Appuie et attends que la pâte gonfle.|Press and wait for the dough to rise.|Tekan dan tunggu adonan mengembang.|Pulsa y espera a que la masa suba.
+La levure fait des petites bulles de gaz. C'est pour ça que la pâte gonfle.|Yeast makes little gas bubbles. That is why the dough rises.|Ragi membuat gelembung gas kecil. Karena itu adonan mengembang.|La levadura hace burbujitas de gas. Por eso sube la masa.
+Fais des traits sur le pain.|Make cuts on the bread.|Buat garis di atas roti.|Haz cortes en el pan.
+Les traits aident le pain à s'ouvrir dans le four.|The cuts help the bread open up in the oven.|Garis itu membantu roti mekar di dalam oven.|Los cortes ayudan al pan a abrirse en el horno.
+Mets le pain au four.|Put the bread in the oven.|Masukkan roti ke oven.|Mete el pan en el horno.
+La chaleur cuit la pâte et fait une croûte dorée. Attention, le four brûle !|The heat bakes the dough and makes a golden crust. Careful, the oven is hot!|Panas mematangkan adonan dan membuat kulit keemasan. Hati-hati, oven panas!|El calor cuece la masa y hace una corteza dorada. ¡Cuidado, el horno quema!
+#veto|Le vétérinaire|The vet|Dokter hewan|El veterinario
+Écoute son cœur.|Listen to its heart.|Dengarkan jantungnya.|Escucha su corazón.
+Avec le stéthoscope, on entend le cœur battre.|With the stethoscope, we can hear the heart beating.|Dengan stetoskop, kita mendengar detak jantung.|Con el estetoscopio, oímos latir el corazón.
+Prends sa température.|Take its temperature.|Ukur suhu badannya.|Tómale la temperatura.
+Un chien est toujours un peu plus chaud que nous.|A dog is always a little warmer than us.|Badan anjing selalu sedikit lebih hangat dari kita.|Un perro siempre está un poco más caliente que nosotros.
+Enlève les épines avec la pince.|Pull out the thorns with the tweezers.|Cabut duri dengan pinset.|Quita las espinas con las pinzas.
+Une épine dans la patte fait mal et empêche de marcher.|A thorn in the paw hurts and makes it hard to walk.|Duri di kaki terasa sakit dan membuat susah berjalan.|Una espina en la pata duele y no deja caminar.
+Nettoie la blessure.|Clean the wound.|Bersihkan lukanya.|Limpia la herida.
+On nettoie pour enlever les microbes.|We clean it to remove the germs.|Kita membersihkannya supaya kuman hilang.|Limpiamos para quitar los microbios.
+Enroule le bandage autour de la patte.|Wrap the bandage around the paw.|Balut kakinya dengan perban.|Enrolla la venda en la pata.
+Le bandage garde la blessure bien propre.|The bandage keeps the wound clean.|Perban menjaga luka tetap bersih.|La venda mantiene limpia la herida.
+#dents|Le dentiste|The dentist|Dokter gigi|El dentista
+Mets du dentifrice sur la brosse.|Put toothpaste on the brush.|Oleskan pasta gigi di sikat.|Pon pasta en el cepillo.
+Il en faut très peu : la taille d'un petit pois.|You only need a little: the size of a pea.|Sedikit saja, sebesar kacang polong.|Hace falta muy poca: del tamaño de un guisante.
+Brosse toutes les dents.|Brush all the teeth.|Sikat semua giginya.|Cepilla todos los dientes.
+On se brosse les dents deux fois par jour, pendant deux minutes.|We brush our teeth twice a day, for two minutes.|Kita menyikat gigi dua kali sehari, selama dua menit.|Nos cepillamos los dientes dos veces al día, dos minutos.
+Chasse les microbes !|Chase away the germs!|Usir kumannya!|¡Echa a los microbios!
+Les microbes adorent le sucre. Ils peuvent faire des trous dans les dents.|Germs love sugar. They can make holes in your teeth.|Kuman suka gula. Mereka bisa membuat gigi berlubang.|A los microbios les encanta el azúcar. Pueden hacer agujeros en los dientes.
+Répare la dent abîmée.|Fix the damaged tooth.|Perbaiki gigi yang rusak.|Arregla el diente dañado.
+Le dentiste nettoie le trou, puis il le bouche. Après, on n'a plus mal.|The dentist cleans the hole, then fills it. After that, it does not hurt any more.|Dokter gigi membersihkan lubang, lalu menambalnya. Setelah itu tidak sakit lagi.|El dentista limpia el agujero y luego lo tapa. Después ya no duele.
+#volcan|Le volcan|The volcano|Gunung berapi|El volcán
+Ouvre la montagne pour regarder dedans.|Open the mountain to look inside.|Buka gunungnya dan lihat isinya.|Abre la montaña para mirar dentro.
+Sous le volcan, il y a de la roche fondue très chaude : le magma.|Under the volcano, there is very hot melted rock: magma.|Di bawah gunung berapi ada batu cair yang sangat panas: magma.|Bajo el volcán hay roca fundida muy caliente: el magma.
+Touche les bulles de gaz pour les faire monter.|Tap the gas bubbles to make them rise.|Sentuh gelembung gas supaya naik.|Toca las burbujas de gas para que suban.
+Le gaz pousse le magma vers le haut, comme dans une bouteille de soda secouée.|Gas pushes the magma up, like in a shaken bottle of soda.|Gas mendorong magma ke atas, seperti botol soda yang dikocok.|El gas empuja el magma hacia arriba, como en un refresco agitado.
+Appuie pour lancer l'éruption !|Press to start the eruption!|Tekan untuk memulai letusan!|¡Pulsa para empezar la erupción!
+Quand le magma sort du volcan, il s'appelle la lave.|When magma comes out of the volcano, it is called lava.|Kalau magma keluar dari gunung, namanya lava.|Cuando el magma sale del volcán, se llama lava.
+Refroidis la lave avec la pluie.|Cool the lava with rain.|Dinginkan lava dengan hujan.|Enfría la lava con la lluvia.
+En refroidissant, la lave devient de la roche noire.|As it cools, lava turns into black rock.|Setelah dingin, lava menjadi batu hitam.|Al enfriarse, la lava se convierte en roca negra.
+Fais pousser les plantes.|Make the plants grow.|Tumbuhkan tanamannya.|Haz crecer las plantas.
+La terre des volcans est très riche. En Indonésie, on y cultive du riz.|Volcanic soil is very rich. In Indonesia, people grow rice on it.|Tanah gunung berapi sangat subur. Di Indonesia, orang menanam padi di sana.|La tierra de los volcanes es muy rica. En Indonesia cultivan arroz en ella.
+#recyclage|Le recyclage|Recycling|Daur ulang|El reciclaje
+Range chaque déchet dans le bon bac.|Put each item in the right bin.|Masukkan sampah ke tempat yang benar.|Pon cada residuo en su cubo.
+Trier permet de fabriquer du neuf avec du vieux.|Sorting lets us make new things from old ones.|Memilah sampah membuat barang lama jadi baru.|Separar permite hacer cosas nuevas con las viejas.
+Écrase les bouteilles.|Squash the bottles.|Gepengkan botolnya.|Aplasta las botellas.
+Écrasées, les bouteilles prennent beaucoup moins de place.|Squashed bottles take up much less space.|Botol yang gepeng tidak makan banyak tempat.|Aplastadas, las botellas ocupan mucho menos espacio.
+Tourne pour couper le plastique en morceaux.|Turn to shred the plastic.|Putar untuk memotong plastiknya.|Gira para cortar el plástico.
+La machine fait des petits morceaux : les paillettes.|The machine makes tiny pieces called flakes.|Mesin membuat potongan kecil: serpihan.|La máquina hace trocitos: las escamas.
+Appuie pour faire fondre les paillettes.|Press to melt the flakes.|Tekan untuk melelehkan serpihannya.|Pulsa para fundir las escamas.
+Quand il est chaud, le plastique devient mou et prend une nouvelle forme.|When it is hot, plastic gets soft and takes a new shape.|Saat panas, plastik menjadi lunak dan bisa dibentuk lagi.|Caliente, el plástico se ablanda y toma una forma nueva.
+Souffle dans le moule.|Blow into the mould.|Tiup ke dalam cetakan.|Sopla en el molde.
+Et voilà une bouteille toute neuve, faite avec des vieilles !|And here is a brand new bottle, made from old ones!|Jadilah botol baru dari botol lama!|¡Y aquí hay una botella nueva, hecha con viejas!
+#fromage|Le fromager|The cheese maker|Pembuat keju|El quesero
+Trais la vache.|Milk the cow.|Perah susu sapinya.|Ordeña la vaca.
+La vache fait du lait pour nourrir son veau.|A cow makes milk to feed her calf.|Sapi membuat susu untuk anaknya.|La vaca da leche para alimentar a su ternero.
+Chauffe le lait en remuant.|Heat the milk while stirring.|Panaskan susu sambil diaduk.|Calienta la leche removiendo.
+On ajoute de la présure : le lait devient épais comme un flan.|We add rennet: the milk gets thick like custard.|Kita menambah rennet, lalu susu mengental seperti puding.|Añadimos cuajo: la leche se espesa como un flan.
+Coupe le caillé.|Cut the curd.|Potong dadihnya.|Corta la cuajada.
+Un liquide jaune sort des morceaux : c'est le petit-lait.|A yellow liquid comes out of the pieces: it is whey.|Cairan kuning keluar dari potongannya. Namanya air dadih.|Sale un líquido amarillo de los trozos: es el suero.
+Presse le fromage dans le moule.|Press the cheese in the mould.|Tekan keju di dalam cetakan.|Prensa el queso en el molde.
+On presse pour enlever l'eau et donner une forme ronde.|We press to remove the water and give a round shape.|Keju ditekan supaya airnya keluar dan bentuknya bulat.|Prensamos para quitar el agua y darle forma redonda.
+Frotte le fromage dans la cave.|Rub the cheese in the cellar.|Gosok keju di ruang bawah tanah.|Frota el queso en la bodega.
+Il se repose longtemps dans la cave pour avoir plus de goût.|It rests for a long time in the cellar to get more flavour.|Keju disimpan lama supaya rasanya lebih enak.|Descansa mucho tiempo en la bodega para tener más sabor.
+#pompier|Le pompier|The firefighter|Pemadam kebakaran|El bombero
+Mets la tenue du pompier.|Put on the firefighter's gear.|Pakai perlengkapan pemadam.|Ponte el equipo de bombero.
+La tenue protège de la chaleur et de la fumée.|The gear protects from heat and smoke.|Perlengkapan ini melindungi dari panas dan asap.|El equipo protege del calor y del humo.
+Visse le tuyau sur la borne.|Screw the hose onto the hydrant.|Pasang selang ke hidran.|Enrosca la manguera en la boca de riego.
+L'eau arrive de la borne et passe dans le tuyau.|Water comes from the hydrant and flows through the hose.|Air datang dari hidran dan mengalir lewat selang.|El agua sale de la boca de riego y pasa por la manguera.
+Éteins le feu !|Put out the fire!|Padamkan apinya!|¡Apaga el fuego!
+Si tu vois un feu, sors vite et préviens un adulte. En France, on appelle le dix-huit ou le cent douze.|If you see a fire, get out fast and tell an adult. In Europe, the emergency number is one one two.|Kalau melihat api, cepat keluar dan panggil orang dewasa. Di Indonesia, nomor pemadam adalah satu satu tiga.|Si ves fuego, sal rápido y avisa a un adulto. En España, se llama al uno uno dos.
+Monte l'échelle pour sauver le chat.|Raise the ladder to rescue the cat.|Naikkan tangga untuk menolong kucing.|Sube la escalera para salvar al gato.
+La grande échelle s'allonge pour atteindre les étages.|The long ladder stretches to reach the upper floors.|Tangga panjang bisa mencapai lantai atas.|La escalera larga se estira para llegar a los pisos altos.
+#velo|Le mécanicien vélo|The bike mechanic|Bengkel sepeda|El mecánico de bicis
+Dévisse la roue.|Unscrew the wheel.|Buka mur rodanya.|Desenrosca la rueda.
+Pour dévisser, on tourne vers la gauche. Pour visser, vers la droite.|To unscrew, turn left. To screw, turn right.|Untuk membuka, putar ke kiri. Untuk mengencangkan, putar ke kanan.|Para aflojar, gira a la izquierda. Para apretar, a la derecha.
+Plonge la chambre à air dans l'eau, puis touche les bulles.|Dip the inner tube in the water, then tap the bubbles.|Celupkan ban dalam ke air, lalu sentuh gelembungnya.|Mete la cámara en el agua y toca las burbujas.
+Les bulles montrent où est le trou.|The bubbles show where the hole is.|Gelembung menunjukkan letak lubangnya.|Las burbujas muestran dónde está el agujero.
+Frotte, puis colle la rustine.|Rub it, then stick on the patch.|Gosok, lalu tempelkan tambalannya.|Lija y luego pega el parche.
+La rustine bouche le trou : l'air ne peut plus sortir.|The patch covers the hole, so the air cannot escape.|Tambalan menutup lubang, jadi udara tidak keluar.|El parche tapa el agujero: el aire ya no puede salir.
+Gonfle le pneu avec la pompe.|Pump up the tyre.|Pompa bannya.|Infla la rueda con la bomba.
+L'air pousse dans le pneu et le rend bien dur.|The air pushes inside the tyre and makes it firm.|Udara menekan dari dalam dan membuat ban keras.|El aire empuja dentro de la rueda y la pone dura.
+Remets la roue et la chaîne.|Put the wheel and the chain back.|Pasang lagi roda dan rantainya.|Pon otra vez la rueda y la cadena.
+Quand on pédale, la chaîne fait tourner la roue arrière.|When you pedal, the chain turns the back wheel.|Saat dikayuh, rantai memutar roda belakang.|Al pedalear, la cadena hace girar la rueda trasera.
+#fusee|La fusée|The rocket|Roket|El cohete
+Empile les morceaux de la fusée.|Stack the parts of the rocket.|Susun bagian-bagian roket.|Apila las partes del cohete.
+Chaque étage a ses moteurs et ses réservoirs.|Each stage has its own engines and tanks.|Setiap tingkat punya mesin dan tangki sendiri.|Cada etapa tiene sus motores y sus depósitos.
+Remplis les réservoirs.|Fill the tanks.|Isi tangkinya.|Llena los depósitos.
+Une fusée pleine transporte surtout du carburant.|A full rocket carries mostly fuel.|Sebagian besar isi roket adalah bahan bakar.|Un cohete lleno lleva sobre todo combustible.
+Appuie pour décoller !|Press to lift off!|Tekan untuk meluncur!|¡Pulsa para despegar!
+Le gaz sort très fort vers le bas. Alors la fusée monte.|The gas shoots out downwards, so the rocket goes up.|Gas menyembur kuat ke bawah, jadi roket naik.|El gas sale muy fuerte hacia abajo. Por eso el cohete sube.
+Détache l'étage vide.|Drop the empty stage.|Lepaskan tingkat yang kosong.|Suelta la etapa vacía.
+Sans ce poids, la fusée va encore plus vite.|Without that weight, the rocket goes even faster.|Tanpa beban itu, roket melaju lebih cepat.|Sin ese peso, el cohete va aún más rápido.
+Ouvre les ailes du satellite.|Open the satellite's wings.|Buka sayap satelitnya.|Abre las alas del satélite.
+Ces panneaux changent la lumière du soleil en électricité.|These panels turn sunlight into electricity.|Panel ini mengubah cahaya matahari menjadi listrik.|Estos paneles convierten la luz del sol en electricidad.
+#chocolat|Le chocolatier|The chocolate maker|Pembuat cokelat|El chocolatero
+Cueille les fruits du cacaoyer.|Pick the cocoa fruits.|Petik buah kakao.|Recoge los frutos del cacao.
+Le cacao pousse dans les pays chauds, comme l'Indonésie.|Cocoa grows in warm countries, like Indonesia.|Kakao tumbuh di negara hangat seperti Indonesia.|El cacao crece en países cálidos, como Indonesia.
+Sors les fèves du fruit.|Take the beans out of the fruit.|Keluarkan bijinya dari buah.|Saca las semillas del fruto.
+Dans chaque fruit, il y a une quarantaine de fèves.|There are about forty beans in each fruit.|Di dalam satu buah ada sekitar empat puluh biji.|En cada fruto hay unas cuarenta semillas.
+Remue les fèves pour les griller.|Stir the beans to roast them.|Aduk biji kakao supaya matang.|Remueve las semillas para tostarlas.
+C'est en grillant que les fèves sentent bon le chocolat.|Roasting gives the beans their chocolate smell.|Setelah disangrai, bijinya harum seperti cokelat.|Al tostarse, las semillas huelen a chocolate.
+Tourne pour écraser les fèves.|Turn to grind the beans.|Putar untuk menggiling bijinya.|Gira para moler las semillas.
+Écrasées, les fèves deviennent une pâte brune.|Ground beans turn into a brown paste.|Setelah digiling, bijinya menjadi pasta cokelat.|Molidas, las semillas se vuelven una pasta marrón.
+Remplis le moule de chocolat.|Fill the mould with chocolate.|Isi cetakan dengan cokelat.|Llena el molde de chocolate.
+On ajoute du sucre, et parfois du lait. Puis le chocolat durcit au froid.|We add sugar, and sometimes milk. Then the chocolate sets in the cold.|Kita menambah gula, kadang susu. Lalu cokelat mengeras saat dingin.|Añadimos azúcar y a veces leche. Luego el chocolate se endurece con el frío.
+#batik|Le batik|Batik|Membatik|El batik
+Dessine avec la cire chaude.|Draw with the hot wax.|Gambar dengan lilin panas.|Dibuja con la cera caliente.
+Cet outil indonésien s'appelle le canting. La cire coule par son petit bec.|This Indonesian tool is called a canting. Wax flows from its little spout.|Alat ini namanya canting. Lilin mengalir dari ujungnya.|Esta herramienta indonesia se llama canting. La cera sale por su pico.
+Plonge le tissu dans la couleur.|Dip the cloth in the dye.|Celupkan kain ke pewarna.|Mete la tela en el tinte.
+La couleur ne passe pas sous la cire.|The dye cannot get under the wax.|Warna tidak masuk ke bawah lilin.|El color no pasa bajo la cera.
+Enlève la cire avec l'eau chaude.|Remove the wax with hot water.|Hilangkan lilin dengan air panas.|Quita la cera con agua caliente.
+La cire fond, et le dessin blanc apparaît.|The wax melts and the white pattern appears.|Lilin meleleh, dan gambar putih muncul.|La cera se derrite y aparece el dibujo blanco.
+Accroche le batik pour le faire sécher.|Hang the batik up to dry.|Jemur batiknya supaya kering.|Cuelga el batik para que se seque.
+En Indonésie, on porte le batik pour les fêtes, et même à l'école.|In Indonesia, people wear batik for celebrations, and even at school.|Di Indonesia, batik dipakai saat pesta, bahkan di sekolah.|En Indonesia, la gente lleva batik en las fiestas, y también en la escuela.
+#digestion|La digestion|Digestion|Pencernaan|La digestión
+Remplis l'assiette avec des aliments différents.|Fill the plate with different foods.|Isi piring dengan makanan yang berbeda.|Llena el plato con alimentos distintos.
+Manger un peu de tout donne de l'énergie et aide à grandir.|Eating a bit of everything gives you energy and helps you grow.|Makan bermacam-macam memberi tenaga dan membantu kita tumbuh.|Comer de todo un poco da energía y ayuda a crecer.
+Mâche bien, de haut en bas.|Chew well, up and down.|Kunyah dengan baik, naik turun.|Mastica bien, de arriba abajo.
+Les dents écrasent la nourriture, et la salive la mouille.|Teeth crush the food, and saliva makes it wet.|Gigi menghancurkan makanan, dan air liur membasahinya.|Los dientes trituran la comida y la saliva la moja.
+Fais descendre la bouchée.|Slide the mouthful down.|Turunkan makanannya.|Haz bajar el bocado.
+La bouchée descend dans un tuyau : c'est l'œsophage.|The mouthful goes down a tube called the oesophagus.|Makanan turun lewat pipa. Namanya kerongkongan.|El bocado baja por un tubo: es el esófago.
+Mélange dans l'estomac.|Mix it in the stomach.|Aduk di dalam lambung.|Mezcla en el estómago.
+L'estomac mélange tout et en fait une bouillie.|The stomach mixes everything into a mush.|Lambung mencampur semuanya menjadi bubur.|El estómago lo mezcla todo y hace una papilla.
+Suis le chemin dans l'intestin.|Follow the path through the intestine.|Ikuti jalan di dalam usus.|Sigue el camino por el intestino.
+L'intestin donne les bonnes choses au sang. Le reste s'en va aux toilettes.|The intestine gives the good things to the blood. The rest goes down the toilet.|Usus memberikan zat baik ke darah. Sisanya dibuang di toilet.|El intestino da lo bueno a la sangre. Lo demás se va al baño.
+#carie|Les caries|Tooth decay|Gigi berlubang|Las caries
+Donne le bonbon à la dent.|Give the candy to the tooth.|Berikan permen ke gigi.|Dale el caramelo al diente.
+Après un bonbon, du sucre reste collé sur la dent.|After a candy, sugar stays stuck on the tooth.|Setelah makan permen, gula menempel di gigi.|Después de un caramelo, el azúcar se queda pegado al diente.
+Appuie pour voir ce que font les microbes.|Press to see what the germs do.|Tekan untuk melihat apa yang dilakukan kuman.|Pulsa para ver qué hacen los microbios.
+Les microbes mangent le sucre et fabriquent un acide. Petit à petit, il creuse un trou : c'est la carie.|Germs eat the sugar and make acid. Little by little, it digs a hole: that is tooth decay.|Kuman makan gula dan membuat asam. Lama-lama gigi berlubang.|Los microbios comen el azúcar y hacen un ácido. Poco a poco, hace un agujero: es la caries.
+Brosse vite l'autre dent !|Quick, brush the other tooth!|Cepat, sikat gigi yang satu lagi!|¡Rápido, cepilla el otro diente!
+En brossant, on enlève le sucre et les microbes. C'est pour ça qu'on se brosse les dents matin et soir.|Brushing removes the sugar and the germs. That is why we brush our teeth morning and night.|Menyikat gigi menghilangkan gula dan kuman. Karena itu kita menyikat gigi pagi dan malam.|Al cepillar, quitamos el azúcar y los microbios. Por eso nos cepillamos los dientes por la mañana y por la noche.
+Touche ce qui est bon pour les dents.|Tap what is good for your teeth.|Sentuh yang baik untuk gigi.|Toca lo que es bueno para los dientes.
+L'eau est la meilleure boisson pour les dents. Les bonbons, c'est seulement de temps en temps.|Water is the best drink for your teeth. Candy is only for once in a while.|Air putih adalah minuman terbaik untuk gigi. Permen hanya sesekali saja.|El agua es la mejor bebida para los dientes. Los caramelos, solo de vez en cuando.
+#mains|Les mains propres|Clean hands|Tangan bersih|Las manos limpias
+Mouille les mains.|Wet the hands.|Basahi tangannya.|Moja las manos.
+Les microbes sont si petits qu'on ne les voit pas. Ici, on les a dessinés en grand.|Germs are so small that we cannot see them. Here, we made them big.|Kuman sangat kecil sehingga tidak terlihat. Di sini kita gambar besar.|Los microbios son tan pequeños que no se ven. Aquí los hemos dibujado grandes.
+Appuie pour mettre du savon.|Press to add soap.|Tekan untuk menuang sabun.|Pulsa para poner jabón.
+Le savon décroche la saleté et les microbes.|Soap loosens the dirt and the germs.|Sabun melepaskan kotoran dan kuman.|El jabón despega la suciedad y los microbios.
+Frotte partout, même entre les doigts.|Rub everywhere, even between the fingers.|Gosok semuanya, juga di sela jari.|Frota por todas partes, también entre los dedos.
+On frotte pendant au moins vingt secondes.|We rub for at least twenty seconds.|Kita menggosok paling sedikit dua puluh detik.|Frotamos al menos veinte segundos.
+Rince la mousse.|Rinse off the foam.|Bilas busanya.|Aclara la espuma.
+On se lave les mains avant de manger, et après les toilettes.|We wash our hands before eating and after using the toilet.|Kita mencuci tangan sebelum makan dan setelah dari toilet.|Nos lavamos las manos antes de comer y después de ir al baño.
+#sport|Le sport et le cœur|Sport and the heart|Olahraga dan jantung|El deporte y el corazón
+Cours ! Bouge ton doigt de gauche à droite.|Run! Move your finger left and right.|Lari! Gerakkan jarimu ke kiri dan kanan.|¡Corre! Mueve el dedo de izquierda a derecha.
+Courir, sauter et danser rend les muscles plus forts.|Running, jumping and dancing make your muscles stronger.|Berlari, melompat dan menari membuat otot lebih kuat.|Correr, saltar y bailar hace los músculos más fuertes.
+Tape pour faire battre le cœur.|Tap to make the heart beat.|Ketuk supaya jantungnya berdetak.|Toca para hacer latir el corazón.
+Le cœur est un muscle. Quand on court, il bat plus vite pour envoyer le sang partout.|The heart is a muscle. When we run, it beats faster to send blood everywhere.|Jantung adalah otot. Saat berlari, ia berdetak lebih cepat untuk mengalirkan darah.|El corazón es un músculo. Al correr, late más rápido para enviar sangre a todo el cuerpo.
+Appuie pour remplir les poumons.|Press to fill the lungs.|Tekan untuk mengisi paru-paru.|Pulsa para llenar los pulmones.
+Les poumons prennent l'oxygène de l'air et le donnent au sang.|The lungs take oxygen from the air and give it to the blood.|Paru-paru mengambil oksigen dari udara dan memberikannya ke darah.|Los pulmones toman el oxígeno del aire y lo dan a la sangre.
+Donne-lui à boire.|Give a drink of water.|Beri dia minum.|Dale de beber.
+En transpirant, le corps se rafraîchit, mais il perd de l'eau. Il faut donc boire.|Sweating cools the body, but it loses water. So we need to drink.|Keringat mendinginkan tubuh, tapi air berkurang. Jadi kita harus minum.|Al sudar, el cuerpo se refresca, pero pierde agua. Por eso hay que beber.
+#dodo|Bien dormir|Sleeping well|Tidur nyenyak|Dormir bien
+Range la tablette et les jouets.|Put away the tablet and the toys.|Simpan tablet dan mainannya.|Guarda la tableta y los juguetes.
+La lumière des écrans réveille le cerveau. On les éteint avant d'aller au lit.|Light from screens wakes up the brain. We turn them off before bedtime.|Cahaya layar membuat otak terjaga. Kita mematikannya sebelum tidur.|La luz de las pantallas despierta el cerebro. Las apagamos antes de ir a la cama.
+Tourne les pages de l'histoire.|Turn the pages of the story.|Balik halaman ceritanya.|Pasa las páginas del cuento.
+Une histoire, tous les soirs, aide le corps à se calmer.|A story every night helps the body calm down.|Cerita setiap malam membantu tubuh menjadi tenang.|Un cuento cada noche ayuda al cuerpo a calmarse.
+Éteins la lampe.|Turn off the lamp.|Matikan lampunya.|Apaga la lámpara.
+Dans le noir, le corps comprend qu'il est l'heure de dormir.|In the dark, the body understands that it is time to sleep.|Dalam gelap, tubuh tahu bahwa sekarang waktunya tidur.|En la oscuridad, el cuerpo entiende que es hora de dormir.
+Range les souvenirs dans le cerveau.|Put the memories away in the brain.|Simpan kenangan di dalam otak.|Guarda los recuerdos en el cerebro.
+Pendant la nuit, le cerveau trie et range ce que tu as appris.|At night, your brain sorts and stores what you have learned.|Pada malam hari, otak menyimpan semua yang kamu pelajari.|Por la noche, el cerebro ordena lo que has aprendido.
+Appuie pour faire passer les nuits.|Press to make the nights go by.|Tekan supaya malam berlalu.|Pulsa para que pasen las noches.
+Le corps grandit surtout pendant le sommeil. Un enfant a besoin de dormir plus qu'un adulte.|The body grows mostly during sleep. A child needs more sleep than an adult.|Tubuh tumbuh terutama saat tidur. Anak perlu tidur lebih lama dari orang dewasa.|El cuerpo crece sobre todo mientras duerme. Un niño necesita dormir más que un adulto.
+#patience|La patience|Being patient|Belajar sabar|La paciencia
+Garde le doigt appuyé et respire avec le ballon.|Keep your finger pressed and breathe with the balloon.|Tahan jarimu dan bernapaslah bersama balon.|Mantén el dedo pulsado y respira con el globo.
+Respirer lentement aide à se calmer.|Breathing slowly helps you calm down.|Bernapas pelan-pelan membantu kita tenang.|Respirar despacio ayuda a calmarse.
+Attends ton tour, sans toucher.|Wait for your turn, without touching.|Tunggu giliranmu, jangan disentuh.|Espera tu turno, sin tocar.
+Chacun son tour : comme ça, tout le monde peut jouer.|Taking turns means everyone can play.|Bergiliran membuat semua bisa bermain.|Por turnos, todos pueden jugar.
+Ne touche pas. La fleur pousse toute seule.|Do not touch. The flower grows by itself.|Jangan disentuh. Bunganya tumbuh sendiri.|No toques. La flor crece sola.
+Certaines choses prennent du temps. On ne peut pas aller plus vite que la fleur.|Some things take time. We cannot go faster than the flower.|Beberapa hal butuh waktu. Kita tidak bisa lebih cepat dari bunga.|Algunas cosas llevan tiempo. No podemos ir más rápido que la flor.
+Attends que le cadeau s'ouvre.|Wait for the present to open.|Tunggu sampai kadonya terbuka.|Espera a que se abra el regalo.
+Attendre, ce n'est pas facile. Mais plus on s'entraîne, plus on y arrive.|Waiting is not easy. But the more you practise, the better you get.|Menunggu itu tidak mudah. Tapi kalau sering berlatih, kita bisa.|Esperar no es fácil. Pero cuanto más practicas, mejor lo haces.
+#politesse|La politesse|Being polite|Sopan santun|La buena educación
+Tu arrives à l'école. Que dis-tu ?|You arrive at school. What do you say?|Kamu tiba di sekolah. Kamu bilang apa?|Llegas al colegio. ¿Qué dices?
+Dire bonjour, c'est montrer que l'on est content de voir l'autre.|Saying hello shows that you are happy to see someone.|Menyapa berarti kita senang bertemu teman.|Saludar es mostrar que te alegras de ver al otro.
+Tu veux jouer au ballon. Que dis-tu ?|You want to play with the ball. What do you say?|Kamu ingin main bola. Kamu bilang apa?|Quieres jugar a la pelota. ¿Qué dices?
+Avec « s'il te plaît », on demande gentiment.|With "please", we ask nicely.|Dengan kata "tolong", kita meminta dengan sopan.|Con «por favor», pedimos con amabilidad.
+On te donne un cadeau. Que dis-tu ?|Someone gives you a present. What do you say?|Kamu diberi kado. Kamu bilang apa?|Te dan un regalo. ¿Qué dices?
+Dire merci fait plaisir à celui qui donne.|Saying thank you makes the giver happy.|Mengucapkan terima kasih membuat pemberi senang.|Dar las gracias alegra a quien da.
+Tu as fait tomber ton ami. Que dis-tu ?|You knocked your friend over. What do you say?|Kamu membuat temanmu jatuh. Kamu bilang apa?|Has tirado a tu amigo. ¿Qué dices?
+Tout le monde fait des erreurs. Demander pardon aide à les réparer.|Everyone makes mistakes. Saying sorry helps to fix them.|Semua orang bisa salah. Meminta maaf membantu memperbaikinya.|Todos nos equivocamos. Pedir perdón ayuda a arreglarlo.
+Partage les fraises : la même chose pour chacun.|Share the strawberries: the same for everyone.|Bagi stroberinya: sama banyak untuk semua.|Reparte las fresas: lo mismo para cada uno.
+Partager, c'est penser aussi aux autres.|Sharing means thinking of others too.|Berbagi berarti juga memikirkan orang lain.|Compartir es pensar también en los demás.
+#parler|Bien parler|Speaking nicely|Berbicara yang baik|Hablar bien
+Ton amie parle. Écoute jusqu'au bout, sans toucher.|Your friend is talking. Listen to the end, without touching.|Temanmu sedang berbicara. Dengarkan sampai selesai.|Tu amiga habla. Escucha hasta el final, sin tocar.
+Écouter, c'est laisser l'autre finir sa phrase.|Listening means letting others finish their sentence.|Mendengarkan berarti membiarkan orang lain selesai bicara.|Escuchar es dejar que el otro termine su frase.
+On t'a pris ton jouet. Que dis-tu ?|Someone took your toy. What do you say?|Mainanmu diambil. Kamu bilang apa?|Te han quitado el juguete. ¿Qué dices?
+Quand tu dis ce que tu ressens, l'autre te comprend mieux.|When you say how you feel, others understand you better.|Kalau kamu bilang apa yang kamu rasakan, orang lain lebih mengerti.|Cuando dices lo que sientes, te entienden mejor.
+Tout le monde lit. Comment parles-tu ?|Everyone is reading. How do you speak?|Semua sedang membaca. Bagaimana kamu berbicara?|Todos están leyendo. ¿Cómo hablas?
+On parle doucement pour ne pas déranger les autres.|We speak softly so we do not bother others.|Kita berbicara pelan supaya tidak mengganggu orang lain.|Hablamos bajito para no molestar a los demás.
+Tu as soif. Que dis-tu ?|You are thirsty. What do you say?|Kamu haus. Kamu bilang apa?|Tienes sed. ¿Qué dices?
+Avec une phrase entière, tout le monde comprend ce que tu veux.|With a full sentence, everyone understands what you want.|Dengan kalimat lengkap, semua mengerti maumu.|Con una frase entera, todos entienden lo que quieres.
