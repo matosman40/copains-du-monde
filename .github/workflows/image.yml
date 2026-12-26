@@ -36,6 +36,9 @@ jobs:
           node -e 'const w=require("fs").readFileSync("mot.wav").toString("base64");fetch("http://127.0.0.1:8105/api/ecoute",{method:"POST",body:JSON.stringify({l:"fr",wav:w,word:"le lapin",others:["le chat"]})}).then(r=>r.json()).then(r=>{console.log(r);process.exit(r.q>=2?0:1)})'
           docker logs essai
           docker image ls essai
+      - name: Tunnel Cloudflare et services de langue, pour de vrai
+        continue-on-error: true # une panne chez eux ne doit pas bloquer une mise à jour
+        run: node tests/reel.mjs; docker logs essai
       - uses: docker/build-push-action@v6
         with:
           context: .

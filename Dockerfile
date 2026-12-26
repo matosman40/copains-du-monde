@@ -7,11 +7,13 @@ RUN mkdir /o && curl -fsSL --retry 5 https://github.com/k2-fsa/sherpa-onnx/relea
 FROM node:22-bookworm-slim
 LABEL org.opencontainers.image.source="https://github.com/matosman40/copains-du-monde"
 LABEL org.opencontainers.image.description="Les Copains du Monde : jeu éducatif en français, anglais, indonésien et espagnol, dès 4 ans"
-RUN apt-get update && apt-get install -y --no-install-recommends openssl tzdata && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y --no-install-recommends openssl tzdata ca-certificates && rm -rf /var/lib/apt/lists/*
 WORKDIR /srv
 COPY app/package.json ./
 RUN npm install --omit=dev --no-audit --no-fund && ln -s "$(ls -d /srv/node_modules/sherpa-onnx-linux-*)" /srv/lib && npm cache clean --force
 COPY --from=oreille /o /srv/oreille
+# le lien sécurisé gratuit : le jeu lance lui-même le tunnel, le surveille et le relance
+COPY --from=cloudflare/cloudflared:latest /usr/local/bin/cloudflared /usr/local/bin/cloudflared
 COPY app ./
 ARG BUILD_SHA=""
 ENV BUILD_SHA=$BUILD_SHA NODE_ENV=production DATA_DIR=/data PORT=8105 HTTPS_PORT=8106 TZ=Europe/Paris OREILLE_DIR=/srv/oreille LD_LIBRARY_PATH=/srv/lib

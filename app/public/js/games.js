@@ -1,5 +1,5 @@
 // Toutes les petites activités : chacune renvoie vrai si l'enfant réussit du premier coup
-import { toWav, starRow, capN, niv, showHand, palPic, pal, h, $, $$, D, BUDDY, LANGS, itemById, allItems, em, picOf, tap, btn, pick, shuffle, rnd, clamp, say, tell, txt, snd, burstOn, burst, praise, cheerUp, seq, skill, score, markWord, pickWords, wstat, setg, fx, confetti, av, voice, preload, musicQuiet, unlock, au, load, P, save, eurl, calm } from './core.js';
+import { hush, toWav, starRow, capN, niv, showHand, palPic, pal, h, $, $$, D, BUDDY, LANGS, itemById, allItems, em, picOf, tap, btn, pick, shuffle, rnd, clamp, say, tell, txt, snd, burstOn, burst, praise, cheerUp, seq, skill, score, markWord, pickWords, wstat, setg, fx, confetti, av, voice, preload, musicQuiet, unlock, au, load, P, save, eurl, calm } from './core.js';
 import { tracePad, numberBoxes, accepts } from './trace.js';
 export const theme = id => D.themes.find(t => t.i === id);
 const NOISY = Object.keys(D.cri).filter(k => itemById[k]);
@@ -212,35 +212,31 @@ export async function hearNumber(g, { first }) {
 /* ---------- Parler ---------- */
 let stream = null; export const micOK = () => isSecureContext && !!navigator.mediaDevices?.getUserMedia; let micDenied = false;
 export function closeMic() { stream?.getTracks().forEach(t => t.stop()); stream = null; try { navigator.audioSession.type = 'playback'; } catch { } }
-const norm = s => plain(s).replace(/[^A-Z]/g, '');
-const lev = (a, b) => { let p = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = c; } return p[b.length]; };
-const SR = window.SpeechRecognition || window.webkitSpeechRecognition, TAG = { fr: 'fr-FR', en: 'en-GB', id: 'id-ID', es: 'es-ES' };
 export async function speak(g, { first, themeId }) {
   const { ctx, l } = g, pool = (themeId ? theme(themeId).items : [...theme('mots').items, ...theme('animaux').items, ...theme('famille').items, ...theme('fruits').items]).filter(i => !g.used.has('s' + i.i)), it = g.same || pickWords(l, pool, 3)[rnd(3)] || pick(allItems); if (!g.same) g.tryS = 0; g.same = null; g.used.add('s' + it.i);
   musicQuiet(true); ctx.clean.push(closeMic); const ring = h('i.lvl'), mic = h('button.mic', { type: 'button', 'aria-label': 'Parler' }, ring, em('🎤')), face = h('div.present.talky', null, picOf(it, 'huge'), h('span.lbl.sel', null, it[l])), foot = h('div.microw'); g.stage.replaceChildren(h('div.split', null, face, foot));
   const model = () => ctx.live(say(l, 'w_' + it.i)); tap(face, model); g.b.again = model; if (first) await g.b.say('repete'); else g.b.text(txt('repete')); await model();
-  const okay = async good => { markWord(l, it.i, true); snd.good(); g.b.jump(); burstOn(face, 22); score('parler', good, 1); await ctx.live(praise()); return true; };
+  const okay = async (good, quiet) => { markWord(l, it.i, true); snd.good(); g.b.jump(); burstOn(face, 22); score('parler', good, 1); if (!quiet) await ctx.live(praise()); return true; };
   if (!micOK() || micDenied) { g.b.text(txt('sans_micro')); if (first) await ctx.live(tell('sans_micro')); const yes = btn('go', em('👍'), () => { }, "C'est dit"); foot.replaceChildren(btn('round', em('🔊'), model, 'Réécouter'), yes); await new Promise(r => yes.addEventListener('click', r, { once: true })); return okay(true); }
-  foot.append(mic); mic.classList.add('wait'); if (first) await g.b.say('parle'); else g.b.text(txt('parle'));
-  await new Promise(r => tap(mic, r)); mic.classList.remove('wait'); mic.dataset.busy = 1;
-  if (false) { // reconnaissance vocale de la tablette (facultatif)
-    const heard = await ctx.live(new Promise(r => { const s = new SR(); s.lang = TAG[l]; s.maxAlternatives = 5; let v = []; s.onresult = e => { v = [...e.results[0]].map(a => a.transcript); }; s.onend = () => r(v); s.onerror = () => r(v); mic.classList.add('rec'); try { s.start(); } catch { r([]); } setTimeout(() => { try { s.stop(); } catch { } }, 5000); })); mic.classList.remove('rec');
-    const w = norm(bare(it, l)), good = heard.some(t => { const x = norm(t); return x.includes(w) || lev(x, w) <= Math.max(1, w.length * .45); }); if (good) return okay(true); await ctx.live(cheerUp()); await model(); return okay(false);
-  }
-  try { try { navigator.audioSession.type = 'play-and-record'; } catch { } stream ||= await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }); }
-  catch { micDenied = true; delete mic.dataset.busy; return speak({ ...g, used: new Set([...g.used].filter(x => x !== 's' + it.i)) }, { first: true, themeId }); }
-  if (!ctx.alive) return closeMic();
+  foot.append(mic); mic.classList.add('wait'); const go1 = new Promise(r => tap(mic, r)); if (first) g.b.say('parle'); else g.b.text(txt('parle')); // on peut toucher sans attendre la fin de la consigne
+  await go1; hush(); mic.classList.remove('wait'); mic.dataset.busy = 1;
+  const R = await ctx.live(record(ctx, { ring, mic, max: 4200, silence: 850 })); if (!R) { micDenied = true; delete mic.dataset.busy; return speak({ ...g, used: new Set([...g.used].filter(x => x !== 's' + it.i)) }, { first: true, themeId }); }
+  if (R.loud < 4) { await ctx.live(cheerUp()); delete mic.dataset.busy; return speakAgain(g, it, okay, first, themeId); }
+  const blob = R.blob, url = URL.createObjectURL(blob); ctx.clean.push(() => URL.revokeObjectURL(url)); const heardP = setg('ecoute') ? judgeVoice(blob, l, it) : Promise.resolve(null), me = async () => { face.classList.add('wob'); await ctx.live(voice(url)); face.classList.remove('wob'); }; g.b.text(txt(first ? 'ecoute_deux' : 'ecoute_toi')); if (first) await ctx.live(tell('ecoute_deux')); await model(); await me(); g.b.jump();
+  mic.classList.add('think'); const r = await ctx.live(heardP); mic.classList.remove('think'); g.q = r ? r.q : 2; if (r) { foot.prepend(starRow(r.q)); if (r.heard) foot.append(h('small.heard.sel', null, em('👂'), r.heard.replace(/[.!?\s]+$/, ''))); }
+  if (r?.q === 3) { confetti(); snd.win(); await ctx.live(tell('o_top')); } else if (r?.q === 1) await ctx.live(tell('o_presque')); else await ctx.live(praise());
+  // comparer autant qu'on veut : le copain, sa propre voix, recommencer, ou continuer
+  const w = pal(), poor = r?.q === 1, bar = h('div.cmp'), next = ctx.live(new Promise(res => { let tm; const arm = () => { clearTimeout(tm); tm = setTimeout(() => ctx.alive && res('ok'), 12000); }; const B = (cls, k, f, n) => tap(h('button.cmpb' + cls, { type: 'button', 'aria-label': n }, ...k), () => { arm(); f(); }); bar.append(B('', [palPic(w), em('🔊')], model, 'Écouter le copain'), B('', [em(P().avatar), em('🔊')], me, "M'écouter"), B(poor ? '.beat' : '', [em('🎤'), em('🔁')], () => res('re'), 'Recommencer'), B('.okb' + (poor ? '' : '.beat'), [em('✔')], () => res('ok'), 'Continuer')); arm(); })); mic.replaceWith(bar); const go3 = await next; bar.remove();
+  if (go3 === 're') { g.used.delete('s' + it.i); g.same = it; return speak(g, { first: false, themeId }); } return okay(!poor, true);
+}
+/** enregistre jusqu'au silence ; rien ne quitte l'appareil ici */
+export async function record(ctx, { ring, mic, max = 4200, silence = 850 }) {
+  try { try { navigator.audioSession.type = 'play-and-record'; } catch { } if (!stream?.active) stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }); } catch { return null; }
+  if (!ctx.alive) { closeMic(); return null; }
   const mime = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm'].find(m => MediaRecorder.isTypeSupported(m)), rec = new MediaRecorder(stream, mime ? { mimeType: mime } : {}), chunks = []; rec.ondataavailable = e => e.data.size && chunks.push(e.data);
-  const src = au.ctx.createMediaStreamSource(stream), an = au.ctx.createAnalyser(); an.fftSize = 1024; src.connect(an); const buf = new Float32Array(1024); let loud = 0, quietAt = 0, t0 = performance.now(), base = .012;
-  mic.classList.add('rec'); rec.start();
-  await ctx.live(new Promise(r => { const f = () => { if (!ctx.alive) { try { rec.stop(); } catch { } return; } an.getFloatTimeDomainData(buf); let s = 0; for (const v of buf) s += v * v; s = Math.sqrt(s / 1024); const t = performance.now() - t0; if (t < 200) base = Math.max(base, s * 1.6); ring.style.transform = `scale(${1 + Math.min(.9, s * 7)})`; if (s > base + .02) { loud++; quietAt = t; } if ((loud > 5 && t - quietAt > 850 && t > 1100) || t > 4200) return r(); requestAnimationFrame(f); }; f(); }));
-  src.disconnect(); mic.classList.remove('rec'); ring.style.transform = ''; const blob = await ctx.live(new Promise(r => { rec.onstop = () => r(new Blob(chunks, { type: rec.mimeType })); rec.stop(); }));
-  if (loud < 4) { await ctx.live(cheerUp()); mic.dataset.busy = ''; delete mic.dataset.busy; return speakAgain(g, it, okay, first, themeId); }
-  const heardP = setg('ecoute') ? judgeVoice(blob, l, it) : Promise.resolve(null); g.b.text(txt('ecoute_toi')); if (first) await ctx.live(tell('ecoute_toi'));
-  const url = URL.createObjectURL(blob); face.classList.add('wob'); await ctx.live(voice(url)); g.b.jump(); if (first) await ctx.live(voice(url, 1.55)); face.classList.remove('wob'); URL.revokeObjectURL(url);
-  mic.classList.add('think'); const r = await ctx.live(heardP); mic.classList.remove('think'); if (!r) { g.q = 2; await model(); return okay(true); }
-  foot.append(starRow(r.q)); g.q = r.q; if (r.q === 3) { confetti(); snd.win(); await ctx.live(tell('o_top')); return okay(true); } if (r.q === 2) { await model(); return okay(true); }
-  g.tryS = (g.tryS || 0) + 1; if (g.tryS > 2) { g.tryS = 0; await model(); return okay(false); } await ctx.live(tell('o_presque')); g.used.delete('s' + it.i); g.same = it; return speak(g, { first: false, themeId });
+  const src = au.ctx.createMediaStreamSource(stream), an = au.ctx.createAnalyser(); an.fftSize = 1024; src.connect(an); const buf = new Float32Array(1024); let loud = 0, quietAt = 0, t0 = performance.now(), base = .012; mic?.classList.add('rec'); rec.start();
+  await new Promise(r => { const f = () => { if (!ctx.alive) return r(); an.getFloatTimeDomainData(buf); let s = 0; for (const v of buf) s += v * v; s = Math.sqrt(s / 1024); const t = performance.now() - t0; if (t < 200) base = Math.min(.05, Math.max(base, s * 1.6)); if (ring) ring.style.transform = `scale(${1 + Math.min(.9, s * 7)})`; if (s > base + .02) { loud++; quietAt = t; } if ((loud > 5 && t - quietAt > silence && t > 1100) || t > max) return r(); requestAnimationFrame(f); }; f(); });
+  src.disconnect(); mic?.classList.remove('rec'); if (ring) ring.style.transform = ''; const blob = await new Promise(r => { rec.onstop = () => r(new Blob(chunks, { type: rec.mimeType })); try { rec.stop(); } catch { r(new Blob(chunks)); } }); if (!ctx.alive) closeMic(); return { blob, loud };
 }
 /** le serveur de la maison compare le mot entendu au mot attendu et à ses voisins */
 async function judgeVoice(blob, l, it) {

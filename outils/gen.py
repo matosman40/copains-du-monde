@@ -37,7 +37,7 @@ open(P+'js/data.js','w').write('// Fichier généré : vocabulaire, consignes, t
 open(P+'js/net.js','w').write('// Fichier généré : poids du réseau de lecture des chiffres\nexport const NET='+open('digits.json').read()+';\n')
 fs={re.sub('-fe0f','',f[:-5]):f for f in sorted(os.listdir(ED),reverse=True)}
 src='🏠🥚🍅🍚🥕'+''.join(open(f).read() for f in glob.glob(P+'js/*.js')+[P+'index.html'] if os.path.exists(f))
-used=set(re.findall('[\U0001F0CF\u2190-\u21FF\u25A0-\u25FF\U0001F300-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF](?:\u200d[\U0001F300-\U0001FAFF\u2600-\u27BF])*',src))
+used=set(re.findall('[\U0001F0CF\u2190-\u21FF\u2300-\u23FF\u25A0-\u25FF\U0001F300-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF](?:\u200d[\U0001F300-\U0001FAFF\u2600-\u27BF])*',src))
 os.makedirs(P+'e',exist_ok=True); n=0;miss=[]
 for e in used:
     c='-'.join('%04x'%ord(x) for x in e if ord(x)!=0xfe0f)

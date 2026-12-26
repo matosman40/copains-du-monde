@@ -223,6 +223,19 @@ recolte|C'est prêt ! Cueille les fruits !|It's ready! Pick the fruit!|Sudah mat
 bain|Oh ! Il est tout sale ! Vite, au bain !|Oh! So dirty! Quick, bath time!|Oh! Kotor sekali! Ayo mandi!|¡Oh! ¡Qué sucio! ¡Al agua!
 la|Coucou ! On continue ?|Hello! Shall we go on?|Halo! Kita lanjut, yuk?|¡Hola! ¿Seguimos?
 souffle|Souffle sur les bougies !|Blow out the candles!|Tiup lilinnya!|¡Sopla las velas!
+photo|Souris ! Je te prends en photo.|Smile! I am taking your picture.|Senyum! Aku ambil fotomu.|¡Sonríe! Te hago una foto.
+masque|Choisis ton déguisement !|Choose your costume!|Pilih kostummu!|¡Elige tu disfraz!
+smiley|Fais la même tête que le smiley !|Make the same face as the smiley!|Tirukan wajah smiley ini!|¡Pon la misma cara que el emoji!
+visage|Mets ton visage devant la caméra.|Put your face in front of the camera.|Taruh wajahmu di depan kamera.|Pon tu cara delante de la cámara.
+belle|Quelle belle photo !|What a lovely picture!|Fotonya bagus sekali!|¡Qué foto tan bonita!
+miroir|Regarde-toi dans le miroir magique !|Look at yourself in the magic mirror!|Lihat dirimu di cermin ajaib!|¡Mírate en el espejo mágico!
+voixfolle|Parle, puis écoute ta voix changer !|Speak, then hear your voice change!|Bicaralah, lalu dengar suaramu berubah!|¡Habla y escucha cómo cambia tu voz!
+sans_camera|La caméra ne marche pas ici. Demande à un adulte.|The camera does not work here. Ask a grown-up.|Kamera tidak bisa di sini. Tanya orang dewasa.|La cámara no funciona aquí. Pregunta a un adulto.
+ecoute_deux|Écoute le copain, puis écoute-toi.|Listen to your friend, then listen to yourself.|Dengar temanmu, lalu dengar dirimu.|Escucha a tu amigo y luego escúchate.
+ensemble|Chacun apporte des étoiles, et on découvre l'image ensemble !|Everyone brings stars, and we uncover the picture together!|Semua membawa bintang, dan kita buka gambarnya bersama!|¡Cada uno trae estrellas y descubrimos juntos la imagen!
+famille|Voici ta famille ! Touche un joueur.|Here is your family! Tap a player.|Ini keluargamu! Sentuh seorang pemain.|¡Aquí está tu familia! Toca un jugador.
+chat|Envoie une image, ta voix ou une photo !|Send a picture, your voice or a photo!|Kirim gambar, suaramu, atau foto!|¡Envía un dibujo, tu voz o una foto!
+message|Tu as un message !|You have a message!|Ada pesan untukmu!|¡Tienes un mensaje!
 bouge|On se lève et on bouge !|Stand up and move!|Ayo berdiri dan bergerak!|¡De pie, a moverse!
 visite|Regarde qui vient te voir !|Look who's coming to see you!|Lihat siapa yang datang!|¡Mira quién viene a verte!
 bravo6|Formidable !|Fantastic!|Keren sekali!|¡Formidable!
@@ -266,4 +279,10 @@ PRENOMS='Margot Mathieu Emma Louise Jade Alice Chloé Lina Rose Léa Anna Mia Ju
 # mots des histoires, hors des thèmes
 X="""balon|🎈|le ballon de fête|balloon|balon|el globo
 lilin|🕯|la bougie|candle|lilin|la vela
-kotak|📦|la boîte|box|kotak|la caja"""
+kotak|📦|la boîte|box|kotak|la caja
+joyeux|😄|content|happy|senang|contento
+triste|😢|triste|sad|sedih|triste
+fache|😠|fâché|angry|marah|enfadado
+surpris|😮|surpris|surprised|kaget|sorprendido
+bisou|😘|un bisou|a kiss|cium|un beso
+dort|😴|dormir|to sleep|tidur|dormir"""
