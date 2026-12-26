@@ -1,0 +1,296 @@
+{
+ "lion": {
+  "w": "Lion",
+  "f": "020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg",
+  "a": "Giles Laurent",
+  "l": "CC BY-SA 4.0"
+ },
+ "elephant": {
+  "w": "African bush elephant",
+  "f": "178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg",
+  "a": "Giles Laurent",
+  "l": "CC BY-SA 4.0"
+ },
+ "girafe": {
+  "w": "Giraffe",
+  "f": "Giraffe Mikumi National Park.jpg",
+  "a": "Muhammad Mahdi Karim Facebook The making of this document was supported by Wikim",
+  "l": "GFDL 1.2"
+ },
+ "orangoutan": {
+  "w": "Orangutan",
+  "f": "Orang Utan, Semenggok Forest Reserve, Sarawak, Borneo, Malaysia.JPG",
+  "a": "Eleifert",
+  "l": "CC BY-SA 3.0"
+ },
+ "panda": {
+  "w": "Giant panda",
+  "f": "Grosser Panda.JPG",
+  "a": "J. Patrick Fischer",
+  "l": "CC BY-SA 3.0"
+ },
+ "kangourou": {
+  "w": "Kangaroo",
+  "f": "Forester kangaroo (Macropus giganteus tasmaniensis) juvenile hopping Esk Valley.jpg",
+  "a": "Charles J. Sharp",
+  "l": "CC BY-SA 4.0"
+ },
+ "ourspolaire": {
+  "w": "Polar bear",
+  "f": "Polar Bear - Alaska (cropped).jpg",
+  "a": "Alan Wilson",
+  "l": "CC BY-SA 3.0"
+ },
+ "herisson": {
+  "w": "European hedgehog",
+  "f": "Erinaceus europaeus LC0119.jpg",
+  "a": "Jörg Hempel",
+  "l": "CC BY-SA 2.0 de"
+ },
+ "manchot": {
+  "w": "Emperor penguin",
+  "f": "Aptenodytes forsteri -Snow Hill Island, Antarctica -adults and juvenile-8.jpg",
+  "a": "Ian Duffy from UK",
+  "l": "CC BY 2.0"
+ },
+ "hibou": {
+  "w": "Eurasian eagle-owl",
+  "f": "Bubo bubo 3 (Martin Mecnarowski).jpg",
+  "a": "Martin Mecnarowski (http://www.photomecan.eu/)",
+  "l": "CC BY-SA 3.0"
+ },
+ "flamant": {
+  "w": "American flamingo",
+  "f": "American Flamingo JG.jpg",
+  "a": "JeffreyGammon",
+  "l": "CC BY 4.0"
+ },
+ "paon": {
+  "w": "Indian peafowl",
+  "f": "Peacock on tree (52077240794).jpg",
+  "a": "Kandukuru Nagarjun from Bangalore, India",
+  "l": "CC BY 2.0"
+ },
+ "autruche": {
+  "w": "Common ostrich",
+  "f": "Struthio camelus - Etosha 2014 (3).jpg",
+  "a": "Yathin S Krishnappa",
+  "l": "CC BY-SA 4.0"
+ },
+ "perroquet": {
+  "w": "Scarlet macaw",
+  "f": "Scarlet macaw (Ara macao cyanopterus) Copan.jpg",
+  "a": "Charles J. Sharp",
+  "l": "CC BY-SA 4.0"
+ },
+ "colibri": {
+  "w": "Ruby-throated hummingbird",
+  "f": "Archilochus colubris -flying -male-8.jpg",
+  "a": "jeffreyw",
+  "l": "CC BY 2.0"
+ },
+ "canard": {
+  "w": "Mallard",
+  "f": "Anas platyrhynchos male female quadrat.jpg",
+  "a": "This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 ",
+  "l": "CC BY-SA 2.5"
+ },
+ "trex": {
+  "w": "Tyrannosaurus",
+  "f": "Tyrannosaurus Rex Holotype.jpg",
+  "a": "ScottRobertAnselmo",
+  "l": "CC BY-SA 3.0"
+ },
+ "triceratops": {
+  "w": "Triceratops",
+  "f": "Triceratops herd AM.jpg",
+  "a": "IJReid",
+  "l": "CC BY 4.0"
+ },
+ "diplodocus": {
+  "w": "Diplodocus",
+  "f": "CM Diplodocus.jpg",
+  "a": "ScottRobertAnselmo",
+  "l": "CC BY-SA 3.0"
+ },
+ "stegosaure": {
+  "w": "Stegosaurus",
+  "f": "Journal.pone.0138352.g001A.jpg",
+  "a": "Susannah Maidment et al. & Natural History Museum, London",
+  "l": "CC BY 4.0"
+ },
+ "velociraptor": {
+  "w": "Velociraptor",
+  "f": "Velociraptor skeleton white background.jpg",
+  "a": "Eduard Solà Vázquez",
+  "l": "CC BY 3.0"
+ },
+ "ankylosaure": {
+  "w": "Ankylosaurus",
+  "f": "Ankylosaur head - cast - Custer County Montana - Museum of the Rockies - 2013-07-08.jpg",
+  "a": "Tim Evanson",
+  "l": "CC BY-SA 2.0"
+ },
+ "pteranodon": {
+  "w": "Pteranodon",
+  "f": "Pteranodon amnh martyniuk.jpg",
+  "a": "Matt Martyniuk",
+  "l": "CC BY 3.0"
+ },
+ "fossile": {
+  "w": "Fossil",
+  "f": "Fossil Diversity.png",
+  "a": "PaleoNeolitic (montage creator)",
+  "l": "CC BY 4.0"
+ },
+ "tournesol": {
+  "w": "Common sunflower",
+  "f": "Sunflower sky backdrop.jpg",
+  "a": "Fir0002",
+  "l": "GFDL 1.2"
+ },
+ "cactus": {
+  "w": "Saguaro",
+  "f": "Carnegiea gigantea in Saguaro National Park near Tucson, Arizona during November (58).jpg",
+  "a": "WClarke",
+  "l": "CC BY-SA 3.0"
+ },
+ "arbre": {
+  "w": "Oak",
+  "f": "Quercus robur.jpg",
+  "a": "",
+  "l": "CC BY-SA 3.0"
+ },
+ "rafflesia": {
+  "w": "Rafflesia arnoldii",
+  "f": "Rafflesia arnoldii, Sumatra.jpg",
+  "a": "LukeTriton",
+  "l": "CC BY-SA 4.0"
+ },
+ "dionee": {
+  "w": "Venus flytrap",
+  "f": "Venus Flytrap showing trigger hairs.jpg",
+  "a": "Noah Elhardt",
+  "l": "CC BY-SA 2.5"
+ },
+ "graine": {
+  "w": "Seed",
+  "f": "Разнообразие семян.jpg",
+  "a": "Alexander Klepnev",
+  "l": "CC BY 4.0"
+ },
+ "bambou": {
+  "w": "Bamboo",
+  "f": "Bamboo forest.jpg",
+  "a": "Kamakura",
+  "l": "CC BY-SA 3.0"
+ },
+ "champignon": {
+  "w": "Fly agaric",
+  "f": "Amanita muscaria Aberystwyth 2023.jpg",
+  "a": "Kieran Roy Powell",
+  "l": "CC BY 4.0"
+ },
+ "baleine": {
+  "w": "Blue whale",
+  "f": "Anim1754 - Flickr - NOAA Photo Library.jpg",
+  "a": "NOAA Photo Library",
+  "l": "Public domain"
+ },
+ "requin": {
+  "w": "Great white shark",
+  "f": "White shark.jpg",
+  "a": "Pterantula (Terry Goss) at en.wikipedia",
+  "l": "CC BY 2.5"
+ },
+ "pieuvre": {
+  "w": "Common octopus",
+  "f": "Octopus2.jpg",
+  "a": "albert kok",
+  "l": "CC BY-SA 3.0"
+ },
+ "tortuemer": {
+  "w": "Green sea turtle",
+  "f": "Green sea turtle (Chelonia mydas) Moorea.jpg",
+  "a": "Charles J. Sharp",
+  "l": "CC BY-SA 4.0"
+ },
+ "poissonclown": {
+  "w": "Ocellaris clownfish",
+  "f": "Clown fish in the Andaman Coral Reef.jpg",
+  "a": "Ritiks",
+  "l": "CC BY-SA 3.0"
+ },
+ "hippocampe": {
+  "w": "Seahorse",
+  "f": "Hippocampus hippocampus (on Ascophyllum nodosum).jpg",
+  "a": "Hans Hillewaert",
+  "l": "CC BY-SA 4.0"
+ },
+ "papillon": {
+  "w": "Monarch butterfly",
+  "f": "Monarch Butterfly Danaus plexippus Male 2664px.jpg",
+  "a": "Photo by and (c)2007 Derek Ramsey (Ram-Man)",
+  "l": "GFDL 1.2"
+ },
+ "abeille": {
+  "w": "Western honey bee",
+  "f": "Apis mellifera Western honey bee.jpg",
+  "a": "Andreas Trepte",
+  "l": "CC BY-SA 2.5"
+ },
+ "coccinelle": {
+  "w": "Coccinella septempunctata",
+  "f": "7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg",
+  "a": "Photographer: Dominik Stodulski Graphic Processing: User:MathKnight",
+  "l": "CC BY-SA 3.0"
+ },
+ "fourmi": {
+  "w": "Ant",
+  "f": "Red Ant - March 2025.jpg",
+  "a": "Samantha Henneke from Seagrove, North Carolina, USA",
+  "l": "CC BY 2.0"
+ },
+ "araignee": {
+  "w": "Araneus diadematus",
+  "f": "Araneus diadematus MHNT Femelle Fronton.jpg",
+  "a": "Didier Descouens",
+  "l": "CC BY-SA 3.0"
+ },
+ "escargot": {
+  "w": "Helix pomatia",
+  "f": "Helix pomatia 89a.jpg",
+  "a": "Waugsberg",
+  "l": "CC BY-SA 3.0"
+ },
+ "soleil": {
+  "w": "Sun",
+  "f": "The Sun in white light.jpg",
+  "a": "Matúš Motlo",
+  "l": "CC BY-SA 4.0"
+ },
+ "lune": {
+  "w": "Moon",
+  "f": "FullMoon2010.jpg",
+  "a": "Gregory H. Revera",
+  "l": "CC BY-SA 3.0"
+ },
+ "saturne": {
+  "w": "Saturn",
+  "f": "Saturn global view from Cassini, rings open Better Colour.png",
+  "a": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+  "l": "Public domain"
+ },
+ "volcan": {
+  "w": "Volcano",
+  "f": "Augustine volcano Jan 24 2006 - Cyrus Read.jpg",
+  "a": "Cyrus Read Geophysicist USGS, Alaska Volcano Observatory cread@usgs.gov",
+  "l": "Public domain"
+ },
+ "arcenciel": {
+  "w": "Rainbow",
+  "f": "Double-alaskan-rainbow.jpg",
+  "a": "Eric Rolph at English Wikipedia",
+  "l": "CC BY-SA 2.5"
+ }
+}
