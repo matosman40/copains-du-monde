@@ -17,7 +17,7 @@ FROM node:22-bookworm-slim AS moteur
 RUN apt-get update && apt-get install -y --no-install-recommends binutils && strip -o /node /usr/local/bin/node
 WORKDIR /m
 COPY app/package.json ./
-RUN npm install --omit=dev --no-audit --no-fund && find node_modules \( -name '*.md' -o -name '*.map' -o -name '*.d.ts' \) -delete && ln -s "/srv/$(ls -d node_modules/sherpa-onnx-linux-*)" lib
+RUN npm install --omit=dev --no-audit --no-fund && find node_modules \( -name '*.md' -o -name '*.map' -o -name '*.d.ts' \) -delete
 
 FROM debian:bookworm-slim
 LABEL org.opencontainers.image.source="https://github.com/matosman40/copains-du-monde"
@@ -26,7 +26,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends openssl tzdata 
 WORKDIR /srv
 COPY --from=moteur /node /usr/local/bin/node
 COPY --from=moteur /m/node_modules ./node_modules
-COPY --from=moteur /m/lib ./lib
+RUN ln -s /srv/node_modules/sherpa-onnx-linux-* /srv/lib
 COPY --from=oreille /o /srv/oreille
 # le lien sécurisé gratuit : le jeu lance lui-même le tunnel, le surveille et le relance
 COPY --from=cloudflare/cloudflared:latest /usr/local/bin/cloudflared /usr/local/bin/cloudflared
