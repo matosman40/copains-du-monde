@@ -5,4 +5,4 @@ const marche = async d => { for (const e of fs.readdirSync(d, { withFileTypes: t
 await marche(PUB); console.log(`${(a / 1e6).toFixed(1)} Mo → ${(b / 1e6).toFixed(1)} Mo`);
 // les voix, images et modèles à part : ils changent rarement. La date de chaque fichier vient de son contenu.
 const SONS = process.argv[3], date = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) date(f); else { const t = 1.6e9 + crc32(fs.readFileSync(f)) % 1e8; fs.utimesSync(f, t, t); } } fs.utimesSync(d, 1.6e9, 1.6e9); };
-fs.mkdirSync(SONS); for (const k of ['a', 'e', 'k', 'g', 'm', 's', 'x', 'v', 'f']) fs.renameSync(`${PUB}/${k}`, `${SONS}/${k}`); date(SONS); date(process.argv[2]);
+fs.mkdirSync(SONS); for (const k of ['a', 'e', 'k', 'g', 'm', 's', 'x', 'v', 'f']) { fs.cpSync(`${PUB}/${k}`, `${SONS}/${k}`, { recursive: true }); fs.rmSync(`${PUB}/${k}`, { recursive: true }); } date(SONS); date(process.argv[2]);
