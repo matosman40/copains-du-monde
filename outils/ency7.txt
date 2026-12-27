@@ -1,0 +1,26 @@
+#ciel
+mercure|🪐|Mercury (planet)|Mercure|Mercury|Merkurius|Mercurio|soleil,venus,terre
+Mercure est la planète la plus proche du Soleil.|C'est la plus petite des huit planètes.|Le jour, il y fait très chaud, et la nuit, très froid.|Elle est couverte de trous, comme la Lune.|Elle fait le tour du Soleil en trois mois.
+Mercury is the closest planet to the Sun.|It is the smallest of the eight planets.|It is very hot there by day, and very cold at night.|It is covered in craters, like the Moon.|It goes around the Sun in three months.
+Merkurius adalah planet yang paling dekat dengan Matahari.|Merkurius planet terkecil dari delapan planet.|Siangnya sangat panas, malamnya sangat dingin.|Permukaannya penuh kawah, seperti Bulan.|Merkurius mengelilingi Matahari dalam tiga bulan.
+Mercurio es el planeta más cercano al Sol.|Es el más pequeño de los ocho planetas.|De día hace mucho calor, y de noche mucho frío.|Está cubierto de cráteres, como la Luna.|Da la vuelta al Sol en tres meses.
+venus|🪐|Venus|Vénus|Venus|Venus|Venus|mercure,terre,soleil
+Vénus est la planète la plus chaude.|Elle est entourée de nuages très épais.|Le soir, on la voit briller comme une grosse étoile.|On l'appelle aussi l'étoile du berger.|Elle a presque la même taille que la Terre.
+Venus is the hottest planet.|It is wrapped in very thick clouds.|In the evening, it shines like a big star.|People also call it the evening star.|It is almost the same size as the Earth.
+Venus adalah planet yang paling panas.|Venus diselimuti awan yang sangat tebal.|Pada sore hari, Venus bersinar seperti bintang besar.|Orang juga menyebutnya bintang senja.|Ukurannya hampir sama dengan Bumi.
+Venus es el planeta más caliente.|Está rodeado de nubes muy espesas.|Por la tarde brilla como una estrella grande.|También la llaman el lucero de la tarde.|Tiene casi el mismo tamaño que la Tierra.
+uranus|🪐|Uranus|Uranus|Uranus|Uranus|Urano|saturne,neptune,soleil
+Uranus est une grosse planète bleu clair.|Elle tourne couchée sur le côté, comme une balle qui roule.|Il y fait très, très froid.|Elle a des anneaux fins, difficiles à voir.|Il lui faut quatre-vingt-quatre ans pour faire le tour du Soleil.
+Uranus is a big pale blue planet.|It spins lying on its side, like a rolling ball.|It is very, very cold there.|It has thin rings that are hard to see.|It takes eighty-four years to go around the Sun.
+Uranus adalah planet besar berwarna biru muda.|Uranus berputar miring, seperti bola yang menggelinding.|Di sana sangat, sangat dingin.|Uranus punya cincin tipis yang sulit dilihat.|Uranus perlu delapan puluh empat tahun untuk mengelilingi Matahari.
+Urano es un planeta grande de color azul claro.|Gira tumbado de lado, como una pelota que rueda.|Allí hace muchísimo frío.|Tiene anillos finos, difíciles de ver.|Tarda ochenta y cuatro años en dar la vuelta al Sol.
+neptune|🪐|Neptune|Neptune|Neptune|Neptunus|Neptuno|uranus,saturne,soleil
+Neptune est la planète la plus loin du Soleil.|Elle est d'un beau bleu.|Le vent y souffle plus fort que partout ailleurs.|Une seule sonde est allée la voir de près.|On l'a trouvée grâce à des calculs, avant de la voir.
+Neptune is the farthest planet from the Sun.|It is a beautiful blue.|The wind blows harder there than anywhere else.|Only one space probe has seen it up close.|People found it with maths, before they saw it.
+Neptunus adalah planet yang paling jauh dari Matahari.|Warnanya biru yang indah.|Anginnya bertiup lebih kencang daripada di tempat lain.|Baru satu wahana yang melihatnya dari dekat.|Neptunus ditemukan dengan hitungan, sebelum terlihat.
+Neptuno es el planeta más alejado del Sol.|Es de un azul muy bonito.|Allí el viento sopla más fuerte que en cualquier otro lugar.|Solo una sonda lo ha visto de cerca.|Lo encontraron con cálculos, antes de verlo.
+voielactee|🌌|Milky Way|la Voie lactée|the Milky Way|Bima Sakti|la Vía Láctea|etoile,soleil,neptune
+La Voie lactée est notre galaxie.|C'est une immense famille d'étoiles qui tourne.|Le Soleil est l'une de ses étoiles.|Il y a plus de cent milliards d'étoiles dedans.|Loin des villes, la nuit, on voit une longue bande blanche dans le ciel.
+The Milky Way is our galaxy.|It is a huge family of stars that turns.|The Sun is one of its stars.|There are more than one hundred billion stars in it.|Far from cities, at night, you can see a long white band in the sky.
+Bima Sakti adalah galaksi kita.|Bima Sakti adalah keluarga bintang raksasa yang berputar.|Matahari adalah salah satu bintangnya.|Di dalamnya ada lebih dari seratus miliar bintang.|Jauh dari kota, pada malam hari, terlihat pita putih panjang di langit.
+La Vía Láctea es nuestra galaxia.|Es una enorme familia de estrellas que gira.|El Sol es una de sus estrellas.|Tiene más de cien mil millones de estrellas.|Lejos de las ciudades, de noche, se ve una larga banda blanca en el cielo.

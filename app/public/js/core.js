@@ -103,7 +103,7 @@ export const btn = (cls, content, fn, label) => tap(h('button.btn' + (cls ? '.' 
 /* ---------- Sauvegarde : sur l'appareil, puis sur le serveur ---------- */
 const LS = 'copains1';
 export const db = { profiles: {}, set: {}, cur: null };
-const DEF = { ui: 'fr', langs: ['fr', 'en', 'id', 'es'], limit: 0, music: .5, voice: 1, cursive: false, pen: true, left: false, ecoute: true, maxnum: 'auto', niv: 'auto', track: 'auto', trad: true, pause: true, camera: true, chat: true, lien: false, web: true, jeux: false, prenom: false };
+const DEF = { jour: true, actu: true, zone: 'A', ui: 'fr', langs: ['fr', 'en', 'id', 'es'], limit: 0, music: .5, voice: 1, cursive: false, pen: true, left: false, ecoute: true, maxnum: 'auto', niv: 'auto', track: 'auto', trad: true, pause: true, camera: true, chat: true, lien: false, web: true, jeux: false, prenom: false };
 // réglages propres à chaque enfant : langue des consignes, langues apprises, niveau…
 export const OWN = ['ui', 'langs', 'niv', 'maxnum', 'cursive', 'trad', 'adulte', 'base'];
 export const setg = k => (OWN.includes(k) ? P()?.cfg?.[k] : undefined) ?? db.set[k] ?? DEF[k];
@@ -280,6 +280,8 @@ export function toWav(buf, R = 16000) {
   let s = ''; const u = new Uint8Array(d.buffer); for (let i = 0; i < u.length; i += 8192) s += String.fromCharCode(...u.subarray(i, i + 8192)); return btoa(s);
 }
 const slug = s => s.normalize('NFD').toLowerCase().replace(/[^a-z]/g, '');
+/** un prénom : sa vraie voix si elle existe, sinon celle de la tablette */
+export const ditNom = async n => { const s = slug(n); if (D.names.includes(s)) return voice(av('fr', 'p_' + s)); return Promise.race([(await import('./ensemble.js')).sayText(n, setg('ui')), new Promise(r => setTimeout(r, 4000))]); };
 export async function callName(kind = 'p') {
   const s = slug(P().name), w = pal(); if (PALS[w].s && D.names.includes(s)) return kind === 'b' ? praise() : voice(`a/${w}-${PALS[w].l}/p_${s}.ogg`, 1, av('fr', 'p_' + s));
   if (D.names.includes(s)) return say('fr', kind + '_' + s);

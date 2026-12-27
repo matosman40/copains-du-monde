@@ -39,6 +39,8 @@ D={'faire':faire.lire(),'tit':titres.lire(),'des':titres.lire('dessiner.txt'),'t
 open(P+'js/data.js','w').write('// Fichier généré : vocabulaire, consignes, tracés\nexport const D='+json.dumps(D,ensure_ascii=False,separators=(',',':'))+';\n')
 for p in voyage3.P: p['l'][:]=[x for x in p['l'] if x in ency.BY]
 json.dump({p['i']:p['w'] for p in voyage3.P},open(P+'lieux.json','w'),ensure_ascii=False)
+import monde39
+open(P+'js/data2.js','w').write('// Fichier généré : le jour, les pays, la frise, les examens\nexport const Z='+json.dumps(monde39.donnees(),ensure_ascii=False,separators=(',',':'))+';\n')
 open(P+'js/net.js','w').write('// Fichier généré : poids du réseau de lecture des chiffres\nexport const NET='+open('digits.json').read()+';\n')
 fs={re.sub('-fe0f','',f[:-5]):f for f in sorted(os.listdir(ED),reverse=True)}
 src='🏠🥚🍅🍚🥕'+''.join(open(f).read() for f in glob.glob(P+'js/*.js')+[P+'index.html'] if os.path.exists(f))

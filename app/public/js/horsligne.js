@@ -1,6 +1,6 @@
 // Jouer sans Internet : tout le jeu gardé sur l'appareil, par paquets, avec reprise et mises à jour partielles
 import { LANGS, h, btn, ico, setg, db } from './core.js';
-const MEDIA = 'copains-media', NOTE = 'copains-hors-ligne', CT = { ogg: 'audio/ogg', mp3: 'audio/mpeg', webp: 'image/webp', png: 'image/png', svg: 'image/svg+xml', js: 'text/javascript; charset=utf-8', json: 'application/json', wasm: 'application/wasm', woff2: 'font/woff2', css: 'text/css; charset=utf-8' };
+const MEDIA = 'copains-media', NOTE = 'copains-hors-ligne', CT = { ogg: 'audio/ogg', mp3: 'audio/mpeg', webp: 'image/webp', png: 'image/png', bin: 'application/octet-stream', svg: 'image/svg+xml', js: 'text/javascript; charset=utf-8', json: 'application/json', wasm: 'application/wasm', woff2: 'font/woff2', css: 'text/css; charset=utf-8' };
 export const possible = () => isSecureContext && 'caches' in window && 'serviceWorker' in navigator;
 const lire = async () => { try { return await (await (await caches.open(NOTE)).match('/note')).json(); } catch { return null; } }, ecrire = async n => (await caches.open(NOTE)).put('/note', new Response(JSON.stringify(n)));
 export const etat = async () => possible() ? lire() : null;

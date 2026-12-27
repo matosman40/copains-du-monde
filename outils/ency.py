@@ -225,7 +225,7 @@ def blocs(f,n):
         F={l:L[i+1+j].split('|') for j,l in enumerate(LG)}; assert len({len(v) for v in F.values()})==1,L[i]; yield th,L[i].replace('\\|','\u00a6').split('|'),F; i+=5
 for f in ('ency2_a.txt','ency2_b.txt'):
     for th,a,F in blocs(f,3): ENC.append({'i':a[0],'t':th,'e':a[1],'w':a[2].replace('\u00a6','|'),'fr':a[3],'en':a[4],'id':a[5],'es':a[6],'f':F,'l':a[7].split(',')})
-for fi in ('ency4.txt','ency5.txt','ency6.txt'):
+for fi in ('ency4.txt','ency5.txt','ency6.txt','ency7.txt'):
   for th,a,F in blocs(fi,5): ENC.append({'i':a[0],'t':th,'e':a[1],'w':a[2].replace('\u00a6','|'),'fr':a[3],'en':a[4],'id':a[5],'es':a[6],'f':F,'l':a[7].split(',')})
 BY={x['i']:x for x in ENC}
 for th,a,F in blocs('ency2_plus.txt',2):

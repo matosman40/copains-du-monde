@@ -1,0 +1,198 @@
+bonjour|Bonjour !|Hello!|Halo!|¡Hola!
+bonsoir|Bonsoir !|Good evening!|Selamat malam!|¡Buenas tardes!
+auj|Aujourd'hui, c'est|Today is|Hari ini hari|Hoy es
+s_hiver|C'est l'hiver.|It is winter.|Di Prancis sekarang musim dingin.|Es invierno.
+s_printemps|C'est le printemps.|It is spring.|Di Prancis sekarang musim semi.|Es primavera.
+s_ete|C'est l'été.|It is summer.|Di Prancis sekarang musim panas.|Es verano.
+s_automne|C'est l'automne.|It is autumn.|Di Prancis sekarang musim gugur.|Es otoño.
+w_soleil|Il y a du soleil.|It is sunny.|Cuacanya cerah.|Hace sol.
+w_nuage|Il y a quelques nuages.|There are some clouds.|Ada beberapa awan.|Hay algunas nubes.
+w_gris|Le ciel est tout gris.|The sky is all grey.|Langitnya mendung.|El cielo está gris.
+w_pluie|Il pleut.|It is raining.|Sedang hujan.|Está lloviendo.
+w_orage|Il y a de l'orage.|There is a thunderstorm.|Ada badai petir.|Hay tormenta.
+w_neige|Il neige !|It is snowing!|Turun salju!|¡Está nevando!
+w_brouillard|Il y a du brouillard.|It is foggy.|Ada kabut.|Hay niebla.
+dehors|Dehors, il fait|Outside, it is|Di luar suhunya|Fuera hay
+moins|moins|minus|minus|menos
+deg|degrés.|degrees.|derajat.|grados.
+h_froid|Il fait froid ! Mets un manteau, un bonnet et des gants.|It is cold! Wear a coat, a hat and gloves.|Dingin! Pakai mantel, topi dan sarung tangan.|¡Hace frío! Ponte abrigo, gorro y guantes.
+h_frais|Il fait frais. Prends une veste.|It is cool. Take a jacket.|Agak dingin. Bawa jaket.|Hace fresco. Coge una chaqueta.
+h_bon|Il fait bon !|It is nice out!|Udaranya enak!|¡Hace buen tiempo!
+h_chaud|Il fait chaud ! Bois de l'eau, et mets un chapeau.|It is hot! Drink water, and wear a hat.|Panas! Minum air dan pakai topi.|¡Hace calor! Bebe agua y ponte un sombrero.
+h_pluie|N'oublie pas tes bottes !|Don't forget your boots!|Jangan lupa sepatu botmu!|¡No olvides las botas!
+v_oui|C'est les vacances !|It is the holidays!|Sekarang liburan!|¡Son vacaciones!
+v_reste|L'école recommence dans|School starts again in|Sekolah mulai lagi dalam|El cole empieza en
+v_dans|Les vacances arrivent dans|The holidays start in|Liburan mulai dalam|Las vacaciones llegan en
+v_dodos|dodos.|sleeps.|kali tidur.|noches.
+v_dodo|dodo.|sleep.|kali tidur.|noche.
+v_loin|Les vacances sont encore loin.|The holidays are still far away.|Liburan masih lama.|Las vacaciones están todavía lejos.
+v_demain|Demain, c'est l'école !|Tomorrow is a school day!|Besok sekolah!|¡Mañana hay cole!
+v_weekend|C'est le week-end !|It is the weekend!|Ini akhir pekan!|¡Es fin de semana!
+a_auj|Aujourd'hui, on fête l'anniversaire de|Today is the birthday of|Hari ini ulang tahun|Hoy es el cumpleaños de
+a_bientot|Bientôt, c'est l'anniversaire de|Soon it will be the birthday of|Sebentar lagi ulang tahun|Pronto es el cumpleaños de
+f_auj|Aujourd'hui, on fête :|Today we celebrate:|Hari ini kita merayakan:|Hoy celebramos:
+f_bientot|Bientôt, c'est :|Coming soon:|Sebentar lagi:|Pronto es:
+oui|Oui !|Yes!|Ya!|¡Sí!
+non|Pas encore|Not yet|Belum|Todavía no
+r_dormi|As-tu bien dormi ?|Did you sleep well?|Tidurmu nyenyak?|¿Has dormido bien?
+r_dormi_o|Super ! Tu es en forme pour la journée.|Great! You are ready for the day.|Hebat! Kamu segar hari ini.|¡Genial! Estás en forma para el día.
+r_dormi_n|Ça arrive. Ce soir, on se couche plus tôt. Fais un gros câlin à tes parents.|It happens. Tonight, we go to bed earlier. Give your parents a big hug.|Tidak apa-apa. Nanti malam tidur lebih awal. Peluk orang tuamu.|A veces pasa. Esta noche nos acostamos antes. Dales un abrazo a tus padres.
+r_dej|As-tu pris ton petit déjeuner ?|Have you had breakfast?|Kamu sudah sarapan?|¿Has desayunado?
+r_dej_o|Très bien ! Ton corps a de l'énergie.|Very good! Your body has energy.|Bagus! Tubuhmu punya tenaga.|¡Muy bien! Tu cuerpo tiene energía.
+r_dej_n|Va vite manger quelque chose, je t'attends ici !|Go and eat something, I will wait here!|Ayo makan dulu, aku menunggu di sini!|¡Ve a comer algo, te espero aquí!
+r_habil|As-tu mis tes habits ?|Are you dressed?|Kamu sudah berpakaian?|¿Te has vestido?
+r_habil_o|Bravo ! En route pour l'aventure.|Well done! You are ready for adventure.|Hebat! Kamu siap berpetualang.|¡Bravo! ¡A la aventura!
+r_habil_n|Essaie de t'habiller sans aide, puis reviens me voir !|Try to get dressed by yourself, then come back!|Coba berpakaian sendiri, lalu kembali ke sini!|¡Intenta vestirte sin ayuda y luego vuelve!
+r_dents|T'es-tu brossé les dents ?|Have you brushed your teeth?|Kamu sudah sikat gigi?|¿Te has cepillado los dientes?
+r_dents_o|Quel beau sourire !|What a lovely smile!|Senyummu cantik!|¡Qué sonrisa tan bonita!
+r_dents_n|Va les brosser pendant deux minutes. Les microbes vont s'enfuir !|Go and brush them for two minutes. The germs will run away!|Ayo sikat gigi dua menit. Kumannya akan kabur!|Ve a cepillarlos dos minutos. ¡Los microbios huirán!
+r_eau|As-tu bu de l'eau ?|Have you had some water?|Kamu sudah minum air?|¿Has bebido agua?
+r_eau_o|Parfait ! Ton corps te dit merci.|Perfect! Your body says thank you.|Bagus! Tubuhmu berterima kasih.|¡Perfecto! Tu cuerpo te da las gracias.
+r_eau_n|Bois un verre d'eau, ça fait du bien.|Drink a glass of water, it feels good.|Minum segelas air, rasanya segar.|Bebe un vaso de agua, sienta bien.
+r_mains|As-tu lavé tes mains ?|Have you washed your hands?|Kamu sudah cuci tangan?|¿Te has lavado las manos?
+r_mains_o|Bien joué ! Elles sont toutes propres.|Nice work! They are nice and clean.|Bagus! Tanganmu bersih.|¡Bien hecho! Están muy limpias.
+r_mains_n|Va les laver avec du savon, puis on joue !|Go and wash them with soap, then we play!|Cuci dengan sabun dulu, lalu kita main!|¡Lávatelas con jabón y luego jugamos!
+r_dehors|As-tu joué dehors aujourd'hui ?|Did you play outside today?|Kamu sudah main di luar hari ini?|¿Has jugado fuera hoy?
+r_dehors_o|Génial ! Courir, ça rend fort.|Great! Running makes you strong.|Asyik! Berlari membuatmu kuat.|¡Genial! Correr te hace fuerte.
+r_dehors_n|Demande à un adulte si tu peux sortir un peu.|Ask a grown-up if you can go out for a while.|Tanya orang dewasa, boleh keluar sebentar?|Pregunta a un adulto si puedes salir un rato.
+r_range|As-tu rangé tes jouets ?|Have you put your toys away?|Kamu sudah merapikan mainan?|¿Has recogido tus juguetes?
+r_range_o|Merci ! La chambre est toute contente.|Thank you! Your room is happy.|Terima kasih! Kamarmu senang.|¡Gracias! Tu cuarto está contento.
+r_range_n|On range trois jouets, et on revient ?|Shall we put three toys away and come back?|Yuk rapikan tiga mainan, lalu kembali?|¿Recogemos tres juguetes y volvemos?
+r_sourire|Est-ce que tu te sens bien ?|Do you feel good?|Kamu merasa baik-baik saja?|¿Te sientes bien?
+r_sourire_o|Je suis content pour toi !|I am happy for you!|Aku senang untukmu!|¡Me alegro por ti!
+r_sourire_n|Va en parler à tes parents, ils sont là pour toi. Un câlin, ça aide.|Go and talk to your parents, they are there for you. A hug helps.|Ceritakan kepada orang tuamu, mereka ada untukmu. Pelukan itu membantu.|Cuéntaselo a tus padres, están ahí para ti. Un abrazo ayuda.
+r_pyjama|As-tu mis ton pyjama ?|Have you put your pyjamas on?|Kamu sudah pakai piama?|¿Te has puesto el pijama?
+r_pyjama_o|Parfait ! Passe une bonne nuit.|You are ready for a good night.|Kamu siap tidur nyenyak.|¡Perfecto! Que pases una buena noche.
+r_pyjama_n|Bientôt, ce sera l'heure de te préparer pour la nuit.|Soon it will be time to get ready for bed.|Sebentar lagi waktunya bersiap tidur.|Pronto será hora de prepararse para dormir.
+r_aide|As-tu aidé quelqu'un aujourd'hui ?|Did you help someone today?|Kamu sudah menolong seseorang hari ini?|¿Has ayudado a alguien hoy?
+r_aide_o|C'est très gentil ! Je suis fier de toi.|That is very kind! I am proud of you.|Baik sekali! Aku bangga padamu.|¡Qué amable! Estoy orgulloso de ti.
+r_aide_n|Tu peux aider à mettre la table, par exemple.|You could help set the table, for example.|Kamu bisa membantu menata meja, misalnya.|Puedes ayudar a poner la mesa, por ejemplo.
+cal|Le calendrier|The calendar|Kalender|El calendario
+cal_t|Touche un jour pour savoir ce qui s'y passe.|Touch a day to see what happens.|Sentuh satu hari untuk tahu ada apa.|Toca un día para saber qué pasa.
+cal_rien|Une journée toute simple.|An ordinary day.|Hari biasa.|Un día normal.
+cal_vac|C'est un jour de vacances.|It is a holiday.|Ini hari libur sekolah.|Es un día de vacaciones.
+e_nouvelan|Le jour de l'An|New Year's Day|Tahun Baru|Año Nuevo
+ef_nouvelan|Une nouvelle année commence. On se dit : bonne année !|A new year begins. We say: happy new year!|Tahun baru dimulai. Kita bilang: selamat tahun baru!|Empieza un año nuevo. Decimos: ¡feliz año!
+e_rois|La galette des Rois|Epiphany|Hari Tiga Raja|El día de Reyes
+ef_rois|On mange une galette. Celui qui trouve la fève met la couronne.|In France, we eat a special cake. Whoever finds the charm wears the crown.|Di Prancis orang makan kue khusus. Yang menemukan bonekanya memakai mahkota.|Comemos un roscón. Quien encuentra la figurita se pone la corona.
+e_chandeleur|La Chandeleur|Pancake Day in France|Hari krep di Prancis|El día de las crepes
+ef_chandeleur|C'est le jour des crêpes !|It is the day for pancakes!|Ini hari makan krep!|¡Es el día de comer crepes!
+e_mardigras|Mardi gras|Mardi Gras|Karnaval|El Carnaval
+ef_mardigras|On se déguise et on mange des beignets.|We dress up and eat doughnuts.|Kita memakai kostum dan makan donat.|Nos disfrazamos y comemos buñuelos.
+e_avril|Le premier avril|April Fools' Day|Hari April Mop|El día de las bromas de abril
+ef_avril|On fait des farces gentilles, et on colle des poissons en papier.|We play friendly jokes, and in France we stick paper fish on people.|Kita bercanda dengan baik, dan di Prancis orang menempel ikan kertas.|Hacemos bromas amables, y en Francia se pegan peces de papel.
+e_paques|Pâques|Easter|Paskah|Pascua
+ef_paques|On cherche des œufs en chocolat dans le jardin.|We look for chocolate eggs in the garden.|Kita mencari telur cokelat di kebun.|Buscamos huevos de chocolate en el jardín.
+e_muguet|La fête du Travail|Labour Day|Hari Buruh|El Día del Trabajo
+ef_muguet|En France, on offre du muguet, et beaucoup de gens se reposent.|In France, people give lily of the valley, and many people rest.|Di Prancis orang memberi bunga lili lembah, dan banyak yang beristirahat.|En Francia se regala muguete, y mucha gente descansa.
+e_huitmai|Le huit mai|Victory Day|Hari Kemenangan Eropa|El ocho de mayo
+ef_huitmai|On se souvient de la fin de la guerre, et on fête la paix.|We remember the end of the war, and we celebrate peace.|Kita mengenang akhir perang dan merayakan perdamaian.|Recordamos el fin de la guerra y celebramos la paz.
+e_meres|La fête des Mères|Mother's Day in France|Hari Ibu di Prancis|El Día de la Madre en Francia
+ef_meres|On dit merci à maman, avec un dessin ou un câlin.|We thank Mummy, with a drawing or a hug.|Kita berterima kasih kepada Mama, dengan gambar atau pelukan.|Damos las gracias a mamá, con un dibujo o un abrazo.
+e_peres|La fête des Pères|Father's Day|Hari Ayah|El Día del Padre en Francia
+ef_peres|On dit merci à papa, avec un dessin ou un câlin.|We thank Daddy, with a drawing or a hug.|Kita berterima kasih kepada Papa, dengan gambar atau pelukan.|Damos las gracias a papá, con un dibujo o un abrazo.
+e_musique|La fête de la Musique|World Music Day|Hari Musik|La Fiesta de la Música
+ef_musique|On chante et on joue de la musique dans la rue.|People sing and play music in the street.|Orang bernyanyi dan bermain musik di jalan.|La gente canta y toca música en la calle.
+e_quatorze|Le quatorze juillet|Bastille Day|Hari nasional Prancis|La fiesta nacional de Francia
+ef_quatorze|C'est la fête de la France, avec des feux d'artifice.|It is France's national day, with fireworks.|Ini hari nasional Prancis, dengan kembang api.|Es la fiesta de Francia, con fuegos artificiales.
+e_halloween|Halloween|Halloween|Halloween|Halloween
+ef_halloween|On se déguise pour rire, et on demande des bonbons.|We dress up for fun, and ask for sweets.|Kita memakai kostum lucu dan meminta permen.|Nos disfrazamos para reír y pedimos caramelos.
+e_onze|Le onze novembre|Armistice Day|Hari Gencatan Senjata|El once de noviembre
+ef_onze|On pense aux soldats, et on se dit que la paix est précieuse.|We think of the soldiers, and we know that peace is precious.|Kita mengenang para prajurit, dan tahu bahwa damai itu berharga.|Pensamos en los soldados y sabemos que la paz es valiosa.
+e_noel|Noël|Christmas|Natal|Navidad
+ef_noel|On décore le sapin, on se retrouve en famille et on s'offre des cadeaux.|We decorate the tree, meet our family and give presents.|Kita menghias pohon, berkumpul bersama keluarga dan bertukar hadiah.|Decoramos el árbol, nos reunimos en familia y damos regalos.
+e_reveillon|Le dernier jour de l'année|New Year's Eve|Malam Tahun Baru|Nochevieja
+ef_reveillon|Demain, c'est une nouvelle année !|Tomorrow is a new year!|Besok tahun baru!|¡Mañana es un año nuevo!
+e_kartini|Le jour de Kartini|Kartini Day|Hari Kartini|El día de Kartini
+ef_kartini|En Indonésie, les filles portent de beaux habits et on pense à Kartini.|In Indonesia, girls wear beautiful clothes and people think of Kartini.|Anak perempuan memakai kebaya, dan kita mengenang Kartini.|En Indonesia, las niñas llevan trajes bonitos y se piensa en Kartini.
+e_merdeka|L'indépendance de l'Indonésie|Indonesian Independence Day|Hari Kemerdekaan Indonesia|La independencia de Indonesia
+ef_merdeka|C'est la fête de l'Indonésie, avec des courses et des jeux.|It is Indonesia's national day, with races and games.|Indonesia berulang tahun, ada banyak lomba dan permainan.|Es la fiesta de Indonesia, con carreras y juegos.
+e_idulfitri|L'Aïd el-Fitr|Eid al-Fitr|Idulfitri|El Eid al-Fitr
+ef_idulfitri|C'est la grande fête à la fin du ramadan. En Indonésie, on rentre voir sa famille.|It is the big feast at the end of Ramadan. In Indonesia, people go home to their family.|Ini hari raya setelah bulan Ramadan. Banyak orang mudik menemui keluarga.|Es la gran fiesta al final del ramadán. En Indonesia, la gente vuelve a ver a su familia.
+e_iduladha|L'Aïd el-Adha|Eid al-Adha|Iduladha|El Eid al-Adha
+ef_iduladha|C'est une grande fête musulmane. On partage le repas avec ceux qui ont peu.|It is a big Muslim feast. People share food with those who have little.|Ini hari raya besar umat Islam. Orang berbagi makanan dengan yang membutuhkan.|Es una gran fiesta musulmana. Se comparte la comida con quienes tienen poco.
+e_nyepi|Nyepi, le jour du silence|Nyepi, the day of silence|Nyepi|Nyepi, el día del silencio
+ef_nyepi|À Bali, tout le monde se repose en silence. Même l'aéroport ferme !|In Bali, everyone rests in silence. Even the airport closes!|Di Bali, semua orang beristirahat dalam sunyi. Bandara pun tutup!|En Bali, todos descansan en silencio. ¡Hasta cierra el aeropuerto!
+e_waisak|Waisak, la fête du Bouddha|Waisak, the feast of the Buddha|Waisak|Waisak, la fiesta de Buda
+ef_waisak|À Borobudur, on allume des lanternes qui montent dans le ciel.|At Borobudur, people send lanterns up into the sky.|Di Borobudur, orang menerbangkan lampion ke langit.|En Borobudur, la gente lanza farolillos al cielo.
+e_imlek|Le Nouvel An chinois|Chinese New Year|Tahun Baru Imlek|El Año Nuevo chino
+ef_imlek|On voit des lanternes rouges et des danses du lion.|There are red lanterns and lion dances.|Ada lampion merah dan tarian barongsai.|Hay farolillos rojos y danzas del león.
+e_anniv|Un anniversaire|A birthday|Ulang tahun|Un cumpleaños
+e_vacances|Le début des vacances|The holidays begin|Awal liburan|Empiezan las vacaciones
+e_rentree|Le retour à l'école|Back to school|Kembali ke sekolah|La vuelta al cole
+fr|La frise du temps|The timeline|Garis waktu|La línea del tiempo
+fr_t|Pose les images, de la plus ancienne à la plus récente.|Place the pictures, from the oldest to the newest.|Letakkan gambar, dari yang paling lama ke yang paling baru.|Coloca las imágenes, de la más antigua a la más reciente.
+fr_avant|Non, c'était plus tôt.|No, it was earlier.|Bukan, itu lebih dahulu.|No, fue antes.
+fr_apres|Non, c'était plus tard.|No, it was later.|Bukan, itu setelahnya.|No, fue después.
+fr_bravo|Bravo ! La frise est dans le bon ordre.|Well done! The timeline is in the right order.|Hebat! Garis waktunya sudah urut.|¡Bravo! La línea del tiempo está en orden.
+fr_monde|La grande histoire du monde|The big story of the world|Sejarah besar dunia|La gran historia del mundo
+fr_france|L'histoire de France|The history of France|Sejarah Prancis|La historia de Francia
+fr_region|L'histoire de notre région|The history of our region|Sejarah daerah kita|La historia de nuestra región
+fr_indo|L'histoire de l'Indonésie|The history of Indonesia|Sejarah Indonesia|La historia de Indonesia
+ex|Les examens|The exams|Ujian|Los exámenes
+ex_t|Choisis un examen. Réponds sans aide, et prends ton temps.|Choose an exam. Answer without help, and take your time.|Pilih satu ujian. Jawab tanpa bantuan, dan jangan terburu-buru.|Elige un examen. Responde sin ayuda y tómate tu tiempo.
+ex_ok|Examen réussi ! Tu connais vraiment tout cela.|Exam passed! You really know all this.|Kamu lulus! Kamu benar-benar tahu semuanya.|¡Examen aprobado! De verdad sabes todo esto.
+ex_non|Pas encore. Ce n'est pas grave : entraîne-toi, et reviens quand tu veux.|Not yet. That is fine: practise, and come back whenever you like.|Belum. Tidak apa-apa: berlatihlah, dan kembali kapan saja.|Todavía no. No pasa nada: practica y vuelve cuando quieras.
+ex_gagne|Tu as gagné quelque chose de nouveau !|You have won something new!|Kamu mendapat sesuatu yang baru!|¡Has ganado algo nuevo!
+ex_suite|Question suivante.|Next question.|Pertanyaan berikutnya.|Siguiente pregunta.
+ex_ferme|Réussis d'abord l'examen d'avant.|Pass the exam before this one first.|Lulus ujian sebelumnya dulu.|Primero aprueba el examen anterior.
+m_lettres|Les lettres|Letters|Huruf|Las letras
+m_nombres|Les nombres|Numbers|Angka|Los números
+m_mots|Les mots|Words|Kata|Las palabras
+m_pays|Les pays|Countries|Negara|Los países
+m_histoire|L'histoire|History|Sejarah|La historia
+m_nature|La nature|Nature|Alam|La naturaleza
+m_temps|Le temps|Time|Waktu|El tiempo
+q_lettre|Touche la lettre|Touch the letter|Sentuh huruf|Toca la letra
+q_nombre|Touche le nombre|Touch the number|Sentuh angka|Toca el número
+q_combien|Combien y en a-t-il ?|How many are there?|Ada berapa?|¿Cuántos hay?
+q_mot|Touche|Touch|Sentuh|Toca
+q_drapeau|Touche le drapeau de ce pays :|Touch the flag of this country:|Sentuh bendera negara ini:|Toca la bandera de este país:
+q_pays|Quel est ce pays ?|Which country is this?|Negara apa ini?|¿Qué país es este?
+q_ou|Sur le globe, trouve :|On the globe, find:|Di globe, cari:|En el globo, encuentra:
+q_ancien|Lequel est le plus ancien ?|Which is the oldest?|Mana yang paling lama?|¿Cuál es el más antiguo?
+q_recent|Lequel est le plus récent ?|Which is the newest?|Mana yang paling baru?|¿Cuál es el más reciente?
+q_heure|Quelle horloge montre cette heure ?|Which clock shows this time?|Jam mana yang menunjukkan waktu ini?|¿Qué reloj marca esta hora?
+q_apres|Quel jour vient juste après ?|Which day comes next?|Hari apa sesudahnya?|¿Qué día viene después?
+q_moisapres|Quel mois vient juste après ?|Which month comes next?|Bulan apa sesudahnya?|¿Qué mes viene después?
+q_plus|Combien font|How much is|Berapa|¿Cuánto es
+q_et|plus|plus|tambah|más
+gl|Le globe|The globe|Globe|El globo
+gl_t|Fais tourner la Terre, et touche un pays.|Spin the Earth, and touch a country.|Putar Bumi, lalu sentuh satu negara.|Gira la Tierra y toca un país.
+gl_ici|C'est ici qu'habite|This is where this person lives:|Di sinilah tinggal|Aquí vive
+gl_mer|Ici, c'est la mer.|Here is the sea.|Di sini laut.|Aquí está el mar.
+gl_quiz|Le jeu des pays|The country game|Permainan negara|El juego de los países
+gl_drap|Le jeu des drapeaux|The flag game|Permainan bendera|El juego de las banderas
+gl_place|Place les drapeaux|Place the flags|Letakkan bendera|Coloca las banderas
+gl_place_t|Pose chaque drapeau sur son pays.|Put each flag on its country.|Letakkan setiap bendera di negaranya.|Pon cada bandera en su país.
+gl_ville|Voyage dans l'histoire : touche un point.|Travel through history: touch a dot.|Menjelajah sejarah: sentuh satu titik.|Viaja por la historia: toca un punto.
+gl_espace|Voici le Soleil et ses huit planètes. Touche une planète.|Here are the Sun and its eight planets. Touch a planet.|Ini Matahari dan delapan planetnya. Sentuh satu planet.|Aquí están el Sol y sus ocho planetas. Toca un planeta.
+gl_galaxie|Voici notre galaxie. Le Soleil est une toute petite étoile, ici.|Here is our galaxy. The Sun is a tiny star, right here.|Ini galaksi kita. Matahari hanya bintang kecil, di sini.|Esta es nuestra galaxia. El Sol es una estrella muy pequeña, aquí.
+gl_presque|Pas ici. Regarde bien, ça clignote.|Not here. Look closely, it is flashing.|Bukan di sini. Lihat, ada yang berkedip.|Aquí no. Mira bien, está parpadeando.
+jo|Le petit journal|The little newspaper|Koran kecil|El pequeño periódico
+jo_t|Voici les nouvelles du jour.|Here is today's news.|Ini berita hari ini.|Aquí están las noticias de hoy.
+jo_fr|En France|In France|Di Prancis|En Francia
+jo_id|En Indonésie|In Indonesia|Di Indonesia|En Indonesia
+jo_monde|Dans le monde|Around the world|Di dunia|En el mundo
+jo_ici|Ça se passe ici :|It is happening here:|Terjadi di sini:|Ocurre aquí:
+jo_savais|Le savais-tu ?|Did you know?|Tahukah kamu?|¿Lo sabías?
+to_election|Il y a une élection. Les adultes votent pour choisir qui va s'occuper du pays.|There is an election. Grown-ups vote to choose who will look after the country.|Ada pemilihan umum. Orang dewasa memilih siapa yang akan mengurus negara.|Hay unas elecciones. Los adultos votan para elegir quién cuidará del país.
+to_chef|Un pays a un nouveau chef. Il doit aider tout le monde à bien vivre ensemble.|A country has a new leader. The leader must help everyone live well together.|Sebuah negara punya pemimpin baru. Ia harus membantu semua orang hidup rukun.|Un país tiene un nuevo jefe. Debe ayudar a todos a vivir bien juntos.
+to_sport|Il y a une grande compétition de sport. Des équipes s'entraînent beaucoup, puis elles jouent.|There is a big sports competition. Teams train a lot, and then they play.|Ada pertandingan olahraga besar. Tim-tim banyak berlatih, lalu bertanding.|Hay una gran competición de deporte. Los equipos entrenan mucho y luego juegan.
+to_espace|Des savants ont envoyé quelque chose dans l'espace, pour mieux connaître le ciel.|Scientists have sent something into space, to learn more about the sky.|Para ilmuwan mengirim sesuatu ke antariksa untuk mempelajari langit.|Unos científicos han enviado algo al espacio para conocer mejor el cielo.
+to_science|Des savants ont fait une découverte. Ils cherchent, ils se trompent, et ils recommencent.|Scientists have made a discovery. They search, make mistakes, and try again.|Para ilmuwan menemukan sesuatu. Mereka mencari, keliru, lalu mencoba lagi.|Unos científicos han hecho un descubrimiento. Buscan, se equivocan y vuelven a empezar.
+to_culture|Des artistes reçoivent un prix, ou font un grand spectacle.|Artists win a prize, or put on a big show.|Para seniman menerima penghargaan atau membuat pertunjukan besar.|Unos artistas reciben un premio o hacen un gran espectáculo.
+to_reunion|Des pays se réunissent pour parler et trouver un accord. Parler, c'est mieux que se disputer.|Countries meet to talk and reach an agreement. Talking is better than fighting.|Negara-negara bertemu untuk berbicara dan mencari kesepakatan. Berbicara lebih baik daripada bertengkar.|Unos países se reúnen para hablar y ponerse de acuerdo. Hablar es mejor que pelearse.
+to_nature|On prend soin de la nature et des animaux.|People are taking care of nature and animals.|Orang merawat alam dan hewan.|La gente cuida la naturaleza y los animales.
+to_fete|C'est un jour de fête dans ce pays.|It is a day of celebration in this country.|Hari ini hari perayaan di negeri ini.|Es un día de fiesta en este país.
+to_meteo|Il y a beaucoup de vent ou de pluie. Les gens se mettent à l'abri, et les secours les aident.|There is a lot of wind or rain. People take shelter, and rescuers help them.|Ada angin kencang atau hujan lebat. Orang berlindung, dan tim penolong membantu.|Hay mucho viento o lluvia. La gente se pone a salvo y los equipos de rescate ayudan.
+carte_neige|La carte sous la neige|The snowy map|Peta bersalju|El mapa nevado
+carte_nuit|La carte de nuit|The night map|Peta malam|El mapa de noche
+carte_corail|La carte du lagon rose|The pink lagoon map|Peta laguna merah muda|El mapa de la laguna rosa
+carte_or|La carte dorée|The golden map|Peta emas|El mapa dorado
+za_apprendre|J'apprends|Learning|Belajar|Aprendo
+za_decouvrir|Je découvre|Discover|Jelajah|Descubro
+za_maison|La maison|Home|Rumah|La casa
+za_creer|Je fabrique|Making things|Berkarya|Creo cosas
+za_jouer|Je joue|Playing|Bermain|Juego
+za_monde|Glisse le doigt, ou touche un rond en bas, pour changer d'île.|Slide your finger, or tap a circle below, to change islands.|Geser jarimu, atau sentuh lingkaran di bawah, untuk pindah pulau.|Desliza el dedo, o toca un círculo de abajo, para cambiar de isla.

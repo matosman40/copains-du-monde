@@ -1,6 +1,6 @@
 // La fête foraine : des jeux juste pour s'amuser, payés avec les pièces gagnées en travaillant bien
 import { obj, h, $, $$, P, save, em, eurl, sprite, palPic, pal, PALS, tap, btn, buddy, routes, go, tell, txt, snd, fx, burst, burstOn, confetti, praise, pick, shuffle, rnd, clamp, purse, music, track, itemById, dpr, showHand, lite } from './core.js';
-import { scene } from './scene.js';
+import { scene } from './scene.js'; import { cadeaux } from './cadeaux.js'; const gagnes = () => cadeaux('hat');
 const COST = 5, GAMES = [['attrape', '🍓', 'prairie'], ['coucou', '🎪', 'village'], ['vole', '🎈', 'ciel'], ['saute', '🏃', 'plage']];
 const HATS = [['', '🚫', 0], ['👒', '👒', 8], ['🎩', '🎩', 10], ['🧢', '🧢', 10], ['👑', '👑', 25], ['🎀', '🎀', 12], ['🌸', '🌸', 12], ['🕶', '🕶', 15], ['🦋', '🦋', 18], ['⛑', '⛑', 15], ['🎓', '🎓', 30]];
 const bar = (ctx, back) => { ctx.el.append(h('header.bar', null, btn('round.home', em(back === 'carte' ? '🏝' : '⬅'), () => go(back), 'Retour'), h('span.sp'), purse())); };
@@ -10,7 +10,7 @@ routes.fete = ctx => {
 };
 routes.boutique = ctx => {
   ctx.el.append(scene('marche')); bar(ctx, 'fete'); const b = buddy(ctx), p = P(); p.hats ||= {}; p.own ||= []; let w = PALS[pal()].s ? pal() : 'doudou'; const stage = h('div.dress'), row = h('div.whos'), shop = h('div.hats'); ctx.el.append(h('div.shop', null, h('div.dl', null, row, stage), shop), b.el);
-  const draw = () => { const s = palPic(w, 'big'); stage.replaceChildren(h('div.hatted', null, s, hat(w))); s.pose?.('repos'); row.replaceChildren(...['mathieu', 'shabila', 'fira', 'nena', 'doudou'].map(x => tap(h('button.who1' + (x === w ? '.cur' : ''), { type: 'button' }, sprite(x)), () => { w = x; draw(); }))); shop.replaceChildren(...HATS.map(([k, e, c]) => { const own = !c || p.own.includes(k), x = tap(h('button.card.hat' + (own ? '.own' : '') + ((p.hats[w] || '') === k ? '.yes' : ''), { type: 'button' }, em(e), own ? null : h('span.price.sel', null, em('🪙'), c)), () => { if (!own) { if ((p.coins || 0) < c) { snd.no(); return b.say('pieces'); } p.coins -= c; p.own.push(k); $('.purse b', ctx.el).textContent = p.coins; confetti(); snd.win(); } else snd.good(); p.hats[w] = k; save(); draw(); $('.spr', stage)?.pose('victoire', 1400); }); return x; })); }; draw(); b.say('boutique');
+  const draw = () => { const s = palPic(w, 'big'); stage.replaceChildren(h('div.hatted', null, s, hat(w))); s.pose?.('repos'); row.replaceChildren(...['mathieu', 'shabila', 'fira', 'nena', 'doudou'].map(x => tap(h('button.who1' + (x === w ? '.cur' : ''), { type: 'button' }, sprite(x)), () => { w = x; draw(); }))); shop.replaceChildren(...[...HATS, ...gagnes().map(k => [k, k, 0])].map(([k, e, c]) => { const own = !c || p.own.includes(k), x = tap(h('button.card.hat' + (own ? '.own' : '') + ((p.hats[w] || '') === k ? '.yes' : ''), { type: 'button' }, em(e), own ? null : h('span.price.sel', null, em('🪙'), c)), () => { if (!own) { if ((p.coins || 0) < c) { snd.no(); return b.say('pieces'); } p.coins -= c; p.own.push(k); $('.purse b', ctx.el).textContent = p.coins; confetti(); snd.win(); } else snd.good(); p.hats[w] = k; save(); draw(); $('.spr', stage)?.pose('victoire', 1400); }); return x; })); }; draw(); b.say('boutique');
 };
 export const hat = w => { const k = P()?.hats?.[w]; return k ? em(k, 'hatp.w-' + w + (k === '🕶' ? '.eyes' : '')) : ''; };
 routes.foire = (ctx, { g, bg }) => {

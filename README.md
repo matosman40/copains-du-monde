@@ -52,6 +52,19 @@ Ces liens gratuits sont prévus par Cloudflare pour des essais, sans garantie de
 
 Depuis la version 2.1, l'ancien conteneur `copains-tunnel` ne sert plus : il peut être supprimé.
 
+## L'accueil
+
+Cinq lieux sous un même ciel : J'apprends, Je découvre, La maison, Je fabrique, Je joue. On passe de l'un à l'autre en glissant le doigt, ou avec les cinq ronds du bas, dont le nom est dit. Le ciel suit l'heure, et la saison fait tomber de la neige, des pétales ou des feuilles.
+
+- **Bonjour** : deux fois par jour au plus, la date, l'heure, la météo, deux petites choses qui changent (saison, vacances, fête, anniversaire), puis deux questions de la vie de tous les jours. ▶ passe directement au jeu.
+- **Le globe** : la Terre avec ses frontières, 39 pays racontés, trois jeux (drapeaux, trouver un pays, poser les drapeaux), les cartes d'histoire, les planètes et la galaxie.
+- **La frise du temps** : poser les événements dans l'ordre (monde, France, notre région, Indonésie).
+- **Le calendrier** : fêtes de France et d'Indonésie, vacances scolaires, anniversaires, avec le nombre de dodos.
+- **Le petit journal** : trois ou quatre nouvelles tirées de Wikipédia, triées, avec une phrase écrite d'avance pour les petits.
+- **Les examens** : sept matières, trois niveaux, dix questions sans aide. Huit bonnes réponses donnent une médaille, un diplôme à imprimer et une surprise. Rien de ce qui existe n'est verrouillé.
+
+La ville, la zone de vacances, les anniversaires et les maisons de la famille se règlent dans l'espace admin, onglet **Famille et dates**. Ils restent sur le serveur de la maison. Seule la position de la ville, arrondie à dix kilomètres, part vers le service de météo.
+
 ## Les îles
 
 - **Les mots** : 122 mots en 11 thèmes, avec les quatre langues côte à côte, écoute, memory et cris d'animaux.

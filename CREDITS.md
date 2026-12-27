@@ -82,3 +82,13 @@ qrcode-generator de Kazuhiko Arase (MIT). Lecture des chiffres entraînée sur M
 | [Killer whale simple.ogg](https://commons.wikimedia.org/wiki/File:Killer_whale_simple.ogg) | non précisé | Public domain |
 | [White-bellied Sea Eagle (Haliaeetus leucogaster) flight call from Ezhimala, Kerala.wav](https://commons.wikimedia.org/wiki/File:White-bellied_Sea_Eagle_%28Haliaeetus_leucogaster%29_flight_call_from_Ezhimala,_Kerala.wav) | Manoj Karingamadathil | CC BY-SA 4.0 |
 | [Amazona oratrix - Yellow-headed Amazon XC463757.mp3](https://commons.wikimedia.org/wiki/File:Amazona_oratrix_-_Yellow-headed_Amazon_XC463757.mp3) | Oliver Komar | CC BY-SA 4.0 |
+
+## Globe, pays, météo et nouvelles
+
+| Élément | Source | Licence |
+|---|---|---|
+| Frontières | Natural Earth, préparées par world-atlas | domaine public, ISC |
+| Drapeaux | flag-icons | MIT |
+| Images de la Terre | NASA, fournies avec three-globe | domaine public, MIT |
+| Météo et recherche de villes | Open-Meteo, GeoNames | CC BY 4.0 |
+| Nouvelles du jour | Wikipédia et Wikimedia Commons | CC BY-SA |

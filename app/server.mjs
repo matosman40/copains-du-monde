@@ -1,5 +1,5 @@
 // Les Copains du Monde — petit serveur sans dépendance : fichiers du jeu, progrès des enfants, dessins, accès
-import * as LX from './lieux.mjs'; import http from 'node:http'; import { gzip, createGunzip, gunzipSync } from 'node:zlib'; import https from 'node:https'; import fs from 'node:fs'; import fsp from 'node:fs/promises'; import path from 'node:path'; import { createHash, randomBytes, timingSafeEqual, scryptSync } from 'node:crypto'; import { execFileSync, fork } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { T, openTunnel, closeTunnel } from './tunnel.mjs'; import { langue, openCache } from './langue.mjs'; import { fixe, stable, startFixe } from './fixe.mjs';
+import * as LX from './lieux.mjs'; import * as QO from './quotidien.mjs'; import http from 'node:http'; import { gzip, createGunzip, gunzipSync } from 'node:zlib'; import https from 'node:https'; import fs from 'node:fs'; import fsp from 'node:fs/promises'; import path from 'node:path'; import { createHash, randomBytes, timingSafeEqual, scryptSync } from 'node:crypto'; import { execFileSync, fork } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { T, openTunnel, closeTunnel } from './tunnel.mjs'; import { langue, openCache } from './langue.mjs'; import { fixe, stable, startFixe } from './fixe.mjs';
 const HERE = path.dirname(fileURLToPath(import.meta.url)), PUB = path.join(HERE, 'public'), DATA = process.env.DATA_DIR || '/data', PORT = +(process.env.PORT || 8105), TLS = +(process.env.HTTPS_PORT || 8106);
 const OUT_HTTP = process.env.PUBLIC_HTTP || String(PORT), OUT_HTTPS = process.env.PUBLIC_HTTPS || '', VERSION = process.env.BUILD_SHA?.slice(0, 12) || 'dev' + Date.now();
 openCache(DATA); const EXT = path.join(DATA, 'familles'); fs.mkdirSync(EXT, { recursive: true });
@@ -94,6 +94,9 @@ async function api(q, r, p, u) {
     if ((m = /^\/api\/chat\/(\d+)$/.exec(p)) && q.method === 'DELETE') { if (!adm(q)) return refus(r); const x = M.find(y => y.t === +m[1]); if (x) { await unmsg(x); M = M.filter(y => y !== x); keepChat(); } return json(r, 200, { ok: true }); }
     if ((m = /^\/api\/chat\/(\d+\.(?:wav|jpg))$/.exec(p)) && q.method === 'GET') return file(q, r, path.join(MSG, m[1]), 'private, max-age=604800');
     if (p === '/api/projet' && q.method === 'GET') return json(r, 200, project());
+    if (p === '/api/meteo' && q.method === 'GET') { const v = S.set.ville; if (!v || !Number.isFinite(v.x) || !Number.isFinite(v.y)) return json(r, 200, {}); try { return json(r, 200, await QO.meteo(v.x, v.y)); } catch { return json(r, 200, {}); } }
+    if (p === '/api/ville' && q.method === 'GET') { const t = String(u.searchParams.get('q') || '').trim().slice(0, 60); if (t.length < 2) return json(r, 200, []); try { return json(r, 200, await QO.ville(t)); } catch { return json(r, 502, { error: 'service' }); } }
+    if (p === '/api/journal' && q.method === 'GET') { const k = u.searchParams.get('im'); if (k) { const i = QO.image(k); if (!i) return json(r, 404, { error: 'image' }); r.writeHead(200, { 'content-type': i.t, 'cache-control': 'private, max-age=86400' }); return r.end(i.b); } if (S.set.actu === false) return json(r, 200, { l: [] }); try { return json(r, 200, await QO.journal()); } catch { return json(r, 200, { l: [] }); } }
     if (p === '/api/langue' && q.method === 'POST') { if (S.set.web === false) return json(r, 403, { error: 'coupé' }); return json(r, 200, await langue(await body(q, 2e4))); }
     if (p === '/api/livre' && q.method === 'GET') return json(r, 200, B);
     if (p === '/api/livre' && q.method === 'POST') {
@@ -190,12 +193,12 @@ async function handle(q, r) {
   const f = path.normalize(path.join(PUB, p === '/' ? 'index.html' : p)); if (!f.startsWith(PUB + path.sep)) return json(r, 404, { error: 'inconnu' });
   { const m = /^\/v\/w_([a-z]{2,20})\.webp$/.exec(p); if (m) { const o = await LX.avoir(m[1]); if (!o) return json(r, 404, { error: 'photo absente' }); r.writeHead(200, { 'content-type': o.t, 'cache-control': 'public, max-age=604800' }); return q.method === 'HEAD' ? r.end() : fs.createReadStream(o.f).on('error', () => r.destroy()).pipe(r); } if (p === '/v/lieux.json') return json(r, 200, await LX.credits()); }
   if (p === '/sw.js') { r.writeHead(200, { 'content-type': MIME.js, 'cache-control': 'no-store' }); return r.end((await fsp.readFile(f, 'utf8')).replaceAll('__VERSION__', VERSION)); }
-  return file(q, r, f, /^\/(a|e|f|m|s|p|v|x|k|g|d|i)\//.test(p) ? 'public, max-age=604800' : 'no-cache');
+  return file(q, r, f, /^\/(a|e|f|m|s|p|p0|v|w|x|k|g|d|i)\//.test(p) ? 'public, max-age=604800' : 'no-cache');
 }
 /* textes et moteur envoyés compressés : trois fois moins à télécharger */
-const ZIP = /\.(js|css|html|svg|json|wasm|task|glb|webmanifest)$/, ZC = new Map(), zipped = async (f, st) => { const k = f + st.mtimeMs; if (!ZC.has(k)) { const p = new Promise((ok, ko) => fs.readFile(f, (e, b) => e ? ko(e) : gzip(b, { level: 6 }, (x, z) => x ? ko(x) : ok(z)))); ZC.set(k, p); p.catch(() => ZC.delete(k)); } return ZC.get(k); };
+const ZIP = /\.(js|css|html|svg|json|wasm|task|glb|bin|webmanifest)$/, ZC = new Map(), zipped = async (f, st) => { const k = f + st.mtimeMs; if (!ZC.has(k)) { const p = new Promise((ok, ko) => fs.readFile(f, (e, b) => e ? ko(e) : gzip(b, { level: 6 }, (x, z) => x ? ko(x) : ok(z)))); ZC.set(k, p); p.catch(() => ZC.delete(k)); } return ZC.get(k); };
 /* jouer sans Internet : la liste des fichiers à garder sur l'appareil, puis des paquets de fichiers mis bout à bout */
-let LISTE = null, listeT; const PACK = ['a', 'e', 'f', 'p', 'p0', 'x', 'k', 'g', 'd', 'i', 's', 'm', 'v'];
+let LISTE = null, listeT; const PACK = ['w', 'a', 'e', 'f', 'p', 'p0', 'x', 'k', 'g', 'd', 'i', 's', 'm', 'v'];
 const liste = () => { clearTimeout(listeT); listeT = setTimeout(() => LISTE = null, 6e5); listeT.unref(); return LISTE ||= (async () => {
   const M = new Map(), va = async d => { for (const e of await fsp.readdir(path.join(PUB, d), { withFileTypes: true })) { const r = d + '/' + e.name; if (e.isDirectory()) { await va(r); continue; } const f = path.join(PUB, r), st = await fsp.stat(f); let n = st.size, z = false, nom = r;
     if (r.endsWith('.gz')) { const o = await fsp.open(f), b = Buffer.alloc(4); await o.read(b, 0, 4, st.size - 4); await o.close(); n = b.readUInt32LE(); z = true; nom = r.slice(0, -3); }
