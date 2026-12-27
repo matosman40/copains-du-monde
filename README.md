@@ -7,7 +7,7 @@ Un jeu pour apprendre les mots, les lettres et les nombres en **français, angla
 
 ## J'apprends à faire
 
-42 petits ateliers en 3D, à faire du doigt : gratter, brosser, visser, verser, trier, attendre. Chaque geste est expliqué par une voix, en quatre langues.
+59 petits ateliers en 3D, à faire du doigt : gratter, brosser, visser, verser, trier, attendre. Chaque geste est expliqué par une voix, en quatre langues.
 
 - **Les métiers** : fouille de dinosaures, soin du cheval, apiculteur, boulanger, vétérinaire, dentiste, pompier, mécanicien vélo, fusée, chocolatier, fromager, recyclage, batik.
 - **La nature** : volcan, voyage de l'eau, rizière.
@@ -116,3 +116,8 @@ Avec le lien Cloudflare, tout traverse le réseau de Cloudflare, qui déchiffre 
 `npm install --prefix app`, puis `node app/server.mjs` avec `DATA_DIR=./data` lance le jeu, `node tests/test.mjs` le contrôle. Le vocabulaire est dans `outils/voc.py`, les histoires dans `outils/scen.py` ; les scripts d'`outils/` ont servi à produire les voix, les tracés et le réseau qui lit les chiffres.
 
 Crédits et licences : [CREDITS.md](CREDITS.md).
+
+## Taille et image
+
+Les voix sont en Opus (24 kbit/s, un seul canal) ; un petit décodeur prend le relais sur les appareils qui ne savent pas les lire. Les programmes, réduits par `outils/leger.mjs`, sont rangés déjà compressés dans l'image : le serveur n'a plus rien à calculer pour les envoyer.
+Dans les ateliers, le cadrage est le même du début à la fin : rien ne grossit ni ne rapetisse, seuls les personnages et les objets bougent.

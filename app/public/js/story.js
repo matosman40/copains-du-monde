@@ -7,7 +7,7 @@ import { micOK } from './games.js';
 // ou bien la langue choisie au village : les cinq copains parlent alors tous la même
 const IX = { id: 0, fr: 1, en: 2, es: 3 }, choisie = () => { const l = P()?.stl; return IX[l] === undefined ? null : l; };
 const tgOf = w => choisie() || (w === 'mathieu' ? 'fr' : target()), hpOf = w => tgOf(w) === setg('ui') ? null : setg('ui');
-const line = (w, key, l = tgOf(w)) => `a/${w}-${l}/${key}.mp3`;
+const line = (w, key, l = tgOf(w)) => `a/${w}-${l}/${key}.ogg`;
 const C2 = (w, a) => [a[IX[tgOf(w)]], hpOf(w) ? a[IX[hpOf(w)]] : ''], W2 = { en: ['With you', 'Come with me!'], es: ['Contigo', '¡Ven conmigo!'], id: ['Bersamamu', 'Ikut aku!'], fr: ['Avec toi', 'Viens avec moi !'] };
 const title = s => ({ id: s.ti, en: s.te, es: s.ts })[setg('ui')] || s.t;
 export const storyRoute = id => go('histoire', { id });

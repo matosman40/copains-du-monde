@@ -1,6 +1,7 @@
 .git
 docs
-outils
+outils/*
+!outils/leger.mjs
 tests
 Apps
 **/node_modules

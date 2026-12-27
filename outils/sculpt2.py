@@ -1,7 +1,7 @@
 # Décors sculptés : arbres, touffes, maison, grande maison, immeubles, camion de pompiers
 import numpy as np, json, sculpt as K
 from sculpt import boites,ell,cap,chain,smin,U,Smax,rbox,ss,part,sph,V,ln
-K.OUT.clear(); rng=np.random.default_rng(4)
+K.OUT.clear(); part=part if __name__=='__main__' else (lambda *a,**k:None); boites=boites if __name__=='__main__' else (lambda *a,**k:None); rng=np.random.default_rng(4)
 def bruit(p,f): q=p*f; return np.sin(q[...,0]+1.7*np.sin(q[...,1]*.9))*np.sin(q[...,1]*1.1+1.3*np.sin(q[...,2]))*np.sin(q[...,2]*.95+1.1*np.sin(q[...,0]*1.2))
 def ombre(lo,hi): return lambda v,n:np.repeat((.62+.38*ss(lo,hi,v[:,1])*(.75+.25*n[:,1]))[:,None],3,1)
 def mn(*d): return np.minimum.reduce(d)
@@ -74,4 +74,4 @@ part('camion','bande',lambda p:mn(rbox(p,(-.22,.62,0),(1.35,.035,.612),.01),rbox
 part('camion','parechoc',lambda p:mn(rbox(p,(2.27,.4,0),(.11,.09,.58),.04),rbox(p,(-1.58,.4,0),(.06,.08,.58),.03),rbox(p,(1.75,1.57,0),(.13,.04,.4),.02)),*B,.022,2,500)
 part('camion','gyro',lambda p:mn(ell(p,(1.75,1.65,.24),(.1,.075,.13)),ell(p,(1.75,1.65,-.24),(.1,.075,.13))),*B,.018,4,300)
 part('camion','phares',lambda p:mn(*[ell(p,(2.3,.66,s*.42),(.05,.075,.09)) for s in(-1,1)]),*B,.016,6,240)
-json.dump(K.OUT,open('m3/sculpt2.json','w'))
+if __name__=="__main__": json.dump(K.OUT,open('m3/sculpt2.json','w'))

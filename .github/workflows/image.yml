@@ -32,10 +32,12 @@ jobs:
           curl -fsSk https://127.0.0.1:8106/ | grep -q "Copains du Monde"
           # l'oreille reconnaît-elle un mot du jeu, dit par une voix du jeu ?
           sudo apt-get install -y -qq ffmpeg > /dev/null
-          ffmpeg -loglevel error -i app/public/a/fr/w_lapin.mp3 -ar 16000 -ac 1 mot.wav
+          ffmpeg -loglevel error -i app/public/a/fr/w_lapin.ogg -ar 16000 -ac 1 mot.wav
           node -e 'const w=require("fs").readFileSync("mot.wav").toString("base64");fetch("http://127.0.0.1:8105/api/ecoute",{method:"POST",body:JSON.stringify({l:"fr",wav:w,word:"le lapin",others:["le chat"]})}).then(r=>r.json()).then(r=>{console.log(r);process.exit(r.q>=2?0:1)})'
           docker logs essai
           docker image ls essai
+          docker history essai --format '{{.Size}} {{.CreatedBy}}' | cut -c1-110
+          docker stats --no-stream essai
       - name: Tunnel Cloudflare et services de langue, pour de vrai
         continue-on-error: true # une panne chez eux ne doit pas bloquer une mise à jour
         run: node tests/reel.mjs; docker logs essai
@@ -47,3 +49,5 @@ jobs:
           tags: ghcr.io/${{ github.repository_owner }}/copains-du-monde:latest
           build-args: |
             BUILD_SHA=${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

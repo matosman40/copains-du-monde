@@ -29,7 +29,9 @@ def boites(obj,name,zone,L):
                 for x,y in((-1,-1),(1,-1),(1,1),(-1,1)): q=list(c); q[a]+=s*h[a]; q[b]+=x*h[b]; q[d]+=y*h[d]; v.append(q); n.append(N)
                 t+=[k,k+1,k+2,k,k+2,k+3] if s>0 else [k,k+2,k+1,k,k+3,k+2]
     OUT.setdefault(obj,[]).append(dict(name=name,zone=zone,tri=len(t)//3,v=np.array(v,float).ravel().tolist(),n=np.array(n,float).ravel().tolist(),t=t,c=None,j=None))
+IMPORT=__name__!='__main__'
 def part(obj,name,f,lo,hi,h,zone,tri,col=None,w=None):
+    if IMPORT and globals().get('CHUT',1): return
     v,n,t=mesh(f,lo,hi,h); a=v[t]; vol=np.einsum('ij,ij->i',a[:,0],np.cross(a[:,1],a[:,2])).sum()
     if vol<0: t=t[:,::-1]
     OUT.setdefault(obj,[]).append(dict(name=name,zone=zone,tri=tri,v=v.round(5).ravel().tolist(),n=n.round(4).ravel().tolist(),t=t.ravel().tolist(),c=None if col is None else col(v,n).round(3).ravel().tolist(),j=None if w is None else [x.tolist() for x in w(v)])); print(obj,name,len(v),len(t))
@@ -66,6 +68,26 @@ def couettes(p):
     for a,b,r0,r1 in [((.1,.49,.15),(-.3,.27,.42),.13,.05),((.12,.5,.15),(-.08,.265,.485),.13,.05),((.12,.49,.15),(.32,.25,.4),.13,.05)]: d=smin(d,cap(p,a,b,r0,r1),.035)
     return np.minimum(d,chain(q,[(.56,.24,-.12),(.72,.12,-.1),(.74,-.16,-.06),(.66,-.38,-.0)],[.06,.15,.13,.03])+.008*np.sin(np.arctan2(q[...,0]-.7,q[...,2]+.08)*7+p[...,1]*6))
 part('personnage','couettes',couettes,(-.92,-.5,-.62),(.92,.68,.62),.019,0,2600)
+def ondule(p):
+    q=p.copy(); q[...,0]=np.abs(q[...,0]); on=.035*np.sin(p[...,1]*11+q[...,0]*2)*ss(.1,-.35,p[...,1]); q[...,0]-=on
+    d=ell(p,(0,.07,-.04),(.57,.55,.545))+meches(p,20,.008); d=Smax(d,-(p[...,1]-ligne(p,.36,-.1,-.5))*.8,.05); d=Smax(d,-tete(p)-.03,.01)
+    dos=ell(q,(0,-.3,-.2),(.6,.66,.31))+.012*np.sin(q[...,0]*30+p[...,1]*5); dos=Smax(dos,-tete(p)-.02,.02); dos=Smax(dos,(p[...,2]-.12)*.9,.05); d=smin(d,dos,.07)
+    d=smin(d,chain(q,[(.3,.45,.14),(.5,.2,.2),(.59,-.15,.16),(.62,-.5,.16),(.56,-.85,.17)],[.13,.13,.14,.13,.03])+.008*np.sin(np.arctan2(q[...,0]-.58,q[...,2]-.12)*7+p[...,1]*6),.05)
+    for a,b,r0,r1 in [((.04,.55,.12),(-.38,.33,.32),.11,.07),((.04,.55,.12),(.36,.33,.33),.11,.07)]: d=smin(d,cap(p,a,b,r0,r1),.04)
+    return d
+part('personnage','ondule',ondule,(-.84,-1.0,-.62),(.84,.72,.62),.02,0,3000)
+def chignon(p):
+    q=p.copy(); q[...,0]=np.abs(q[...,0]); d=ell(p,(0,.055,-.03),(.545,.53,.52))+meches(p,24,.007); d=Smax(d,-(p[...,1]-ligne(p,.27,-.02,-.3))*.8,.05); d=Smax(d,-tete(p)-.03,.01)
+    b=p-V(0,.62,-.12); a=np.arctan2(b[...,1],b[...,0]); bu=ell(p,(0,.62,-.12),(.25,.2,.22))+.012*np.sin(a*5+ln(b)*26); d=smin(d,bu,.03)
+    for a,b,r0,r1 in [((.05,.5,.17),(-.3,.29,.4),.12,.05),((-.02,.5,.17),(-.05,.29,.48),.12,.05),((.02,.5,.17),(.25,.29,.43),.12,.05)]: d=smin(d,cap(p,a,b,r0,r1),.035)
+    return d
+part('personnage','chignon',chignon,(-.62,-.5,-.62),(.62,.88,.62),.018,0,2600)
+part('personnage','meches',lambda p:chain(np.concatenate([np.abs(p[...,:1]),p[...,1:]],-1),[(.44,.22,.27),(.505,.02,.24),(.5,-.2,.22),(.46,-.36,.2)],[.03,.05,.04,.012]),(-.6,-.42,.1),(.6,.32,.36),.012,0,500)
+def degage(p):
+    d=ell(p,(0,.045,-.035),(.522,.525,.505))+meches(p,26,.005); d=Smax(d,-(p[...,1]-ligne(p,.33,.0,-.27))*.8,.03); d=Smax(d,-tete(p)-.02,.008)
+    for i,x in enumerate((-.24,-.12,0,.12,.24)): d=smin(d,cap(p,(x*.9,.46,.12),(x*1.1+.04,.52+.03*(i%2),.33-.25*x*x),.085,.03),.03)
+    return d
+part('personnage','degage',degage,(-.6,-.46,-.6),(.6,.72,.6),.016,0,2000)
 # ---------- corps ----------
 def corps(nom,H):
     S,E,W=V(*H['ep']),V(*H['co']),V(*H['po']); hy,gy=H['ha'],H['ge']; lx=H['lx']
@@ -91,10 +113,21 @@ def corps(nom,H):
         q=np.c_[np.abs(v[:,0]),v[:,1:]]; u=(E-S)/np.linalg.norm(E-S); a=np.where(q[:,0]<.19,0,ss(-.13,-.03,(q-S)@u)); a=[a,np.ones(len(v)),(q[:,0]>.25).astype(float)][genre]; k=ss(-.05,.05,(q-E)@((W-E)/np.linalg.norm(W-E))); s=v[:,0]>0; b=np.where(s,3,1); return np.c_[np.zeros(len(v)),b,b+1,np.zeros(len(v))].astype(int),np.c_[1-a,a*(1-k),a*k,np.zeros(len(v))]
     def jam(v):
         y=v[:,1]; a=ss(hy+.07,hy-.09,y)*ss(-.0,.05,np.abs(v[:,0])+np.maximum(0,hy-.1-y)*3); k=ss(gy+.05,gy-.05,y); s=v[:,0]>0; b=np.where(s,7,5); return np.c_[np.zeros(len(v)),b,b+1,np.zeros(len(v))].astype(int),np.c_[1-a,a*(1-k),a*k,np.zeros(len(v))]
-    X=W[0]+.16; T=H['hautc']+.14; part(nom,'haut',haut,(-X,H['bas']-.08,-.36),(X,T,.36),.015,1,800,None,lambda v:(np.zeros((len(v),4),int),np.tile([1.,0,0,0],(len(v),1)))); part(nom,'manches',bras_,(-X,H['bas']-.0,-.2),(X,T,.2),.013,1,900,None,bras); part(nom,'lisere',lis,(-X,H['bas']-.08,-.4),(X,T,.4),.012,2,600,None,lambda v:(np.zeros((len(v),4),int),np.tile([1.,0,0,0],(len(v),1)))); part(nom,'poignets',lambda p:lis(p,True),(-X,.4,-.2),(X,1,.25),.012,2,300,None,lambda v:bras(v,1)); part(nom,'peau',peau,(-X,.35,-.2),(X,T+.05,.24),.0095,0,1500,None,lambda v:bras(v,2))
+    if H.get('tee'):
+        Q=S+(E-S)*.82; X=W[0]+.16; T=H['hautc']+.14; ra=H['rm']; lib=lambda v:(np.zeros((len(v),4),int),np.tile([1.,0,0,0],(len(v),1)))
+        part(nom,'haut',haut,(-X,H['bas']-.08,-.36),(X,T,.36),.014,1,1000,None,lib); part(nom,'manches',lambda p:Smax(chain(sx(p),[S,Q],[ra[0]+.004,ra[1]+.03]),(sx(p)-Q)@((E-S)/np.linalg.norm(E-S)),.015),(-X,.7,-.25),(X,T,.25),.012,1,600,None,bras)
+        def bord(p): q=sx(p); u=(Q-S)/np.linalg.norm(Q-S); d=q-Q; h=d@u; rr=ln(d-h[...,None]*u); return np.sqrt((rr-ra[1]-.022)**2+np.maximum(np.abs(h)-.014,0)**2)-.013
+        def col(p): r=np.sqrt(p[...,0]**2+p[...,2]**2); return np.sqrt((r-.135)**2+(p[...,1]-H['hautc']+.0)**2)-.028
+        part(nom,'lisere',bord,(-X,.7,-.25),(X,T,.25),.009,2,500,None,bras); part(nom,'col',col,(-.25,H['hautc']-.1,-.25),(.25,H['hautc']+.1,.25),.011,2,300,None,lib)
+        part(nom,'bras',lambda p:chain(sx(p),[S,E,W],[.085,.074,.06]),(-X,.5,-.25),(X,T,.25),.011,0,700,None,lambda v:bras(v,0))
+    X=W[0]+.16; T=H['hautc']+.14; 
+    if not H.get('tee'):
+        part(nom,'haut',haut,(-X,H['bas']-.08,-.36),(X,T,.36),.015,1,800,None,lambda v:(np.zeros((len(v),4),int),np.tile([1.,0,0,0],(len(v),1)))); part(nom,'manches',bras_,(-X,H['bas']-.0,-.2),(X,T,.2),.013,1,900,None,bras); part(nom,'lisere',lis,(-X,H['bas']-.08,-.4),(X,T,.4),.012,2,600,None,lambda v:(np.zeros((len(v),4),int),np.tile([1.,0,0,0],(len(v),1)))); part(nom,'poignets',lambda p:lis(p,True),(-X,.4,-.2),(X,1,.25),.012,2,300,None,lambda v:bras(v,1)); 
+    part(nom,'peau',peau,(-X,.35,-.2),(X,T+.05,.24),.0095,0,1500,None,lambda v:bras(v,2))
     part(nom,'bas',bas,(-.36,.04,-.3),(.36,hy+.22,.3),.014,3,900,None,jam); part(nom,'ourlet',ourl,(-.34,.02,-.2),(.34,.25,.2),.013,4,260,None,jam); part(nom,'pied',pied,(-.32,0,-.18),(.32,.22,.26),.011,5,520,None,jam); part(nom,'semelle',semelle,(-.32,-.02,-.18),(.32,.08,.27),.009,6,420,None,jam); part(nom,'lacets',lacet,(-.3,.05,.03),(.3,.17,.2),.007,6,300,None,jam)
 corps('enfant',dict(ep=(.235,1.09,0),co=(.335,.885,.0),po=(.385,.7,.035),ha=.55,ge=.31,lx=.135,prof=([.4,.52,.7,.9,1.05,1.15,1.22,1.27],[.295,.3,.298,.275,.25,.205,.14,.1]),pl=.82,bas=.52,hautc=1.2,rm=[.112,.1,.084],bs=.27,rj=[.135,.12,.116]))
 corps('adulte',dict(ep=(.265,1.08,0),co=(.345,.865,-.005),po=(.39,.67,.035),ha=.62,ge=.36,lx=.115,prof=([.5,.6,.74,.9,1.03,1.11,1.18,1.24],[.25,.255,.245,.27,.285,.24,.15,.1]),pl=.7,bas=.58,hautc=1.17,rm=[.098,.08,.068],bs=.222,bz=.7,rj=[.112,.1,.092]))
+corps('tee',dict(ep=(.255,1.08,0),co=(.345,.865,-.005),po=(.39,.67,.035),ha=.62,ge=.36,lx=.115,prof=([.5,.6,.74,.9,1.03,1.11,1.18,1.24],[.25,.255,.248,.268,.28,.235,.15,.1]),pl=.72,bas=.56,hautc=1.17,rm=[.104,.092,.068],bs=.222,bz=.7,rj=[.112,.1,.092],tee=1))
 # ---------- voiture (longueur 2 selon x, avant vers +x) ----------
 def caisse(p):
     q=p.copy(); q[...,2]=np.abs(q[...,2]); x,y,z=p[...,0],p[...,1],q[...,2]; larg=.43-.05*np.abs(x)**3-.05*ss(.42,.62,y); top=np.interp(x,[-1.02,-.85,-.5,.3,.62,.95,1.02],[.5,.6,.625,.6,.56,.47,.4]); d=np.maximum.reduce([np.zeros_like(x)-9]); bx=np.abs(x)-1; d=Smax(Smax(z-larg,y-top,.13),Smax(bx,.17-y,.06),.12)
@@ -123,3 +156,5 @@ def jante(p): r=np.hypot(p[...,0],p[...,1]); a=np.arctan2(p[...,1],p[...,0]); d=
 part('roue','pneu',pneu,(-.23,-.23,-.12),(.23,.23,.12),.011,5,500); part('roue','jante',jante,(-.16,-.16,-.08),(.16,.16,.08),.008,2,600)
 OUT['_os']={'enfant':dict(ep=(.235,1.09,0),co=(.335,.885,0),ha=(.135,.52,0),ge=(.147,.31,.012)),'adulte':dict(ep=(.265,1.08,0),co=(.345,.865,-.005),ha=(.115,.59,0),ge=(.127,.36,.012))}
 if __name__=="__main__": json.dump(OUT,open('m3/sculpt.json','w'))
+
+CHUT=0

@@ -1,0 +1,8 @@
+// À la construction de l'image : programmes réduits, puis fichiers rangés déjà compressés (le serveur les envoie tels quels)
+import fs from 'node:fs'; import path from 'node:path'; import { gzipSync, crc32 } from 'node:zlib'; import { transform } from 'esbuild';
+const PUB = process.argv[2] + '/public', GARDE = /^(index\.html|ecole\.html|sw\.js|lieux\.json|k\/credits\.json)$/; let a = 0, b = 0;
+const marche = async d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name), r = path.relative(PUB, f); if (e.isDirectory()) { await marche(f); continue; } if (!/\.(js|css|json|wasm|task|glb|svg)$/.test(f) || GARDE.test(r)) continue; let c = fs.readFileSync(f); a += c.length; if (/^(js\/.*\.js|style\.css)$/.test(r)) c = Buffer.from((await transform(c.toString(), { loader: r.endsWith('css') ? 'css' : 'js', minify: true, target: 'es2021', charset: 'utf8', legalComments: 'none' })).code); const z = gzipSync(c, { level: 9 }); if (z.length < c.length * .95) { fs.writeFileSync(f + '.gz', z); fs.rmSync(f); b += z.length; } else { fs.writeFileSync(f, c); b += c.length; } } };
+await marche(PUB); console.log(`${(a / 1e6).toFixed(1)} Mo → ${(b / 1e6).toFixed(1)} Mo`);
+// les voix, images et modèles à part : ils changent rarement. La date de chaque fichier vient de son contenu.
+const SONS = process.argv[3], date = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) date(f); else { const t = 1.6e9 + crc32(fs.readFileSync(f)) % 1e8; fs.utimesSync(f, t, t); } } fs.utimesSync(d, 1.6e9, 1.6e9); };
+fs.mkdirSync(SONS); for (const k of ['a', 'e', 'k', 'g', 'm', 's', 'x', 'v', 'f']) fs.renameSync(`${PUB}/${k}`, `${SONS}/${k}`); date(SONS); date(process.argv[2]);

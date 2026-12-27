@@ -1,6 +1,6 @@
 import numpy as np,os,subprocess,sys,unicodedata,json,re
 from voc import *
-D='/home/claude/work/dl/'; OUT='/home/claude/work/app/public/a/'
+D='/home/claude/work/dl/'; OUT='/home/claude/work/voix/'
 M={'fr':('vits-piper-fr_FR-siwis-medium','fr_FR-siwis-medium',.86),'en':('vits-piper-en_GB-cori-high','en_GB-cori-high',.86),'id':('vits-piper-id_ID-news_tts-medium','id_ID-news_tts-medium',.86),'es':('vits-piper-es_ES-davefx-medium','es_ES-davefx-medium',.86)}
 def eng(l):
     from piper import PiperVoice

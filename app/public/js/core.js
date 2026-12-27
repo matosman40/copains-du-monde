@@ -75,11 +75,12 @@ export function picOf(it, cls = 'pic') {
 }
 const SHEET = { poses: ['repos', 'coucou', 'joie', 'colere', 'triste', 'victoire', 'defaite', 'fachee'], visages: ['neutre', 'contente', 'tres_joyeuse', 'fachee', 'colere', 'triste', 'surprise', 'clin'] };
 /** personnage dessiné : .pose(nom), .face(nom), .walk(vrai/faux) */
+export const dossier = () => dev.perso === 'dessin' ? 'p0' : 'p'; // en relief, ou les dessins d'origine
 const pretes = new Set(); // la marche est chargée d'avance : sinon le personnage disparaît au premier pas
 export function sprite(id, cls = '') {
-  if (!pretes.has(id)) { pretes.add(id); for (const k of ['marche', 'poses']) { const i = new Image(); i.src = `p/${id}-${k}.webp`; i.decode?.().catch(() => { }); (sprite.gardes ||= []).push(i); } }
+  if (!pretes.has(id)) { pretes.add(id); for (const k of ['marche', 'poses']) { const i = new Image(); i.src = `${dossier()}/${id}-${k}.webp`; i.decode?.().catch(() => { }); (sprite.gardes ||= []).push(i); } }
   const el = h('span.spr' + (cls ? '.' + cls : ''), { 'aria-hidden': 'true' }); let iv, now = 'repos';
-  const set = (sheet, i) => { el.style.backgroundImage = `url(p/${id}-${sheet}.webp)`; el.style.backgroundPosition = `${i % 4 / 3 * 100}% ${i > 3 ? 100 : 0}%`; el.dataset.k = sheet; };
+  const set = (sheet, i) => { el.style.backgroundImage = `url(${dossier()}/${id}-${sheet}.webp)`; el.style.backgroundPosition = `${i % 4 / 3 * 100}% ${i > 3 ? 100 : 0}%`; el.dataset.k = sheet; };
   el.pose = (n, ms) => { clearInterval(iv); set('poses', Math.max(0, SHEET.poses.indexOf(n))); if (ms) { clearTimeout(el._t); el._t = setTimeout(() => el.pose(now), ms); } else now = n; return el; };
   el.face = n => { clearInterval(iv); set('visages', Math.max(0, SHEET.visages.indexOf(n))); return el; };
   el.walk = (on, front) => { clearInterval(iv); if (!on) return el.pose('repos'); let f = 0; const st = () => { set('marche', (front ? 0 : 4) + f++ % 4); }; st(); iv = setInterval(() => el.isConnected ? st() : clearInterval(iv), 150); return el; };
@@ -215,12 +216,16 @@ export const limit = (p, ms) => new Promise((ok, ko) => { const t = setTimeout((
 export const LOG = []; export const oops = (w, e) => { const m = `${new Date().toLocaleTimeString('fr-FR')} ${w} : ${e?.stack || e}`.slice(0, 500); console.error(m); LOG.push(m); if (LOG.length > 30) LOG.shift(); try { localStorage.setItem('copains-journal', JSON.stringify(LOG)); } catch { } };
 try { LOG.push(...JSON.parse(localStorage.getItem('copains-journal') || '[]')); } catch { }
 addEventListener('error', e => e.message && oops(screen?.name || 'départ', e.error || e.message)); addEventListener('unhandledrejection', e => oops(screen?.name || 'départ', e.reason));
-export const decode = b => limit(new Promise((ok, ko) => au.ctx.decodeAudioData(b, ok, ko)), 5000);
+const brut = b => limit(new Promise((ok, ko) => au.ctx.decodeAudioData(b, ok, ko)), 5000);
+// les voix sont en Opus ; un vieux Safari qui ne le lit pas reçoit un décodeur, une seule fois
+let sansOpus = false, OD = null, file2 = Promise.resolve(); const opus = b => file2 = file2.catch(() => { }).then(async () => { OD ||= new Promise((ok, ko) => { const s = h('script', { src: 'x/opus.js', charset: 'UTF-8' }); s.onload = () => { const d = new window['ogg-opus-decoder'].OggOpusDecoder(); d.ready.then(() => ok(d), ko); }; s.onerror = ko; document.head.append(s); }); const d = await OD, r = await d.decodeFile(new Uint8Array(b)), a = au.ctx.createBuffer(1, r.samplesDecoded, r.sampleRate); a.copyToChannel(r.channelData[0], 0); await d.reset(); return a; });
+export const decode = async b => { const o = new Uint8Array(b, 0, 4), ogg = o[0] === 79 && o[1] === 103 && o[2] === 103; if (!ogg) return brut(b); if (sansOpus || globalThis.__sansOpus) return opus(b); const c = b.slice(0); try { return await brut(b); } catch { const r = await opus(c); sansOpus = true; return r; } };
+// les sons décodés pèsent lourd : on garde les deux dernières minutes, pas plus
+let secondes = 0; const place = () => { for (const [u, p] of cache) { if (secondes < 130 && cache.size < 160) break; cache.delete(u); secondes -= p.d || 0; } };
 export async function load(url) {
   if (cache.has(url)) { const b = cache.get(url); cache.delete(url); cache.set(url, b); return b; }
   const p = limit(fetch(url).then(r => { if (!r.ok) throw Error(r.status); return r.arrayBuffer(); }), 12000).then(decode);
-  cache.set(url, p); p.catch(() => cache.delete(url));
-  if (cache.size > 160) cache.delete(cache.keys().next().value);
+  cache.set(url, p); p.then(b => { if (cache.get(url) !== p) return; p.d = b.duration; secondes += p.d; place(); }, () => cache.delete(url));
   return p;
 }
 export const preload = (...keys) => { if (au.ctx) for (const k of keys) load(k).catch(() => { }); };
@@ -241,11 +246,11 @@ export function voice(url, rate = 1, backup) {
     if (au.ctx.state !== 'running') au.ctx.resume().catch(() => { }); limit(load(url), 4000).then(b => { if (talking !== me) return res(); me.s = start(b, au.voice, rate); me.s.onended = end; document.dispatchEvent(new CustomEvent('talk', { detail: b.duration / rate })); setTimeout(end, b.duration / rate * 1000 + 400); }).catch(() => { if (backup && talking === me) { talking = null; voice(backup, rate).then(res); } else end(); });
   });
 }
-export const av = (l, k) => `a/${l}/${k}.mp3`;
+export const av = (l, k) => `a/${l}/${k}.ogg`;
 export const family = {}; // voix de la famille : « id/w_chat » → date
 export const say = (l, k) => { const f = family[l + '/' + k]; return f ? voice(`api/voix/${l}/${k}.wav?${f}`, 1, av(l, k)) : sayAs(pal(), l, k); };
 /** chaque copain a sa voix ; s'il n'a pas cette phrase, la voix de la langue la dit */
-export const sayAs = (who, l, k) => voice(BASE[l] === who ? av(l, k) : PALS[who].l === l || (l === 'fr' && /^[ihz]_/.test(k)) || (who === 'shabila' && l === 'id') ? `a/${who}-${l}/${k}.mp3` : av(l, k), 1, av(l, k));
+export const sayAs = (who, l, k) => voice(BASE[l] === who ? av(l, k) : PALS[who].l === l || (l === 'fr' && /^[ihz]_/.test(k)) || (who === 'shabila' && l === 'id') ? `a/${who}-${l}/${k}.ogg` : av(l, k), 1, av(l, k));
 export const tell = k => { const u = setg('ui'), w = pal(); return u === 'id' && w !== 'budi' ? sayAs('shabila', 'id', 'i_' + k) : say(u, 'i_' + k); };
 export const txt = k => (D.ins[k]?.[setg('ui')] || '').replace(/ ([!?:;])/g, '\u00a0$1');
 export async function fx(name, rate = 1, gain = 1) { if (!au.ctx) return; try { start(await load(`s/${name}.mp3`), au.fx, rate, gain); } catch { } }
@@ -265,7 +270,7 @@ export const snd = {
 export const note = (i, g = 1.5) => fx('n' + i, 1, g);
 let lastB = 0, lastE = 0;
 // les félicitations sont dans la langue du copain : l'enfant les comprend au ton
-export const praise = () => { const w = pal(); lastB++; return PALS[w].s ? voice(`a/${w}-${PALS[w].l}/h_b${lastB % 3 + 1}.mp3`) : say(PALS[w].l, 'i_bravo' + (lastB % 8 + 1)); };
+export const praise = () => { const w = pal(); lastB++; return PALS[w].s ? voice(`a/${w}-${PALS[w].l}/h_b${lastB % 3 + 1}.ogg`) : say(PALS[w].l, 'i_bravo' + (lastB % 8 + 1)); };
 export const cheerUp = () => { lastE = (lastE + 1) % 3; return tell('encore' + (lastE + 1)); };
 /** son en WAV mono, silences coupés, volume égalisé */
 export function toWav(buf, R = 16000) {
@@ -276,7 +281,7 @@ export function toWav(buf, R = 16000) {
 }
 const slug = s => s.normalize('NFD').toLowerCase().replace(/[^a-z]/g, '');
 export async function callName(kind = 'p') {
-  const s = slug(P().name), w = pal(); if (PALS[w].s && D.names.includes(s)) return kind === 'b' ? praise() : voice(`a/${w}-${PALS[w].l}/p_${s}.mp3`, 1, av('fr', 'p_' + s));
+  const s = slug(P().name), w = pal(); if (PALS[w].s && D.names.includes(s)) return kind === 'b' ? praise() : voice(`a/${w}-${PALS[w].l}/p_${s}.ogg`, 1, av('fr', 'p_' + s));
   if (D.names.includes(s)) return say('fr', kind + '_' + s);
   return kind === 'p' ? tell('bonjour') : praise();
 }
@@ -322,7 +327,7 @@ export function buddy(ctx, l, key) {
 /* ---------- Une main montre le geste : on comprend sans lire ni connaître la langue ---------- */
 export async function showHand(ctx, d) {
   if (!d?.a?.isConnected || $('.hand', ctx.el)) return; const m = em('👆', 'hand'), A = d.a.getBoundingClientRect(), B = d.b?.isConnected ? d.b.getBoundingClientRect() : null, c = r => [r.x + r.width * .5, r.y + r.height * .55]; if (!A.width) return; const [x, y] = c(A); m.style.left = x + 'px'; m.style.top = y + 'px'; ctx.el.append(m); const off = () => m.remove(); ctx.el.addEventListener('pointerdown', off, { once: true, capture: true });
-  for (let k = 0; k < 2 && m.isConnected && ctx.alive; k++) { if (B) { const [u, v] = c(B); m.style.transition = 'none'; m.style.transform = 'scale(1.25)'; await sleep(260); m.style.transform = 'scale(1)'; await sleep(220); m.style.transition = 'transform 1s ease-in-out'; m.style.transform = `translate(${u - x}px,${v - y}px)`; await sleep(1200); m.style.transform += ' scale(1.25)'; await sleep(350); } else if (d.write) { m.src = eurl('✏'); m.classList.add('scrib'); await sleep(1800); } else { m.classList.remove('taph'); void m.offsetWidth; m.classList.add('taph'); await sleep(1100); } } off();
+  for (let k = 0; k < 2 && m.isConnected && ctx.alive; k++) { if (B) { const [u, v] = c(B); m.style.transition = 'none'; m.style.transform = 'translateY(-14px)'; await sleep(260); m.style.transform = 'none'; await sleep(220); m.style.transition = 'transform 1s ease-in-out'; m.style.transform = `translate(${u - x}px,${v - y}px)`; await sleep(1200); await sleep(350); } else if (d.write) { m.src = eurl('✏'); m.classList.add('scrib'); await sleep(1800); } else { m.classList.remove('taph'); void m.offsetWidth; m.classList.add('taph'); await sleep(1100); } } off();
 }
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 /** ce que la main doit montrer sur cet écran */

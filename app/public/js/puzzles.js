@@ -1,5 +1,5 @@
 // Puzzles : images à reconstituer, ombres, suites, lettres mêlées, grattage, labyrinthe, points à relier
-import { vu, dpr as ratio, h, $, $$, D, itemById, allItems, em, eurl, picOf, sprite, pal, PALS, tap, pick, shuffle, rnd, clamp, say, tell, txt, snd, fx, burst, burstOn, praise, cheerUp, skill, score, markWord, pickWords, P, seq, preload, av, calm, setg, capN, niv } from './core.js';
+import { vu, dpr as ratio, h, $, $$, D, itemById, allItems, em, eurl, picOf, sprite, pal, PALS, tap, pick, shuffle, rnd, clamp, say, tell, txt, snd, fx, burst, burstOn, praise, cheerUp, skill, score, markWord, pickWords, P, seq, preload, av, calm, setg, capN, niv , dossier } from './core.js';
 import { sceneSvg } from './scene.js';
 import { theme, bare, plain, wordsToWrite, present } from './games.js';
 import { accept } from './trace.js';
@@ -28,7 +28,7 @@ const PICS = [
 ];
 export async function paint(p, W, H) {
   const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'); if (p.photo) { const i = await img(p.photo[0] === '/' ? p.photo : vu(p.photo)), r = W / H, w = Math.min(i.width, i.height * r), k = w / r; g.drawImage(i, (i.width - w) / 2, (i.height - k) * .35, w, k, 0, 0, W, H); return c; } const bg = await img(`d/s_${p.bg}.webp`), k2 = Math.max(W / bg.width, H / bg.height); g.drawImage(bg, (W - bg.width * k2) / 2, (H - bg.height * k2) / 2, bg.width * k2, bg.height * k2);
-  for (const [o, x, y, s] of p.o) { const w = s / 100 * W, m = /^(\w+):(\w+)$/.exec(o); if (m) { const i = await img(`p/${m[1]}-poses.webp`), k = ['repos', 'coucou', 'joie', 'colere', 'triste', 'victoire', 'defaite', 'fachee'].indexOf(m[2]); g.drawImage(i, k % 4 * 300, k > 3 ? 360 : 0, 300, 360, x / 100 * W - w / 2, y / 100 * H - w * .6, w, w * 1.2); } else g.drawImage(await img(eurl(o)), x / 100 * W - w / 2, y / 100 * H - w / 2, w, w); }
+  for (const [o, x, y, s] of p.o) { const w = s / 100 * W, m = /^(\w+):(\w+)$/.exec(o); if (m) { const i = await img(`${dossier()}/${m[1]}-poses.webp`), k = ['repos', 'coucou', 'joie', 'colere', 'triste', 'victoire', 'defaite', 'fachee'].indexOf(m[2]); g.drawImage(i, k % 4 * 300, k > 3 ? 360 : 0, 300, 360, x / 100 * W - w / 2, y / 100 * H - w * .6, w, w * 1.2); } else g.drawImage(await img(eurl(o)), x / 100 * W - w / 2, y / 100 * H - w / 2, w, w); }
   return c;
 }
 const tab = (g, x0, y0, x1, y1, s) => { // bord de pièce avec languette (s = -1, 0, 1)
