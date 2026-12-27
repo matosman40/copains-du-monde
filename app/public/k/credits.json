@@ -1420,5 +1420,35 @@
   "f": "Image fabriquée pour le jeu",
   "a": "Les Copains du Monde",
   "l": "Public domain"
+ },
+ "mercure": {
+  "w": "Mercury (planet)",
+  "f": "Mercury in true color.jpg",
+  "a": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State Universit",
+  "l": "Public domain"
+ },
+ "venus": {
+  "w": "Venus",
+  "f": "Venus Mariner 10 true color.png",
+  "a": "Geobica",
+  "l": "Public domain"
+ },
+ "uranus": {
+  "w": "Uranus",
+  "f": "Uranus Voyager2 color calibrated.png",
+  "a": "Ardenau4",
+  "l": "CC0"
+ },
+ "neptune": {
+  "w": "Neptune",
+  "f": "Neptune Voyager2 color calibrated.png",
+  "a": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+  "l": "CC0"
+ },
+ "voielactee": {
+  "w": "Milky Way",
+  "f": "ESO-VLT-Laser-phot-33a-07.jpg",
+  "a": "ESO/Y. Beletsky",
+  "l": "CC BY 4.0"
  }
 }
