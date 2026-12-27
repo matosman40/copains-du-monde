@@ -130,6 +130,7 @@ export async function createWorld(canvas, name, { night = false, still = false, 
     shot(ww = 1200) { const c = document.createElement('canvas'), k = canvas.width / canvas.height; c.width = ww; c.height = Math.round(ww / k); ren.render(scene, cam); c.getContext('2d').drawImage(canvas, 0, 0, c.width, c.height); return c; },
     dispose() { alive = false; cancelAnimationFrame(raf); scene.traverse(o => { if (o.isInstancedMesh) o.dispose(); }); ren.dispose(); ren.forceContextLoss(); } }; return api;
 }
+export const gros = async n => { await engine(); return load(n); };
 export const beast = async n => { await engine(); const g = await load(n); return { o: T.cloneSkinned(g.scene), clips: g.animations }; };
 export const model = async n => { await engine(); return (await load(n)).scene.clone(); };
 /** portrait d'un animal, sur fond transparent */

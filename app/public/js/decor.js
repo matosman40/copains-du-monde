@@ -1,0 +1,16 @@
+// Arbres, maisons, immeubles et camion sculptés (build/sculpt2.py), recolorés à la demande
+import { T, M, mesh, G, put } from './gestes.js'; import { P, charge, piece, teintes } from './perso.js';
+export const decors = () => charge(['arbres', 'batiments', 'camion']);
+const feuille = c => M(c, { roughness: .9, vertexColors: true });
+/** un feuillu de 3 de haut, un sapin de 4,6, une touffe de feuilles de rayon 1 */
+export const feuillu = (s = 1, v = '#5fb545', b = '#8a5a34', loin) => put(G(mesh(piece('chene_tronc', loin).geometry, M(b, { roughness: .95, vertexColors: true })), mesh(piece('chene_houppe', loin).geometry, feuille(v))), null, [0, s * 9 % 6, 0], s);
+export const sapin = (s = 1, v = '#3f8a45', b = '#7a4d2b', loin) => put(G(mesh(piece('sapin_tronc', loin).geometry, M(b, { roughness: .95, vertexColors: true })), mesh(piece('sapin_houppe', loin).geometry, feuille(v))), null, [0, s * 23 % 6, 0], s);
+export const touffe = (r, m, p, s) => { const o = mesh(piece('touffe').geometry, m.isMaterial ? m : feuille(m), p, [0, (r * 47) % 6, 0]); if (m.isMaterial) m.vertexColors = true; o.scale.set(...(s || [1, 1, 1]).map(x => x * r * 1.12)); return o; };
+const bati = (n, C, V) => { const g = G(mesh(teintes(P[n].geometry, C), M('#fff', { vertexColors: true, roughness: .82 }))), v = g.vitres = mesh(P[n + '_v'].geometry, V); v.castShadow = false; g.add(v); return g; }, jour = () => M('#7fb4d6', { roughness: .08, metalness: .25, emissive: '#9fd0ee', emissiveIntensity: .28 }), soir = () => M('#ffd98a', { roughness: .3, emissive: '#ffcf6a', emissiveIntensity: .55 });
+/** la maison : 1,9 × 2,3, porte au milieu, devant à z = 0,5 */
+export const maisonnette = ({ mur = '#fff0d2', toit = '#d9593f', porte = '#3fae6a', volet = '#5b9bd0', feu = true } = {}) => bati('maison', [mur, toit, '#ffffff', porte, '#fff', volet, '#c9b79c', '#58a53f'], feu ? soir() : jour());
+export const grande = ({ feu = false } = {}) => bati('grande', ['#f6e0b8', '#c8553d', '#ffffff', '#7a4d2b', '#fff', '#3f8f7a', '#bfae95', '#5aa845'], feu ? M('#ffb25a', { roughness: .2, emissive: '#ff7a1a', emissiveIntensity: .5 }) : jour());
+export const immeubl = (w, h, c, { store = '#e8604c', haut = h > 3 ? 2 : 1, toit = '#eef0f2' } = {}) => { const g = bati('immeuble' + haut, [c, toit, '#ffffff', '#7a4d2b', '#fff', store, '#e9e4da', '#58a53f'], jour()); g.scale.set(w / 2, h / (haut === 2 ? 3.3 : 2.5), 1); return G(g); };
+export const pompe = () => { const g = G(mesh(teintes(P.camion.geometry, ['#dc2f28', '#ffffff', '#d5dce2', '#27465c', '#3f8cff', '#22252c', '#fff2b8']), M('#fff', { vertexColors: true, roughness: .34 }))), R = teintes(piece('roue').geometry, ['#fff', '#fff', '#dfe5ea', '#fff', '#fff', '#26282e']), m = M('#fff', { vertexColors: true, roughness: .6 }); for (const x of [-1, .1, 1.7]) for (const z of [-.52, .52]) g.add(put(mesh(R, m), [x, .36, z], null, [1.85, 1.85, 1.6])); return g; };
+/** un meuble du commerce (Quaternius), posé au sol, à la largeur voulue */
+export const meuble = (n, w) => { const o = P['m_' + n].clone(), b = new T.Box3().setFromObject(o), k = w / (b.max.x - b.min.x), c = b.getCenter(new T.Vector3()); const g = G(o); o.position.x -= c.x; o.position.y -= b.min.y; o.position.z -= c.z; g.scale.setScalar(k); o.traverse(m => { if (m.isMesh) m.castShadow = m.receiveShadow = true; }); return G(g); };

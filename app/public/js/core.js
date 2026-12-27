@@ -30,12 +30,18 @@ const UA = navigator.userAgent, touch = navigator.maxTouchPoints > 1, isPad = /i
 export const DEVICE = isPad ? 'ipad' : phone ? 'tel' : isDroid ? 'android' : 'ordi';
 const PROFILE = { ipad: [1.05, 2, false], android: [.9, 1.3, true], tel: [1, 2, isDroid], ordi: [1, 2, false] };
 export const dev = JSON.parse((() => { try { return localStorage.getItem('copains-ecran'); } catch { return null; } })() || '{}');
-export let lite = false;
+export let lite = false; let NIV = null;
+/** qualité 3D : bas, moyen, haut. Choisie seule selon l'appareil, modifiable dans les réglages. */
+const QUALI = { bas: { n: 'bas', fin: .5, dpr: 1.1, ombre: 512, herbe: 0, reflet: 0, rayons: 0, grains: 120 }, moyen: { n: 'moyen', fin: 1, dpr: 1.45, ombre: 1024, herbe: 900, reflet: 1, rayons: 1, grains: 220 }, haut: { n: 'haut', fin: 1, dpr: 2, ombre: 2048, herbe: 1800, reflet: 1, rayons: 1, grains: 220 } };
+const puce = () => { try { const g = document.createElement('canvas').getContext('webgl2'), e = g?.getExtension('WEBGL_debug_renderer_info'), n = e ? g.getParameter(e.UNMASKED_RENDERER_WEBGL) : ''; g?.getExtension('WEBGL_lose_context')?.loseContext(); return n || ''; } catch { return ''; } };
+const devine = l => { if (l) return 'bas'; const m = navigator.deviceMemory || 8, c = navigator.hardwareConcurrency || 4, p = puce(); if (/SwiftShader|llvmpipe|Mali-[4T]|Mali-G5[12]|Adreno \(TM\) [3-5]\d\d|PowerVR/i.test(p)) return 'bas'; return !isDroid && !phone && (isPad ? /M\d|A1[4-9]/.test(p) : c >= 8 && m >= 8 && /RTX|GTX|Radeon RX|Apple M|Arc/i.test(p)) ? 'haut' : 'moyen'; };
+const lu = () => { try { return localStorage.getItem('copains-niveau'); } catch { return null; } }; export const baisse = () => { const n = niveau().n === 'haut' ? 'moyen' : 'bas'; if (dev.detail) return; NIV = QUALI[n]; try { localStorage.setItem('copains-niveau', n); } catch { } }; // la tablette a peiné : on s'en souvient
+export const niveau = () => { const v = { leger: 'bas', fin: 'haut' }[dev.detail] || dev.detail; return QUALI[v] || (NIV ||= (dev.detail === undefined || dev.detail === '' ? QUALI[lu()] : null) || QUALI[devine(PROFILE[DEVICE][2] && DEVICE === 'tel' ? (navigator.deviceMemory || 4) <= 4 : (navigator.deviceMemory || 8) <= 3)]); };
 export function applyDevice() {
-  const [z, r, l] = PROFILE[DEVICE], size = { grand: 1.08, normal: 1, petit: .84 }[dev.size] || z; lite = dev.detail ? dev.detail === 'leger' : l || (navigator.deviceMemory || 8) <= 3;
+  const [z, r, l] = PROFILE[DEVICE], size = { grand: 1.08, normal: 1, petit: .84 }[dev.size] || z; lite = dev.detail === 'fin' ? false : QUALI[dev.detail] ? dev.detail === 'bas' : dev.detail ? dev.detail === 'leger' : l || (navigator.deviceMemory || 8) <= 3;
   const root = document.documentElement; root.style.setProperty('--z', size); root.className = 'd-' + DEVICE + (lite ? ' lite' : ''); applyDevice.r = lite ? Math.min(1.3, r) : r;
 }
-export function setDevice(k, v) { dev[k] = v; try { localStorage.setItem('copains-ecran', JSON.stringify(dev)); } catch { } applyDevice(); dispatchEvent(new Event('resize')); }
+export function setDevice(k, v) { dev[k] = v; if (k === 'detail') { NIV = null; try { localStorage.removeItem('copains-niveau'); } catch { } } try { localStorage.setItem('copains-ecran', JSON.stringify(dev)); } catch { } applyDevice(); dispatchEvent(new Event('resize')); }
 export const dpr = () => Math.min(applyDevice.r || 2, devicePixelRatio || 1);
 applyDevice();
 

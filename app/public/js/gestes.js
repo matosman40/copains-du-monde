@@ -1,7 +1,7 @@
 // L'établi : une scène 3D et de vrais gestes (gratter, taper, poser, tenir, tourner, pomper). Tout est fabriqué ici, sans modèle à télécharger.
-import { h, em, ico, tap, btn, snd, au, setg, dpr, lite, oops, calm } from './core.js';
-import { engine, model, beast } from './monde.js'; import { relief, lueur, rayons, herbe, miroir, vent } from './beau.js';
-export let T = null; const PI = Math.PI, lerp = (a, b, k) => a + (b - a) * k, cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), ease = k => k < .5 ? 2 * k * k : 1 - (2 - 2 * k) ** 2 / 2;
+import { h, em, ico, tap, btn, snd, au, setg, dpr, lite, niveau, baisse, oops, calm } from './core.js';
+import { engine, model, beast } from './monde.js'; import { vivre } from './perso.js'; import { relief, lueur, rayons, herbe, miroir, vent } from './beau.js';
+export let T = null; export const moteur = async () => (T = await engine()); const PI = Math.PI, lerp = (a, b, k) => a + (b - a) * k, cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), ease = k => k < .5 ? 2 * k * k : 1 - (2 - 2 * k) ** 2 / 2;
 export { PI, lerp, cl, ease, model, beast };
 /* ---------- Matières ---------- */
 const TEX = new Map(); let seed = 7; const R = () => (seed = (seed * 16807) % 2147483647, (seed % 1e5) / 1e5);
@@ -46,9 +46,10 @@ export function hit(f = 180, d = .12, v = .6, n = .4) { if (!au.ctx) return; con
 /* ---------- La scène ---------- */
 export async function studio(ctx) {
   T = await engine(); const cv = h('canvas.g3.gv'), bg = h('div.gbg'), fill = h('i'), gauge = h('div.gauge', { hidden: true }, fill), hand = ico('main', 'ghand'), guide = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), appui = h('button.gappui', { type: 'button', 'aria-label': 'Appuyer', hidden: true }, h('i'), ico('main')); guide.setAttribute('class', 'gguide'); guide.innerHTML = '<defs><marker id="gfl" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#ffb300"/></marker></defs><path class="o"/><path class="f"/><circle class="c" r="0"/><circle class="c d" r="0"/>'; hand.hidden = true; ctx.el.append(bg, cv, guide, gauge, hand, appui);
-  const r = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, preserveDrawingBuffer: !!globalThis.__lite, powerPreference: 'high-performance' }); r.toneMapping = T.NeutralToneMapping; r.toneMappingExposure = .98; r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap; r.setClearColor(0, 0);
+  const r = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, preserveDrawingBuffer: !!globalThis.__lite, powerPreference: 'high-performance' }); r.toneMapping = T.NeutralToneMapping; r.toneMappingExposure = .98; r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap; r.setClearColor(0, 0); { const r0 = r.render.bind(r); r.render = (s, c) => { r.info.render.frame++; r0(s, c); }; } // sans cela, un squelette prend une image de retard après les ombres
+ 
   const scene = new T.Scene(), cam = new T.PerspectiveCamera(30, 1, .1, 120), pm = new T.PMREMGenerator(r); scene.environment = pm.fromScene(new T.RoomEnvironment(), .04).texture; scene.environmentIntensity = .42;
-  const hemi = new T.HemisphereLight('#f4f8ff', '#b9a78e', 1.0), sun = new T.DirectionalLight('#fff6e8', 2.5); sun.castShadow = true; { const q = globalThis.__lite || lite ? 512 : 1024; sun.shadow.mapSize.set(q, q); }; sun.shadow.radius = 5; sun.shadow.bias = -.0006; sun.shadow.normalBias = .03; scene.add(hemi, sun, sun.target);
+  const hemi = new T.HemisphereLight('#f4f8ff', '#b9a78e', 1.0), sun = new T.DirectionalLight('#fff6e8', 2.5); sun.castShadow = true; { const q = globalThis.__lite ? 512 : niveau().ombre; sun.shadow.mapSize.set(q, q); }; sun.shadow.radius = 5; sun.shadow.bias = -.0006; sun.shadow.normalBias = .03; scene.add(hemi, sun, sun.target);
   let root = new T.Group(); scene.add(root);
   const S = { scene, cam, r, cv, hemi, sun, root, t: 0, idle: 0, g: null, W: 1, H: 1, ticks: new Set(), view: null, coats: new Set(), tool: null };
   /* cadrage : la zone utile tient toujours à l'écran, en paysage comme en portrait */
@@ -56,12 +57,12 @@ export async function studio(ctx) {
   const place = () => { const c = V, tn = Math.tan(cam.fov * PI / 360), d = Math.max(c.h * 1.42 / 2 / tn, c.w * 1.2 / 2 / (tn * cam.aspect)); cam.position.copy(c.at).addScaledVector(c.dir, d); cam.lookAt(c.at); cam.setViewOffset(S.W, S.H, 0, -S.H * .045, S.W, S.H); cam.updateMatrixWorld(); S.hh = d * tn; S.hw = S.hh * cam.aspect; S.d = d; };
   S.look = async (at, w, hh, dir, sec = .7) => { // la caméra ne voyage jamais : elle change de vue sous un court fondu
     const doux = S.view && sec > .05; if (doux) { cv.style.opacity = 0; await new Promise(r => setTimeout(r, 260)); } V.at.set(...at); V.w = w; V.h = hh; if (dir) V.dir.set(...dir).normalize(); S.view = V; sun.target.position.copy(V.at); sun.position.copy(V.at).add(new T.Vector3(-w * .55, Math.max(w, hh) * 1.25, w * .8)); const s = Math.max(w, hh) * 1.1, c = sun.shadow.camera; c.left = c.bottom = -s; c.right = c.top = s; c.near = .1; c.far = s * 5; c.updateProjectionMatrix(); place(); scene.updateMatrixWorld(true); if (doux) cv.style.opacity = 1; };
-  const size = () => { const b = ctx.el.getBoundingClientRect(); S.W = b.width || innerWidth; S.H = b.height || innerHeight; r.setPixelRatio(globalThis.__lite || S.pr || Math.min(dpr(), lite ? 1.1 : 1.45)); r.setSize(S.W, S.H, false); cam.aspect = S.W / S.H; cam.updateProjectionMatrix(); place(); }; ctx.on(window, 'resize', size);
+  const size = () => { const b = ctx.el.getBoundingClientRect(); S.W = b.width || innerWidth; S.H = b.height || innerHeight; r.setPixelRatio(globalThis.__lite || S.pr || Math.min(dpr(), niveau().dpr)); r.setSize(S.W, S.H, false); cam.aspect = S.W / S.H; cam.updateProjectionMatrix(); place(); }; ctx.on(window, 'resize', size);
   let fond = null; S.bg = v => { bg.style.background = v; const u = /url\(([^)]+)\)/.exec(v), c = v.match(/#[0-9a-f]{6}/gi); fond = c ? [c[0], c.at(-1)] : null; if (u) { fond = new Image(); fond.src = u[1]; } };
   S.clear = () => { S.tool = null; for (const c of S.coats) c.tex.dispose(); S.coats.clear(); S.ticks.clear(); mir?.dispose(); mir = null; root.traverse(o => { if (o.geometry && !o.isSprite) o.geometry.dispose(); }); scene.remove(root); root = S.root = new T.Group(); scene.add(root); };
   S.add = (...o) => { const L = o.flat(); root.add(...L); for (const x of L) orne(x); return o[0]; };
   // ce qui embellit la scène sans être demandé : halos, herbe et rayons dehors, reflet du parquet dedans
-  let mir = null; const orne = x => { if (!x?.traverse) return; const lu = []; x.traverse(m => { if (m.isMesh && m.material?.userData?.lueur) lu.push(m); }); lu.forEach(lueur); if (lite) return; if (x.userData.sol) { const [a, b] = x.userData.sol, c = {}; new T.Color(a).getHSL(c); if (c.h > .19 && c.h < .42 && c.s > .2) x.parent.add(put(herbe(a, b), x.position.toArray())); queueMicrotask(() => { if (x.parent && S.hemi.intensity >= .9 && c.h > .19 && c.h < .42) x.parent.add(rayons()); }); } else if (!mir && x.isMesh && x.geometry.type === 'PlaneGeometry' && Math.abs(x.rotation.x + PI / 2) < .01 && x.material.map?.userData?.bois) mir = miroir(S, x); };
+  let mir = null; const orne = x => { if (!x?.traverse) return; const lu = []; x.traverse(m => { if (m.userData.perso && !m.vit) { m.vit = 1; S.every((d, t) => vivre(m, d, t)); } if (m.isMesh && m.material?.userData?.lueur) lu.push(m); }); lu.forEach(lueur); const Q = niveau(); if (Q.n === 'bas') return; if (x.userData.sol) { const [a, b] = x.userData.sol, c = {}; new T.Color(a).getHSL(c); if (c.h > .19 && c.h < .42 && c.s > .2) x.parent.add(put(herbe(a, b, Q.herbe), x.position.toArray())); queueMicrotask(() => { if (x.parent && S.hemi.intensity >= .9 && c.h > .19 && c.h < .42) x.parent.add(rayons()); }); } else if (!mir && x.isMesh && x.geometry.type === 'PlaneGeometry' && Math.abs(x.rotation.x + PI / 2) < .01 && x.material.map?.userData?.bois) mir = miroir(S, x); };
   /* temps */
   S.every = f => { S.ticks.add(f); return () => S.ticks.delete(f); };
   S.anim = (sec, f, e = ease) => new Promise(ok => { let k = 0; const off = S.every(dt => { k = Math.min(1, k + dt / sec); f(e(k), k); if (k >= 1) { off(); ok(); } }); });
@@ -151,7 +152,7 @@ export async function studio(ctx) {
     if (g) S.wait += dt; if (globalThis.__vite) return;
     // les ombres un tour sur deux ; et si la tablette peine, on allège tout seul
     S.peindre(tour++);
-    if (reel < .2) { lentes += reel > .024 ? 1 : -.6; if (lentes < 0) lentes = 0; if (lentes > 24 && allege < 3) { allege++; lentes = 0; const m = Math.max(1, r.getPixelRatio() * .78); r.setPixelRatio(m); r.setSize(S.W, S.H, false); if (allege === 2) { sun.shadow.mapSize.set(512, 512); sun.shadow.map?.dispose(); sun.shadow.map = null; } S.pr = m; } }
+    if (reel < .2) { lentes += reel > .024 ? 1 : -.6; if (lentes < 0) lentes = 0; if (lentes > 24 && allege < 3) { allege++; lentes = 0; if (allege === 2) baisse(); const m = Math.max(1, r.getPixelRatio() * .78); r.setPixelRatio(m); r.setSize(S.W, S.H, false); if (allege === 2) { sun.shadow.mapSize.set(512, 512); sun.shadow.map?.dispose(); sun.shadow.map = null; } S.pr = m; } }
   };
   window.__S = S; S.stop = () => { if (dead) return; dead = true; mir?.dispose(); S.g?.off?.(); cancelAnimationFrame(raf); r.dispose(); r.forceContextLoss(); }; ctx.clean.push(S.stop); size(); raf = requestAnimationFrame(frame); return S;
 }

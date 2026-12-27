@@ -11,7 +11,7 @@ Fluent Emoji 3D et Flat, © Microsoft Corporation, licence MIT. Les décors sont
 Mathieu, Shabila, Fira, Nena et Doudou sont des personnages de la famille de l'auteur du projet. Merci de ne pas les réutiliser ailleurs.
 
 ## Mondes en 3D
-Modèles d'animaux, de dinosaures, de poissons, d'arbres, de cultures et de meubles : [Quaternius](https://quaternius.com) et [Kenney](https://kenney.nl), CC0, allégés et recolorés. Affichage : [three.js](https://threejs.org) (MIT). Les décors et les îles sont photographiés avec le même moteur (`outils/decors.html`).
+Modèles d'animaux, de dinosaures, de poissons, d'arbres, de cultures et de meubles : [Quaternius](https://quaternius.com) et [Kenney](https://kenney.nl), CC0, allégés et recolorés. Affichage : [three.js](https://threejs.org) (MIT). Les personnages, la voiture, le camion de pompiers, les maisons, les immeubles et les arbres des ateliers sont sculptés pour ce jeu par `outils/sculpt.py` et `outils/sculpt2.py`, sans modèle extérieur. Les décors et les îles sont photographiés avec le même moteur (`outils/decors.html`).
 
 ## Icônes
 [Phosphor Icons](https://phosphoricons.com) (MIT). L'étoile et la pièce sont dessinées pour ce jeu.

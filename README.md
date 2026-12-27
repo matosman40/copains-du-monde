@@ -7,7 +7,7 @@ Un jeu pour apprendre les mots, les lettres et les nombres en **français, angla
 
 ## J'apprends à faire
 
-27 petits ateliers en 3D, à faire du doigt : gratter, brosser, visser, verser, trier, attendre. Chaque geste est expliqué par une voix, en quatre langues.
+42 petits ateliers en 3D, à faire du doigt : gratter, brosser, visser, verser, trier, attendre. Chaque geste est expliqué par une voix, en quatre langues.
 
 - **Les métiers** : fouille de dinosaures, soin du cheval, apiculteur, boulanger, vétérinaire, dentiste, pompier, mécanicien vélo, fusée, chocolatier, fromager, recyclage, batik.
 - **La nature** : volcan, voyage de l'eau, rizière.
@@ -65,6 +65,8 @@ Depuis la version 2.1, l'ancien conteneur `copains-tunnel` ne sert plus : il peu
 - **La musique** : sept instruments et dix airs guidés.
 - **En voyage** : 22 lieux de France, d'Indonésie, d'Espagne, d'Angleterre et des États-Unis, avec des informations sur chaque lieu et chaque pays, et des liens vers l'encyclopédie.
 - **Je dessine** : atelier complet, 42 coloriages, coloriage magique, autocollants, galerie.
+- **Physique et chimie** : gravité, flotter et couler, aimants, levier, frottement, états de l'eau, dissolution, mélanges, bulles, feu et air, électricité, ombre, arc-en-ciel, son, énergie.
+- **Trois qualités d'image** (légère, moyenne, haute), choisies selon l'appareil et modifiables dans l'espace parents. Le serveur n'envoie que des fichiers : tout le dessin 3D se fait sur la tablette.
 - **Mon jardin** : cinq mondes en 3D (ferme, forêt, lagon, dinosaures, neige) qui s'ouvrent avec les étoiles, 31 animaux animés à appeler, nourrir et photographier, un potager qui pousse, de jour comme de nuit.
 - **La fête** : quatre jeux et une boutique de chapeaux, payés avec les pièces gagnées.
 - **Les photos** : déguisements qui suivent le visage, miroir magique, smileys à imiter, voix rigolotes. Une photo devient un puzzle, un coloriage ou un message.
