@@ -530,3 +530,4 @@ img{display:block;pointer-events:none;-webkit-user-drag:none}
 @media (max-width:480px){.s-jardin .bar .round{width:42px;height:42px}.s-jardin .bar .wpill{max-width:92px;overflow:hidden;text-overflow:ellipsis;font-size:14px;padding-inline:8px}.s-jardin .bar .purse{padding-inline:6px 10px;font-size:15px}}
 @media (max-height:480px) and (min-aspect-ratio:1/1){.fam .ens .shpz{width:min(34vw,60vh)!important;flex:none}.fam .ens2{gap:6px}.fam .ens2 .mini3{flex-direction:row;gap:8px}.fam .big2b{width:46px;height:46px}.fam .who2,.fam .kids{flex:none}.fam{gap:6px}}
 @media (max-height:480px) and (min-aspect-ratio:1/1){.menu.many .ic,.menu.many .ic img{height:15.5vh}.menu.mid .mt .ic,.menu.mid .mt .ic img{height:14vh}.menu .mt b:not(.gl){line-height:1.05}}
+@media (max-width:480px){.z-maison .iles{padding:0}}
