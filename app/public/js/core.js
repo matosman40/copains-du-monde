@@ -136,7 +136,7 @@ async function push() {
 }
 export async function pull() {
   try {
-    const r = await fetch('api/state', { cache: 'no-store' }); if (!r.ok) return;
+    const r = await fetch('api/state', { cache: 'no-store', signal: AbortSignal.timeout(4000) }); if (!r.ok) return;
     const s = await r.json(); online = true;
     if (s.sp && s.sp !== (db.sp || 'maison')) { // autre famille sur le même appareil : on ne mélange jamais les profils
       try { localStorage.setItem(LS + ':' + (db.sp || 'maison'), JSON.stringify(db)); const o = JSON.parse(localStorage.getItem(LS + ':' + s.sp) || '{}'); db.profiles = o.profiles || {}; db.set = o.set || {}; } catch { db.profiles = {}; db.set = {}; } db.cur = null; } db.sp = s.sp;

@@ -20,3 +20,5 @@ export async function avoir(k) {
   let t = 'image/jpeg'; try { t = JSON.parse(await fsp.readFile(path.join(DIR, k + '.json'), 'utf8')).t; } catch { } return { f: fichier(k), t };
 }
 export async function credits() { const o = {}; for (const k in LIEUX) try { const x = JSON.parse(await fsp.readFile(path.join(DIR, k + '.json'), 'utf8')); o[k] = { f: x.f, a: x.a, l: x.l || 'Wikimedia Commons' }; } catch { } return o; }
+/** les photos déjà sur le disque : elles partent avec le jeu quand on le garde hors ligne */
+export const liste = () => Object.keys(LIEUX).map(k => [k, fichier(k)]).filter(x => fs.existsSync(x[1]));

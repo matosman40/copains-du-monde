@@ -203,8 +203,9 @@ routes.musique = ctx => {
 };
 
 /* ---------- Démarrage ---------- */
+import './horsligne.js'; // pour ne pas manquer la proposition d'installation
 (async () => {
   await pull(); if (!isSecureContext && setg('lien')) try { const a = await (await fetch('api/access', { cache: 'no-store', signal: AbortSignal.timeout(4000) })).json(); if (a.tunnel) { location.replace(a.tunnel); return; } } catch { }
   await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1500))]); $('#boot')?.remove(); go('profils'); accueil();
-  if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('sw.js').catch(() => { });
+  if ('serviceWorker' in navigator && isSecureContext) { navigator.serviceWorker.register('sw.js').catch(() => { }); setTimeout(() => import('./horsligne.js').then(m => m.veiller()).catch(() => { }), 20000); }
 })();

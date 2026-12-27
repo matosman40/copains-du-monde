@@ -1,5 +1,5 @@
 // Coin des parents : suivi, réglages, accès tablette, crédits
-import { oublier, demander, possible } from './droits.js';
+import { panneau } from './horsligne.js'; import { oublier, demander, possible } from './droits.js';
 import { profiles } from './admin.js'; import { ADM, pull, ico, LOG, toWav, niv, DEVICE, dev, setDevice, track, h, $, $$, D, LANGS, BUDDY, db, P, save, setg, setSetting, routes, go, em, tap, btn, snd, music, volumes, wstat, today, playedToday, addTime, tell, eurl, family, say, au, unlock, musicQuiet } from './core.js';
 import { scene } from './scene.js';
 const TRACKS = { auto: 'Chaque copain a la sienne', shabila: 'Thème de Shabila', fira: 'Thème de Fira', nena: 'Thème de Nena', doudou: 'Thème de Doudou', paco: 'Thème de Paco', affaire: 'Look Busy', cachette: 'Sneaky Snitch', parade: 'Meatball Parade', canard: 'Fluffing a Duck', poulet: 'If I Had a Chicken', singes: 'Monkeys Spinning Monkeys', daisy: 'Plucky Daisy', manege: 'Merry Go (slower)', batisseur: 'The Builder', ronde: 'Folk Round', vallee: 'Enchanted Valley (calme)' };
@@ -61,7 +61,8 @@ function settings(b) {
     h('h3', null, 'Code'), codeAdmin(), h('h3', null, 'Crayon'), sw('Ignorer la main quand l’Apple Pencil est utilisé', 'Dès que le crayon touche l’écran, la paume et les doigts n’écrivent plus.', 'pen'));
 }
 async function tablet(b) {
-  b.append(h('h3', null, 'Installer sur la tablette'), h('ol', null, h('li', null, 'Ouvrir le jeu dans Safari sur l’iPad, à l’une des adresses ci-dessous.'), h('li', null, 'Toucher Partager, puis « Sur l’écran d’accueil ». Le jeu s’ouvre alors en plein écran.'), h('li', null, 'Pour empêcher de quitter le jeu : Réglages, Accessibilité, Accès guidé.')), h('h3', null, 'Adresses'));
+  let lien = null; if (!isSecureContext) try { lien = (await (await fetch('api/access', { cache: 'no-store' })).json()).tunnel; } catch { }
+  panneau(b, lien); b.append(h('p', null, 'Pour empêcher un enfant de quitter le jeu sur iPad : Réglages, Accessibilité, Accès guidé.'), h('h3', null, 'Adresses'));
   const box = h('div.addr', null, h('p', null, 'Recherche des adresses…')); b.append(box);
   try {
     const s = await (await fetch('api/access', { cache: 'no-store' })).json(); box.replaceChildren();

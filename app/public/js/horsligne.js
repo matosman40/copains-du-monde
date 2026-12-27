@@ -1,0 +1,43 @@
+// Jouer sans Internet : tout le jeu gardé sur l'appareil, par paquets, avec reprise et mises à jour partielles
+import { LANGS, h, btn, ico, setg, db } from './core.js';
+const MEDIA = 'copains-media', NOTE = 'copains-hors-ligne', CT = { ogg: 'audio/ogg', mp3: 'audio/mpeg', webp: 'image/webp', png: 'image/png', svg: 'image/svg+xml', js: 'text/javascript; charset=utf-8', json: 'application/json', wasm: 'application/wasm', woff2: 'font/woff2', css: 'text/css; charset=utf-8' };
+export const possible = () => isSecureContext && 'caches' in window && 'serviceWorker' in navigator;
+const lire = async () => { try { return await (await (await caches.open(NOTE)).match('/note')).json(); } catch { return null; } }, ecrire = async n => (await caches.open(NOTE)).put('/note', new Response(JSON.stringify(n)));
+export const etat = async () => possible() ? lire() : null;
+// une voix de langue « en » ne sert que si l'anglais est choisi ; le reste sert à tout le monde
+const utile = (p, langs) => { const m = /^\/a\/(?:[a-z]+-)?([a-z]{2})\//.exec(p); return !m || langs.includes(m[1]); };
+let cours = null;
+/** télécharge ce qui manque ou a changé. suivi(octets faits, octets en tout) ; renvoie true quand tout est là */
+export function telecharger(langs, suivi = () => { }, stop = {}) { return cours ||= faire(langs, suivi, stop).finally(() => cours = null); }
+async function faire(langs, suivi, stop) {
+  navigator.storage?.persist?.().catch(() => { }); await navigator.serviceWorker.ready; const l = await (await fetch('api/paquet', { cache: 'no-store' })).json(), n = await lire() || { f: {} }, c = await caches.open(MEDIA), F = l.f.filter(([p]) => utile(p, langs)); n.langs = langs;
+  let fait = 0, tout = 0; const reste = []; for (const x of F) { tout += x[1]; if (n.f[x[0]] === x[2]) fait += x[1]; else reste.push(x); } suivi(fait, tout); n.fini = false;
+  const lots = []; { let b = [], s = 0; for (const x of reste) { if (b.length && (s + x[1] > 1.5e6 || b.length >= 300)) { lots.push(b); b = []; s = 0; } b.push(x); s += x[1]; } if (b.length) lots.push(b); }
+  let k = 0, vu = 0; const un = async () => { while (k < lots.length) { if (stop.on) return; const L = lots[k++]; let r; for (let e = 0; ; e++) { try { r = await fetch('api/paquet', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ f: L.map(x => x[0]) }) }); if (!r.ok) throw Error('' + r.status); r = await r.arrayBuffer(); if (r.byteLength !== L.reduce((s, x) => s + x[1], 0)) throw Error('taille'); break; } catch (x) { if (e > 2) throw x; await new Promise(ok => setTimeout(ok, 1500 * (e + 1))); } }
+    let o = 0; const mis = []; for (const [p, t] of L) { const b = r.slice(o, o + t); o += t; mis.push(c.put(p, new Response(b, { headers: { 'content-type': CT[p.split('.').pop()] || 'application/octet-stream', 'content-length': '' + t } }))); } await Promise.all(mis);
+    for (const x of L) { n.f[x[0]] = x[2]; fait += x[1]; } suivi(fait, tout); if (++vu % 6 === 0) await ecrire(n); } };
+  try { await Promise.all([un(), un(), un()]); } finally { await ecrire(n); } if (stop.on) return false;
+  // ce qui n'existe plus, ou une langue retirée, libère sa place
+  const bon = new Set(F.map(x => x[0])); for (const p of Object.keys(n.f)) if (!bon.has(p)) { await c.delete(p); delete n.f[p]; } n.fini = true; n.v = l.v; n.t = Date.now(); n.o = tout; await ecrire(n); return true;
+}
+export async function effacer() { await caches.delete(NOTE); await caches.delete(MEDIA); }
+/** au démarrage, sans bruit : si le jeu a changé, seuls les fichiers nouveaux sont repris */
+export async function veiller() { if (!possible() || !navigator.onLine) return; const n = await lire(); if (!n?.langs) return; try { const v = (await (await fetch('api/health', { cache: 'no-store' })).json()).version; if (v && v !== n.v) await telecharger(n.langs); } catch { } }
+/* ---------- Le bouton « installer » du navigateur ---------- */
+let invite = null; addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite = e; dispatchEvent(new Event('copains-installable')); }); addEventListener('appinstalled', () => invite = null);
+const installe = () => matchMedia('(display-mode: standalone),(display-mode: fullscreen)').matches || navigator.standalone === true, mo = n => n > 1e6 ? Math.round(n / 1e6) + ' Mo' : Math.round(n / 1e3) + ' ko';
+/** la partie « Jouer sans Internet » du coin des parents */
+export function panneau(b, lien) {
+  const s = h('div.hl0'); b.append(h('h3', null, 'Jouer sans Internet'), s);
+  if (!possible()) return s.append(h('p', null, 'Pour garder tout le jeu sur la tablette, ouvre-le d’abord par le lien sécurisé (en https). L’adresse simple de la maison ne le permet pas.'), lien ? btn('go', 'Ouvrir le lien sécurisé', () => location.href = lien) : null);
+  const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const un = h('li', null, h('b', null, 'Installer. ')), dessine = () => { un.replaceChildren(h('b', null, 'Installer. '), installe() ? 'C’est fait : le jeu est ouvert comme une application.' : ios ? 'Dans Safari, touche Partager, puis « Sur l’écran d’accueil ». Ouvre ensuite le jeu avec sa nouvelle icône, et reviens ici pour l’étape 2 : sur iPad, l’icône et Safari ont chacun leur mémoire.' : invite ? btn('go', 'Installer le jeu', async () => { invite.prompt(); await invite.userChoice; invite = null; dessine(); }) : 'Dans le menu du navigateur (⋮), choisis « Installer l’application » ou « Ajouter à l’écran d’accueil ».'); };
+  dessine(); addEventListener('copains-installable', dessine, { once: true });
+  const L = new Set([setg('ui'), ...setg('langs')]); for (const p of Object.values(db.profiles)) for (const l of [p.cfg?.ui, ...(p.cfg?.langs || [])]) if (l) L.add(l);
+  const NOM = { fr: 'Français', en: 'Anglais', id: 'Indonésien', es: 'Espagnol' }, cases = h('div.checks', null, ...LANGS.map(l => { const i = h('input', { type: 'checkbox', checked: L.has(l) }); i.addEventListener('change', () => { i.checked ? L.add(l) : L.delete(l); if (!L.size) { L.add(l); i.checked = true; } taille(); }); return h('label', null, i, NOM[l]); }));
+  const j = h('i'), jauge = h('div.hlj', { hidden: true, role: 'progressbar' }, j), note = h('p.note', null, ''), go = btn('go', 'Tout télécharger', () => lance()), fin = btn('txt.danger', 'Libérer la place', async e => { const x = e.currentTarget || e.target; if (!x.dataset.sure) { x.dataset.sure = 1; x.textContent = 'Confirmer : retirer le jeu gardé ici'; return; } await effacer(); x.textContent = 'Libérer la place'; delete x.dataset.sure; montre(); }); let F = null, stop = null;
+  const taille = async () => { try { F ||= (await (await fetch('api/paquet', { cache: 'no-store' })).json()).f; const n = await lire(), t = F.filter(([p]) => utile(p, [...L])), m = t.filter(x => n?.f[x[0]] !== x[2]).reduce((s, x) => s + x[1], 0); note.textContent = m ? `${mo(m)} à télécharger, de préférence en wifi. On peut arrêter et reprendre plus tard.` : 'Tout est déjà sur cet appareil. Le jeu marche en mode avion.'; go.hidden = !m; } catch { const n = await lire(); note.textContent = n?.fini ? `Le jeu est gardé sur cet appareil (${mo(n.o)}). Il marche sans Internet.` : 'Le serveur ne répond pas : réessaie quand la tablette est connectée.'; go.hidden = true; } };
+  const montre = async () => { const n = await lire(); fin.hidden = !n; go.textContent = n && !n.fini ? 'Reprendre le téléchargement' : n ? 'Mettre à jour' : 'Tout télécharger'; await taille(); };
+  const lance = async () => { if (stop) { stop.on = true; go.textContent = 'Arrêt…'; return; } stop = { on: false }; go.textContent = 'Mettre en pause'; jauge.hidden = false; let ok = false, err = ''; try { ok = await telecharger([...L], (f, t) => { j.style.width = `${f / t * 100}%`; note.textContent = `${mo(f)} sur ${mo(t)}. Laisse cette page ouverte.`; }, stop); } catch (e) { err = e?.name === 'QuotaExceededError' ? 'Il n’y a plus assez de place sur l’appareil.' : 'La connexion s’est coupée. Ce qui est arrivé est gardé.'; } stop = null; jauge.hidden = true; await montre(); if (err) note.textContent = err; else if (ok) note.textContent = 'Tout est là ! Le jeu marche maintenant en mode avion.'; };
+  s.append(h('ol', null, un, h('li', null, h('b', null, 'Télécharger. '), 'Voix, images, musiques et ateliers restent sur l’appareil.', cases)), jauge, note, h('div.row.left', null, go, fin), h('p', null, 'Sans Internet, tout marche sauf la vérification de la prononciation, les messages, les jeux entre familles et la traduction. Les progrès restent sur l’appareil, et rejoignent le serveur quand le jeu le retrouve à la même adresse.')); montre();
+}

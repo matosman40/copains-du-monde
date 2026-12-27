@@ -1,5 +1,5 @@
 // Les Copains du Monde — petit serveur sans dépendance : fichiers du jeu, progrès des enfants, dessins, accès
-import * as LX from './lieux.mjs'; import http from 'node:http'; import { gzip, createGunzip } from 'node:zlib'; import https from 'node:https'; import fs from 'node:fs'; import fsp from 'node:fs/promises'; import path from 'node:path'; import { createHash, randomBytes, timingSafeEqual, scryptSync } from 'node:crypto'; import { execFileSync, fork } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { T, openTunnel, closeTunnel } from './tunnel.mjs'; import { langue, openCache } from './langue.mjs'; import { fixe, stable, startFixe } from './fixe.mjs';
+import * as LX from './lieux.mjs'; import http from 'node:http'; import { gzip, createGunzip, gunzipSync } from 'node:zlib'; import https from 'node:https'; import fs from 'node:fs'; import fsp from 'node:fs/promises'; import path from 'node:path'; import { createHash, randomBytes, timingSafeEqual, scryptSync } from 'node:crypto'; import { execFileSync, fork } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { T, openTunnel, closeTunnel } from './tunnel.mjs'; import { langue, openCache } from './langue.mjs'; import { fixe, stable, startFixe } from './fixe.mjs';
 const HERE = path.dirname(fileURLToPath(import.meta.url)), PUB = path.join(HERE, 'public'), DATA = process.env.DATA_DIR || '/data', PORT = +(process.env.PORT || 8105), TLS = +(process.env.HTTPS_PORT || 8106);
 const OUT_HTTP = process.env.PUBLIC_HTTP || String(PORT), OUT_HTTPS = process.env.PUBLIC_HTTPS || '', VERSION = process.env.BUILD_SHA?.slice(0, 12) || 'dev' + Date.now();
 openCache(DATA); const EXT = path.join(DATA, 'familles'); fs.mkdirSync(EXT, { recursive: true });
@@ -183,16 +183,30 @@ async function handle(q, r) {
       return json(r, 200, { on: c.on, moi: !!c.moi, fixe: !!c.fixe, nom: c.nom, code: c.code, host: T.host, max: MAXF, stable: stable(), l: [...GUEST.values()].map(f => ({ id: f.id, nom: f.S.nom, n: Object.keys(f.S.profiles).length, t: Math.max(f.S.cree || 0, ...Object.values(f.S.profiles).map(x => x.t || 0)) })) });
     }
     if (p === '/api/access') { r.fixe = CL().fixe ? `${stable()}&k=${s.S.key}` : ''; }
+    if (p === '/api/paquet') return paquet(q, r, p);
     return s.api(q, r, p, u);
   }
   if (q.method !== 'GET' && q.method !== 'HEAD') return json(r, 405, { error: 'méthode' });
   const f = path.normalize(path.join(PUB, p === '/' ? 'index.html' : p)); if (!f.startsWith(PUB + path.sep)) return json(r, 404, { error: 'inconnu' });
   { const m = /^\/v\/w_([a-z]{2,20})\.webp$/.exec(p); if (m) { const o = await LX.avoir(m[1]); if (!o) return json(r, 404, { error: 'photo absente' }); r.writeHead(200, { 'content-type': o.t, 'cache-control': 'public, max-age=604800' }); return q.method === 'HEAD' ? r.end() : fs.createReadStream(o.f).on('error', () => r.destroy()).pipe(r); } if (p === '/v/lieux.json') return json(r, 200, await LX.credits()); }
-  if (p === '/sw.js') { r.writeHead(200, { 'content-type': MIME.js, 'cache-control': 'no-store' }); return r.end((await fsp.readFile(f, 'utf8')).replace('__VERSION__', VERSION)); }
+  if (p === '/sw.js') { r.writeHead(200, { 'content-type': MIME.js, 'cache-control': 'no-store' }); return r.end((await fsp.readFile(f, 'utf8')).replaceAll('__VERSION__', VERSION)); }
   return file(q, r, f, /^\/(a|e|f|m|s|p|v|x|k|g|d|i)\//.test(p) ? 'public, max-age=604800' : 'no-cache');
 }
 /* textes et moteur envoyés compressés : trois fois moins à télécharger */
 const ZIP = /\.(js|css|html|svg|json|wasm|task|glb|webmanifest)$/, ZC = new Map(), zipped = async (f, st) => { const k = f + st.mtimeMs; if (!ZC.has(k)) { const p = new Promise((ok, ko) => fs.readFile(f, (e, b) => e ? ko(e) : gzip(b, { level: 6 }, (x, z) => x ? ko(x) : ok(z)))); ZC.set(k, p); p.catch(() => ZC.delete(k)); } return ZC.get(k); };
+/* jouer sans Internet : la liste des fichiers à garder sur l'appareil, puis des paquets de fichiers mis bout à bout */
+let LISTE = null, listeT; const PACK = ['a', 'e', 'f', 'p', 'p0', 'x', 'k', 'g', 'd', 'i', 's', 'm', 'v'];
+const liste = () => { clearTimeout(listeT); listeT = setTimeout(() => LISTE = null, 6e5); listeT.unref(); return LISTE ||= (async () => {
+  const M = new Map(), va = async d => { for (const e of await fsp.readdir(path.join(PUB, d), { withFileTypes: true })) { const r = d + '/' + e.name; if (e.isDirectory()) { await va(r); continue; } const f = path.join(PUB, r), st = await fsp.stat(f); let n = st.size, z = false, nom = r;
+    if (r.endsWith('.gz')) { const o = await fsp.open(f), b = Buffer.alloc(4); await o.read(b, 0, 4, st.size - 4); await o.close(); n = b.readUInt32LE(); z = true; nom = r.slice(0, -3); }
+    M.set('/' + nom, [n, st.size.toString(36) + Math.floor(st.mtimeMs / 1000).toString(36), z]); } };
+  for (const d of PACK) await va(d); for (const [k, f] of LX.liste()) { const st = await fsp.stat(f); M.set(`/v/w_${k}.webp`, [st.size, st.size.toString(36) + Math.floor(st.mtimeMs / 1000).toString(36), false, f]); } return M; })().catch(e => { LISTE = null; throw e; }); };
+async function paquet(q, r, p) {
+  const M = await liste(); if (q.method === 'GET') { const t = Buffer.from(JSON.stringify({ v: VERSION, f: [...M].map(([k, x]) => [k, x[0], x[1]]) })); return gzip(t, { level: 5 }, (e, z) => { r.writeHead(200, { 'content-type': 'application/json', 'content-encoding': 'gzip', 'cache-control': 'no-store', 'content-length': z.length }); r.end(z); }); }
+  const { f } = await body(q, 60000), L = (Array.isArray(f) ? f : []).slice(0, 600); if (!L.length || L.some(k => !M.has(k))) return json(r, 409, { error: 'liste' });
+  r.writeHead(200, { 'content-type': 'application/octet-stream', 'cache-control': 'no-store', 'content-length': L.reduce((n, k) => n + M.get(k)[0], 0) });
+  for (const k of L) { const [, , z, ici] = M.get(k), b = await fsp.readFile(ici || path.join(PUB, k) + (z ? '.gz' : '')); if (!r.write(z ? gunzipSync(b) : b)) await new Promise(ok => { r.once('drain', ok); r.once('close', ok); }); if (r.destroyed) return; } r.end();
+}
 async function file(q, r, f, cc) {
   let st; try { st = await fsp.stat(f); } catch { }
   // dans l'image Docker, ces fichiers sont déjà rangés compressés : ni calcul, ni mémoire, on les envoie tels quels
