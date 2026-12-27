@@ -54,7 +54,7 @@ export function h(tag, attrs, ...kids) {
     if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
     else if (k === 'html') el.innerHTML = v;
     else if (k === 'style') el.style.cssText = v;
-    else if (k in el && typeof v !== 'string') el[k] = v;
+    else if (k in el && typeof v !== 'string' || k === 'value' && t === 'textarea') el[k] = v;
     else el.setAttribute(k, v === true ? '' : v);
   }
   for (const c of kids.flat(9)) if (c != null && c !== false) el.append(c);
@@ -103,7 +103,7 @@ export const btn = (cls, content, fn, label) => tap(h('button.btn' + (cls ? '.' 
 /* ---------- Sauvegarde : sur l'appareil, puis sur le serveur ---------- */
 const LS = 'copains1';
 export const db = { profiles: {}, set: {}, cur: null };
-const DEF = { jour: true, actu: true, zone: 'A', ui: 'fr', langs: ['fr', 'en', 'id', 'es'], limit: 0, music: .5, voice: 1, cursive: false, pen: true, left: false, ecoute: true, maxnum: 'auto', niv: 'auto', track: 'auto', trad: true, pause: true, camera: true, chat: true, lien: false, web: true, jeux: false, prenom: false };
+const DEF = { maj: true, jour: true, actu: true, zone: 'A', ui: 'fr', langs: ['fr', 'en', 'id', 'es'], limit: 0, music: .5, voice: 1, cursive: false, pen: true, left: false, ecoute: true, maxnum: 'auto', niv: 'auto', track: 'auto', trad: true, pause: true, camera: true, chat: true, lien: false, web: true, jeux: false, prenom: false };
 // réglages propres à chaque enfant : langue des consignes, langues apprises, niveau…
 export const OWN = ['ui', 'langs', 'niv', 'maxnum', 'cursive', 'trad', 'adulte', 'base'];
 export const setg = k => (OWN.includes(k) ? P()?.cfg?.[k] : undefined) ?? db.set[k] ?? DEF[k];

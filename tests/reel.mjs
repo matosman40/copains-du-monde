@@ -23,4 +23,5 @@ for (const [q, l] of [['girafe', 'fr'], ['volcan', 'fr'], ['tortue', 'fr'], ['gi
   const v = await J(L + '/api/ville?q=Dax'); say(v[0]?.n === 'Dax', 'ville', JSON.stringify(v).slice(0, 160)); const Q = await import('../app/quotidien.mjs'); try { const m = await Q.meteo(v[0].x, v[0].y); say(Number.isFinite(m.t), 'météo', JSON.stringify(m)); } catch (e) { say(false, 'météo', e.message); }
   const j = await J(L + '/api/journal'); console.log('nouvelles :', JSON.stringify(j)); say(Array.isArray(j.l), 'journal', j.l?.length + ' nouvelles'); for (const x of j.l || []) if (x.im) { const r = await fetch(L + '/api/journal?im=' + x.im); say(r.ok && /^image/.test(r.headers.get('content-type')), 'image du journal', r.status); }
 }
+{ const r = await J(L + '/api/maj'); say(r.ok, 'recherche de nouvelle version', JSON.stringify(r).slice(0, 200)); }
 process.exit(bad ? 1 : 0);

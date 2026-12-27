@@ -95,6 +95,7 @@ routes.carte = async ctx => {
   // de temps en temps, un objet volant passe : l'attraper apprend un mot
   const fly = async () => { await ctx.wait(9000 + rnd(9000)); while (ctx.alive) { const it = itemById[pick(FLY)], f = h('button.flyer' + (Math.random() < .5 ? '.rev' : ''), { type: 'button', style: `top:${12 + rnd(22)}%`, 'aria-label': it[l] }, picOf(it)); f.addEventListener('animationend', e => e.target === f && f.remove()); f.addEventListener('pointerdown', () => { if (f.dataset.k) return; f.dataset.k = 1; snd.good(); burstOn(f, 26); f.classList.add('got'); say(l, 'w_' + it.i); b.text(it[l]); setTimeout(() => f.remove(), 700); }); ctx.el.append(f); await ctx.wait(26000 + rnd(16000)); } }; fly();
   ctx.el.append(h('header.bar.top', null, tap(h('button.me', { type: 'button', style: `--c:${p.color}`, 'aria-label': 'Changer de joueur' }, em(p.avatar), h('b.sel', null, p.name)), () => go('profils')), starChip(), purse(), h('span.sp'), langBtn(ctx), btn('round.gear', em('⚙'), () => go('parents'), 'Coin des parents')));
+  fetch('api/maj').then(r => r.json()).then(m => ctx.alive && m.neuf && $('.gear', ctx.el)?.classList.add('neuf')).catch(() => { }); // un point discret, pour les parents
   if (ctx.args.hello) { b.jump(); await ctx.wait(350); await ctx.live(callName()); await b.say('bienvenue'); if ((p.vuMonde || 0) < 3) { p.vuMonde = (p.vuMonde || 0) + 1; save(); await ctx.live(voice(av(setg('ui'), 'z_za_monde')).catch(() => { })); } } else { b.key = 'bienvenue'; b.text(''); }
 };
 

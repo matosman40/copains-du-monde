@@ -32,6 +32,10 @@ Sans CasaOS : `docker compose up -d` dans un dossier qui contient ce fichier.
 
 Mettre à jour : `cd /var/lib/casaos/apps/copains-du-monde && docker compose pull && docker compose up -d`
 
+### Mettre à jour
+
+Quand une nouvelle version est prête, un point rouge apparaît sur ⚙ et l'espace admin affiche « Nouvelle version disponible » avec la commande à copier. Le serveur interroge GitHub toutes les six heures au plus et n'installe rien tout seul. Cela se coupe dans Réglages, « Mises à jour ».
+
 ## Sur l'iPad
 
 Le conteneur ouvre lui-même un tunnel Cloudflare gratuit, sans compte ni nom de domaine. Micro et caméra demandent cette adresse en https.
